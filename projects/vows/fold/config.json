@@ -1,0 +1,205 @@
+{
+  "edition": "No. 05 · Fold",
+  "couple": {
+    "groom": {
+      "name": "Matteo",
+      "full": "Matteo Conti",
+      "color": "#233d5c",
+      "city": "Venice",
+      "tagline": "The Architect's Margin"
+    },
+    "bride": {
+      "name": "Sofia",
+      "full": "Sofia Vermeer",
+      "color": "#b4563d",
+      "city": "Florence",
+      "tagline": "The Botanist's Margin"
+    },
+    "monogram": "M · S"
+  },
+  "date": "2027-09-18T17:00:00+02:00",
+  "dateDisplay": "Saturday, September 18, 2027",
+  "dateShort": "18 · IX · 2027",
+  "hashtag": "#MatteoAndSofia",
+  "venue": {
+    "name": "Villa del Vento",
+    "region": "Ravello · Amalfi Coast",
+    "address": "Via San Giovanni del Toro 24, 84010 Ravello SA, Italy",
+    "note": "Shuttle vans depart Amalfi Piazza Flavio Gioia at 16:15. Flat sandals or block heels advised for the stone terrace steps.",
+    "mapsUrl": "https://maps.google.com/?q=Ravello+Amalfi+Coast+Italy"
+  },
+  "schedule": [
+    {
+      "time": "17:00",
+      "title": "Lemon Grove Aperitivo",
+      "detail": "Chilled limoncello spritzes and mandolin acoustics beneath the cliffside pergola overlooking the Tyrrhenian Sea."
+    },
+    {
+      "time": "18:00",
+      "title": "Vows Beneath the Stone Arches",
+      "detail": "Spoken vows on the Belvedere terrace as the late-September sun dips into the bay."
+    },
+    {
+      "time": "19:30",
+      "title": "Long-Table Terrace Supper",
+      "detail": "Handmade scialatielli, roasted sea bass, local white wines, and candlelight under the festoon lanterns."
+    },
+    {
+      "time": "22:00",
+      "title": "Espresso, Cake & Sea-Breeze Dancing",
+      "detail": "Millefoglie cut in the courtyard, midnight gelato cart, and dancing beneath the stars."
+    }
+  ],
+  "attire": {
+    "title": "Amalfi Evening Linen & Silk",
+    "note": "Breezy Mediterranean tailoring, flowing silks, and warm coastal tones — bring a light shawl for the cliffside night breeze.",
+    "swatches": [
+      { "name": "Tyrrhenian Navy", "hex": "#233d5c" },
+      { "name": "Terracotta Clay", "hex": "#b4563d" },
+      { "name": "Ravello Sage", "hex": "#5f755c" },
+      { "name": "Amalfi Lemon", "hex": "#d9b056" },
+      { "name": "Sunlit Linen", "hex": "#f2eadb" }
+    ]
+  },
+  "perspectives": {
+    "matteo": {
+      "label": "Matteo's Side",
+      "kicker": "Prussian Ink · His Version",
+      "flapHint": "How he remembers finding her",
+      "meet": {
+        "year": "2021 · Venice",
+        "title": "The Folded Umbrella",
+        "subtitle": "Fold his ochre Venetian transit map through three origami creases",
+        "caption": "An October squall pinned them under the Rialto awning. With only a stiff ochre ferry map in his pocket, Matteo folded three sharp pleats into a miniature paper umbrella to keep her sketches dry.",
+        "resolvedLine": "Rain drummed on the folded yellow map as they walked all the way past San Marco."
+      },
+      "love": {
+        "year": "2023 · Milan",
+        "title": "From Blueprint to Home",
+        "subtitle": "Slide Matteo's brass T-square across his Prussian blueprint",
+        "caption": "For ten years his studio world was ruled by straight lines and solitary Prussian ink. Loving Sofia warmed every room he drew — turning blueprints into rosemary, open curtains, two espresso cups, and a balcony facing south.",
+        "resolvedLine": "Every straight line he drew after that somehow curved toward sunlight."
+      },
+      "popupLead": "From his folded margin, the courtyard where he finally asked opens before you…"
+    },
+    "sofia": {
+      "label": "Sofia's Side",
+      "kicker": "Terracotta Wash · Her Version",
+      "flapHint": "How she remembers finding him",
+      "meet": {
+        "year": "2021 · Venice",
+        "title": "The Paper Swallow",
+        "subtitle": "Fold her watercolor square three times to launch a swallow across the canal",
+        "caption": "Watching the drenched architect clutch his sketchbook across the rain-slicked pier, Sofia wrote her osteria address inside an ochre watercolor sheet and folded a swift origami swallow to send it over.",
+        "resolvedLine": "It glided straight into his palm — and on Thursday at seven, he brought the swallow back dry."
+      },
+      "love": {
+        "year": "2023 · Four Seasons",
+        "title": "Turning the Year Together",
+        "subtitle": "Turn the brass compass dial through all four seasons to paint their year",
+        "caption": "Autumn chestnuts in Florence, winter steam on train glass, lemon blossoms in spring, and salt-bleached cliffs in August — every season gained color the moment they began counting time together.",
+        "resolvedLine": "Four seasons later, every compass needle pointed south to the coast."
+      },
+      "popupLead": "From her painted margin, the terrace where she said yes rises off the linen…"
+    }
+  },
+  "proposal": {
+    "year": "2026 · Ravello",
+    "title": "Beneath the Five Lanterns",
+    "subtitle": "Strike the wooden match and glide it across all five paper lanterns",
+    "caption": "Above the quiet bay at Villa del Vento, string lights flickered on one by one beneath the old olive tree. By the fifth lantern, neither of them needed another word.",
+    "secretBothSidesVow": "“Two margins, two handwritings, one unfolded life — thank you for reading both halves of how we found our way home.”"
+  },
+  "boatStyles": [
+    { "id": "linen", "label": "Ivory Linen", "body": "#f7f1e3", "shade": "#dfd2bc", "accent": "#b4563d" },
+    { "id": "navy", "label": "Tyrrhenian Blue", "body": "#dae6f0", "shade": "#9cb5ca", "accent": "#233d5c" },
+    { "id": "sage", "label": "Olive Sage", "body": "#e2eadf", "shade": "#a8bca4", "accent": "#496348" },
+    { "id": "terracotta", "label": "Amalfi Clay", "body": "#f5e3da", "shade": "#d4a694", "accent": "#a64832" }
+  ],
+  "stamps": [
+    { "id": "olive", "label": "Olive Branch" },
+    { "id": "lemon", "label": "Amalfi Lemon" },
+    { "id": "arch", "label": "Villa Arch" },
+    { "id": "compass", "label": "Compass Star" },
+    { "id": "rings", "label": "Twin Rings" }
+  ],
+  "wishes": [
+    {
+      "id": "seed-1",
+      "name": "Luca & Chiara",
+      "city": "Bologna",
+      "attending": true,
+      "guests": 2,
+      "side": "Both",
+      "style": "navy",
+      "stamp": "olive",
+      "message": "We saw Matteo try to hold an umbrella and a sketchbook at the same time in Venice. Sofia saved him — and elevated all of our dinners forever."
+    },
+    {
+      "id": "seed-2",
+      "name": "Nonna Caterina",
+      "city": "Sorrento",
+      "attending": true,
+      "guests": 1,
+      "side": "Matteo's side",
+      "style": "linen",
+      "stamp": "lemon",
+      "message": "May your kitchen table always stay covered in flour, sketches, and open windows toward the sea."
+    },
+    {
+      "id": "seed-3",
+      "name": "Bram & Lotte",
+      "city": "Utrecht",
+      "attending": true,
+      "guests": 2,
+      "side": "Sofia's side",
+      "style": "terracotta",
+      "stamp": "arch",
+      "message": "Packing linen suits and extra film for Ravello! Watching the two of you build a home out of blueprints and herbs has been our favorite story."
+    },
+    {
+      "id": "seed-4",
+      "name": "Tommaso",
+      "city": "Milan",
+      "attending": true,
+      "guests": 1,
+      "side": "Matteo's side",
+      "style": "sage",
+      "stamp": "compass",
+      "message": "I will never forget the day Matteo finally moved his T-square for a rosemary plant. That was the exact day I knew."
+    },
+    {
+      "id": "seed-5",
+      "name": "Ines & Marco",
+      "city": "Florence",
+      "attending": true,
+      "guests": 2,
+      "side": "Both",
+      "style": "linen",
+      "stamp": "rings",
+      "message": "First round of limoncello on the terrace is on us. Here is to a hundred more seasons together."
+    },
+    {
+      "id": "seed-6",
+      "name": "Hannah",
+      "city": "Lisbon",
+      "attending": false,
+      "guests": 0,
+      "side": "Sofia's side",
+      "style": "navy",
+      "stamp": "lemon",
+      "message": "Sending a paper boat across the water from Lisbon — raising a glass at 18:00 sharp to the kindest pair I know."
+    },
+    {
+      "id": "seed-7",
+      "name": "Giulia & Paolo",
+      "city": "Rome",
+      "attending": true,
+      "guests": 2,
+      "side": "Both",
+      "style": "terracotta",
+      "stamp": "olive",
+      "message": "Already practicing our coastal dance steps. Counting down every sunrise until September in Ravello!"
+    }
+  ]
+}

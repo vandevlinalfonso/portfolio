@@ -1,0 +1,431 @@
+{
+  "edition": "No. 08 · Solemnly",
+  "couple": {
+    "groom": {
+      "name": "Theodore",
+      "short": "Theo",
+      "full": "Theodore Alcott",
+      "house": "slytherin",
+      "houseLabel": "Slytherin Prefect",
+      "parents": "Eldest son of Mr. Alistair Alcott & Mrs. Eleanor Alcott",
+      "born": "Edinburgh · October 31, 1995",
+      "craft": "Rare-Manuscript Conservator",
+      "hometown": "Edinburgh, Scotland",
+      "photo": "./photos/theo-solo.jpg",
+      "wing": "The Dungeons & Astronomy Stair",
+      "note": "Always swore he was only in the Restricted Section after curfew for research — never admitted he came to leave replies on the back of her library slips.",
+      "milestones": [
+        { "year": "1995", "place": "Edinburgh", "note": "Raised by Alistair & Eleanor Alcott amid antique inkwells and stormy hills." },
+        { "year": "2018", "place": "Oxford", "note": "Became a rare-manuscript conservator who still secretly reads maps by candlelight." },
+        { "year": "2022", "place": "Curfew", "note": "Started trading riddles in invisible ink across the library margins." }
+      ]
+    },
+    "bride": {
+      "name": "Beatrice",
+      "short": "Bea",
+      "full": "Beatrice Vance",
+      "house": "gryffindor",
+      "houseLabel": "Gryffindor Prefect",
+      "parents": "Youngest daughter of Mr. Malcolm Vance & Mrs. Harriet Vance",
+      "born": "York · July 31, 1996",
+      "craft": "Astronomer & Star-Chart Illustrator",
+      "hometown": "York, England",
+      "photo": "./photos/bea-solo.jpg",
+      "wing": "The Astronomy Tower & Gryffindor Landing",
+      "note": "Never met a curfew she obeyed or a riddle she left unsolved — especially when the footprints on the map kept heading straight toward her study desk.",
+      "milestones": [
+        { "year": "1996", "place": "York", "note": "Raised by Malcolm & Harriet Vance under brass telescopes and midnight skies." },
+        { "year": "2019", "place": "Oxford", "note": "Illustrated celestial atlases by day and haunted the cloisters after dusk." },
+        { "year": "2022", "place": "Midnight", "note": "Followed a single drifting orb of light right into a rainy courtyard—and never let go." }
+      ]
+    },
+    "monogram": "T · B",
+    "blessing": "With the joyful blessing of Mr. Alistair Alcott & Mrs. Eleanor Alcott, and Mr. Malcolm Vance & Mrs. Harriet Vance"
+  },
+  "roomOfRequirement": {
+    "theoRoom": {
+      "id": "theo",
+      "kicker": "THE ROOM OF REQUIREMENT · TRANSFORMATION I · POLYJUICE: THEODORE",
+      "roomTitle": "Theo’s Quiet Study & Potion Shelf",
+      "subtitle": "His side of the story — seen through emerald glass & antique iron-gall ink.",
+      "badge": "Groom’s Side · Slytherin Prefect",
+      "photo": "./photos/theo-solo.jpg",
+      "confession": "“Everyone thought a Slytherin conservator only went to the Restricted Section for rare folios. Truth is, I spotted Bea’s cramped little handwriting in a star-chart margin in October—and spent the next six months inventing excuses to leave replies.”",
+      "chapters": [
+        { "label": "HOW HE SAW THE FIRST MEETING", "text": "She marched into the quiet reading room carrying three brass astrolabes, dropped two of them on my boots, and promptly blamed the floorboards." },
+        { "label": "THE FORBIDDEN FOREST RAIN", "text": "When the November storm rolled off the Forbidden Forest edge, I only had one umbrella and zero smooth lines. Somehow she stayed under it for two hours anyway." },
+        { "label": "THE PROPOSAL SECRET", "text": "Rehearsed the speech six times in front of an empty library shelf—then threw the whole thing away the second she smiled and just opened the emerald box." }
+      ],
+      "mapQuote": "Polyjuice · Theo’s Side: “I left my notebook in the Restricted Section three Tuesdays straight just to see her footprints cross the hall.”"
+    },
+    "beaRoom": {
+      "id": "bea",
+      "kicker": "THE ROOM OF REQUIREMENT · TRANSFORMATION II · POLYJUICE: BEATRICE",
+      "roomTitle": "Bea’s Starlight Astronomy Alcove",
+      "subtitle": "Her side of the story — brass telescopes, midnight star charts & Gryffindor nerve.",
+      "badge": "Bride’s Side · Gryffindor Prefect",
+      "photo": "./photos/bea-solo.jpg",
+      "confession": "“Theo still thinks he was terribly subtle leaving notes in invisible ink. I noticed his overly neat Slytherin footprints looping past my study desk three weeks before he ever worked up the courage to borrow a quill.”",
+      "chapters": [
+        { "label": "HOW SHE SAW THE FIRST MEETING", "text": "Yes, I dropped the astrolabes—and yes, the floorboards really were uneven. What sold me was him quietly catching the brass compass before it hit the stone." },
+        { "label": "THE FORBIDDEN FOREST RAIN", "text": "He looked like a drenched Victorian poet holding an umbrella slightly too far over my head so his own coat took all the rain. I knew right then." },
+        { "label": "THE PROPOSAL SECRET", "text": "Spotted the velvet ring box outline inside his wool coat pocket forty minutes early at Alnwick Cloister—and let him think he pulled off the surprise of the century." }
+      ],
+      "mapQuote": "Polyjuice · Bea’s Side: “I spotted his footsteps sneaking toward my study desk weeks before he spoke—and pretended to be surprised every single time.”"
+    },
+    "hiddenRoom": {
+      "id": "relics",
+      "kicker": "THE ROOM OF REQUIREMENT · TRANSFORMATION III · THE ROOM OF HIDDEN THINGS",
+      "roomTitle": "The Room of Hidden Things",
+      "subtitle": "Towering pedestals of lost heirlooms, seven hidden Horcruxes, a darting Golden Snitch & the Deathly Hallows."
+    }
+  },
+  "date": "2027-11-13T16:30:00Z",
+  "dateDisplay": "Saturday, November 13, 2027",
+  "dateShort": "13 · XI · 2027",
+  "hashtag": "#SolemnlyTheoAndBea",
+  "venue": {
+    "name": "The Great Hall of Alnwick Abbey",
+    "region": "Northumberland · England",
+    "address": "Abbey Cloister Lane, Alnwick NE66 1NQ, United Kingdom",
+    "note": "Owl-post carriages depart Alnmouth Station at 15:45. Velvet cloaks, wool coats, or a quiet nod to your House colors are warmly encouraged beneath the candlelit rafters.",
+    "mapsUrl": "https://maps.google.com/?q=Alnwick+Northumberland+UK"
+  },
+  "chapters": [
+    {
+      "id": "map",
+      "roman": "I",
+      "title": "The Marauder's Map",
+      "kicker": "CHAPTER I · SWEAR THE VOW",
+      "prompt": "Tap the blank parchment with your wand to swear the vow and awaken the map",
+      "revealed": "Messrs. Alcott & Vance are proud to present their Marauder's Map — watch two rival-house footprints stroll straight toward each other."
+    },
+    {
+      "id": "deluminator",
+      "roman": "II",
+      "title": "The Deluminator",
+      "kicker": "CHAPTER II · GUIDED HOME IN THE DARK",
+      "prompt": "Click the silver Deluminator to gather all five courtyard lamps—then release the light that guides two hearts together",
+      "revealed": "Not even the darkest November rain could keep them apart — one floating orb of light led him straight back to her."
+    },
+    {
+      "id": "pensieve",
+      "roman": "III",
+      "title": "The Pensieve",
+      "kicker": "CHAPTER III · SWIRLING SILVER MEMORIES",
+      "prompt": "Step into the Pensieve's swirling memories · click any floating vial to surface a 35mm photograph, or sweep the Invisibility Cloak to read hidden notes",
+      "revealed": "Eight real 35mm memories bottled in silver light — click the center basin to inspect full-screen."
+    },
+    {
+      "id": "sorting",
+      "roman": "IV",
+      "title": "The Sorting Hat",
+      "kicker": "CHAPTER IV · YOUR BANQUET HOUSE",
+      "prompt": "Answer two quick questions for the Sorting Hat to claim your House Crest and Great Hall banquet table",
+      "revealed": "Your House banner is raised in the Great Hall — ready to leave your footsteps on the Marauder's Map."
+    },
+    {
+      "id": "hall",
+      "roman": "V",
+      "title": "The Great Hall",
+      "kicker": "CHAPTER V · FLOATING CANDLES & LIVING MAP",
+      "prompt": "Click any strolling footprints to read a guest's Owl Post letter · send yours to walk onto the live map",
+      "revealed": "Every wedding guest walks across the Great Hall parchment beneath the enchanted candlelit ceiling."
+    }
+  ],
+  "houses": {
+    "gryffindor": {
+      "id": "gryffindor",
+      "name": "Gryffindor",
+      "table": "Table I · The Hearth & Goblet",
+      "motto": "Daring toasts, reckless dance floors & fiercely loyal hearts.",
+      "primary": "#8c1d28",
+      "accent": "#e4b856",
+      "ink": "#6b1520",
+      "soft": "rgba(182, 42, 54, 0.24)",
+      "verdict": "Ah — bold of heart and first onto the dance floor! Better be… GRYFFINDOR!"
+    },
+    "ravenclaw": {
+      "id": "ravenclaw",
+      "name": "Ravenclaw",
+      "table": "Table II · The Astronomy Arch",
+      "motto": "Wit beyond measure, midnight library notes & starlit banter.",
+      "primary": "#1d3d6e",
+      "accent": "#c89d66",
+      "ink": "#18335c",
+      "soft": "rgba(42, 86, 152, 0.24)",
+      "verdict": "Sharp eyes, secret riddles, and a mind full of stardust! Clearly… RAVENCLAW!"
+    },
+    "hufflepuff": {
+      "id": "hufflepuff",
+      "name": "Hufflepuff",
+      "table": "Table III · The Honey & Hearth",
+      "motto": "Warm butterbeer, extra treacle tart & unshakeable kindness.",
+      "primary": "#b8871c",
+      "accent": "#2b241d",
+      "ink": "#7c580e",
+      "soft": "rgba(214, 162, 44, 0.26)",
+      "verdict": "Warmest smile in the abbey and already eyeing the dessert cart! Obviously… HUFFLEPUFF!"
+    },
+    "slytherin": {
+      "id": "slytherin",
+      "name": "Slytherin",
+      "table": "Table IV · The Emerald Cloister",
+      "motto": "Impeccable velvet tailoring, vintage champagne & secret plots.",
+      "primary": "#1c543a",
+      "accent": "#c9d2d8",
+      "ink": "#14402c",
+      "soft": "rgba(34, 108, 74, 0.24)",
+      "verdict": "Impeccable taste, ambitious romance, and a secret soft spot! It must be… SLYTHERIN!"
+    }
+  },
+  "sortingQuestions": [
+    {
+      "q": "At midnight in the Great Hall, where will the Marauder's Map spot you?",
+      "options": [
+        { "label": "Leading an improvised champagne toast on the High Table", "house": "gryffindor" },
+        { "label": "Trading star charts & lore in a quiet stone alcove", "house": "ravenclaw" },
+        { "label": "Befriending the kitchen elves for warm treacle tart", "house": "hufflepuff" },
+        { "label": "Claiming the finest velvet booth with vintage Reserve", "house": "slytherin" }
+      ]
+    },
+    {
+      "q": "Which enchanted heirloom do you slip into the couple's gift trunk?",
+      "options": [
+        { "label": "A silver blade letter-opener that gleams near bad speeches", "house": "gryffindor" },
+        { "label": "A charmed self-writing quill for every future anniversary", "house": "ravenclaw" },
+        { "label": "A bottomless brass teapot of spiced autumn cider", "house": "hufflepuff" },
+        { "label": "An emerald-sealed vial of Liquid Luck (Felix Felicis)", "house": "slytherin" }
+      ]
+    }
+  ],
+  "horcruxes": [
+    {
+      "id": "diary",
+      "no": 1,
+      "name": "Tom Riddle's Diary",
+      "chapter": 0,
+      "hint": "Tucked in the ink-stained margins of Chapter I (The Marauder's Map).",
+      "note": "Inked inside its blank pages: “Theo pretended to misplace his notebook in the Restricted Section three Tuesdays running just to hear Bea laugh.”"
+    },
+    {
+      "id": "ring",
+      "no": 2,
+      "name": "Marvolo Gaunt's Ring",
+      "chapter": 0,
+      "hint": "Glinting quietly beside the Astronomy Tower crest on Chapter I (The Marauder's Map).",
+      "note": "A much happier ring now rests on Beatrice's left hand — antique gold, emerald-cut, and utterly curse-free."
+    },
+    {
+      "id": "locket",
+      "no": 3,
+      "name": "Salazar Slytherin's Locket",
+      "chapter": 1,
+      "hint": "Hidden in the misty stonework of Chapter II (The Deluminator) — clearest once the lamps dim.",
+      "note": "Opens not to Parseltongue, but to the exact words Theo whispered under a November umbrella: “Stay one more chapter.”"
+    },
+    {
+      "id": "cup",
+      "no": 4,
+      "name": "Helga Hufflepuff's Cup",
+      "chapter": 2,
+      "hint": "Resting on the candlelit stone rim of Chapter III (The Pensieve).",
+      "note": "Filled to the brim with warm spiced butterbeer for the Great Hall midnight toast."
+    },
+    {
+      "id": "diadem",
+      "no": 5,
+      "name": "Rowena Ravenclaw's Diadem",
+      "chapter": 2,
+      "hint": "Lost in the upper stonework of Chapter III (The Pensieve) — sweep the Invisibility Cloak if your eyes miss it.",
+      "note": "“Wit beyond measure is man's greatest treasure” — though Theo insists Bea's terrible puns outshine it easily."
+    },
+    {
+      "id": "nagini",
+      "no": 6,
+      "name": "Nagini",
+      "chapter": 3,
+      "hint": "Coiled quietly in the shadowed filigree beside the three-legged stool in Chapter IV (The Sorting Hat).",
+      "note": "Even a Slytherin prefect had to admit Gryffindor bravery won him over in the end."
+    },
+    {
+      "id": "scar",
+      "no": 7,
+      "name": "The Seventh Piece · Love's Mark",
+      "chapter": 4,
+      "hint": "Woven right into the High Table Deathly Hallows crest of Chapter V (The Great Hall).",
+      "note": "“After all this time?” — “Always.” You found all seven hidden pieces of their Room of Requirement!"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "m-1",
+      "src": "./photos/story-cloister.jpg",
+      "title": "After Curfew in the Cloister",
+      "location": "Northumberland Stone Cloister",
+      "note": "Two rival-house prefects finally walking the same corridor.",
+      "secret": "Hidden Cloak Note: Theo still remembers the exact stone arch where Bea tripped over her own scarf."
+    },
+    {
+      "id": "m-2",
+      "src": "./photos/theo-solo.jpg",
+      "title": "The Slytherin Conservator",
+      "location": "Oxford Cloister Pillar",
+      "note": "Theodore — keeper of antique inkwells and terribly kept secrets.",
+      "secret": "Hidden Cloak Note: He practiced his proposal speech in front of an empty library shelf six times."
+    },
+    {
+      "id": "m-3",
+      "src": "./photos/bea-solo.jpg",
+      "title": "The Gryffindor Astronomer",
+      "location": "Old Bodleian Stacks",
+      "note": "Beatrice — never met a star chart or curfew she couldn't outwit.",
+      "secret": "Hidden Cloak Note: She spotted Theo's footprints heading toward her desk weeks before he spoke."
+    },
+    {
+      "id": "m-4",
+      "src": "./photos/story-library.jpg",
+      "title": "Notes Across the Restricted Section",
+      "location": "Duke Humfrey's Reading Room",
+      "note": "Passing parchment riddles beneath flickering brass banker's lamps.",
+      "secret": "Hidden Cloak Note: Every single riddle ended in an excuse to split warm butterbeer at 9 PM."
+    },
+    {
+      "id": "m-5",
+      "src": "./photos/story-courtyard.jpg",
+      "title": "Where the Deluminator Led",
+      "location": "Rainy Abbey Cobblestones",
+      "note": "One November storm, five warm streetlamps, and sharing a single umbrella.",
+      "secret": "Hidden Cloak Note: The rain soaked both coats completely — neither of them hurried indoors."
+    },
+    {
+      "id": "m-6",
+      "src": "./photos/gallery-candles.jpg",
+      "title": "Beneath Floating Tapers",
+      "location": "Alnwick Abbey Great Hall",
+      "note": "Rehearsing their first waltz under warm golden candlelight.",
+      "secret": "Hidden Cloak Note: No floating orchestra needed — just an acoustic cello and two left feet."
+    },
+    {
+      "id": "m-7",
+      "src": "./photos/gallery-hands.jpg",
+      "title": "Sealed in Crimson Wax",
+      "location": "Candlelit Library Oak Table",
+      "note": "Antique emerald-cut gold beside their wax-sealed vows.",
+      "secret": "Hidden Cloak Note: Engraved inside the band: 'Always — 13 · XI · 2027'."
+    },
+    {
+      "id": "m-8",
+      "src": "./photos/gallery-twilight.jpg",
+      "title": "Always, By Castle Dusk",
+      "location": "Northumberland Abbey Archway",
+      "note": "Where mischief becomes managed and forever begins.",
+      "secret": "Hidden Cloak Note: Thank you for peering beneath the Invisibility Cloak, fellow Potterhead."
+    }
+  ],
+  "schedule": [
+    {
+      "time": "16:30",
+      "title": "Arrival by Owl Post & Spiced Butterbeer",
+      "detail": "Cloister lantern reception with warm spiced cider, butterbeer, and string quartet prelude."
+    },
+    {
+      "time": "17:30",
+      "title": "The Unbreakable Vows",
+      "detail": "Exchange of vows beneath the vaulted stone arches with blessings from the Alcott and Vance families."
+    },
+    {
+      "time": "19:00",
+      "title": "The Great Hall Candlelit Feast",
+      "detail": "Four House banquet tables beneath floating golden candles, autumn roast & treacle tart."
+    },
+    {
+      "time": "21:30",
+      "title": "Yule-Style First Dance & Midnight Mischief",
+      "detail": "Live waltz, Felix Felicis champagne tower, and dancing until the candles burn low."
+    }
+  ],
+  "attire": {
+    "title": "Wizarding Black-Tie & House Jewel Tones",
+    "note": "Evening tailoring, velvet jackets, or floor-length gowns inspired by candlelit stone and subtle House hues: oxblood, emerald, midnight sapphire, burnished ochre, and antique ivory.",
+    "swatches": [
+      { "name": "Gryffindor Oxblood", "hex": "#8c1d28" },
+      { "name": "Slytherin Emerald", "hex": "#1c543a" },
+      { "name": "Ravenclaw Sapphire", "hex": "#1d3d6e" },
+      { "name": "Hufflepuff Ochre", "hex": "#b8871c" },
+      { "name": "Parchment Ivory", "hex": "#efe4cc" }
+    ]
+  },
+  "wishes": [
+    {
+      "id": "hp-1",
+      "name": "Arthur & Molly Bell",
+      "city": "York",
+      "side": "Beatrice's side",
+      "attending": true,
+      "guests": 2,
+      "house": "gryffindor",
+      "message": "After years of watching a Gryffindor out-debate a Slytherin over treacle tart, we solemnly swear this is the happiest truce in history!"
+    },
+    {
+      "id": "hp-2",
+      "name": "Cedric & Maeve",
+      "city": "Edinburgh",
+      "side": "Theodore's side",
+      "attending": true,
+      "guests": 2,
+      "house": "hufflepuff",
+      "message": "Already spotted three hidden Horcruxes and nearly caught the Snitch! Save us seats near the butterbeer barrels at Table III."
+    },
+    {
+      "id": "hp-3",
+      "name": "Luna Hawthorne",
+      "city": "Oxford",
+      "side": "Both",
+      "attending": true,
+      "guests": 1,
+      "house": "ravenclaw",
+      "message": "The Pensieve memories made me tear up immediately. Wishing Theo & Bea a lifetime free of Nargles and full of starlit adventures."
+    },
+    {
+      "id": "hp-4",
+      "name": "Sebastian & Daphne",
+      "city": "London",
+      "side": "Theodore's side",
+      "attending": true,
+      "guests": 2,
+      "house": "slytherin",
+      "message": "Ten points to Slytherin for finally convincing Beatrice to share an umbrella — see you beneath the floating candles in Northumberland!"
+    },
+    {
+      "id": "hp-5",
+      "name": "Oliver & Clara Wood",
+      "city": "Glasgow",
+      "side": "Beatrice's side",
+      "attending": true,
+      "guests": 2,
+      "house": "gryffindor",
+      "message": "We promise not to talk Quidditch during the vows (mostly). Raising our goblets to the Alcott and Vance families!"
+    },
+    {
+      "id": "hp-6",
+      "name": "Rowan & Evelyn",
+      "city": "Cambridge",
+      "side": "Both",
+      "attending": true,
+      "guests": 2,
+      "house": "ravenclaw",
+      "message": "Tapping the Deluminator and watching the courtyard light travel straight to them was pure magic. Counting down the days to November!"
+    },
+    {
+      "id": "hp-7",
+      "name": "Gideon & Poppy",
+      "city": "Bath",
+      "side": "Beatrice's side",
+      "attending": false,
+      "guests": 0,
+      "house": "hufflepuff",
+      "message": "Sending our warmest owl post from Bath — may your home always glow as warmly as the Great Hall on a snowy night."
+    }
+  ]
+}

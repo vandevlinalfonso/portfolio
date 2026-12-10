@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No. 06 · Verso — Kenji &amp; Freya</title>
+  <meta name="description" content="A 5-plate two-sided backlit botanical folio for Kenji Sato &amp; Freya Lindqvist: peel the curling corner to flip Recto &amp; Verso, hold each sheet up to sunlit conservatory glass, inspect their 35mm pre-wedding contact sheet, and hang a backlit flower in the Edinburgh Palm House.">
+  <style>
+    :root {
+      --forest-deep: #0a100f;
+      --glass: rgba(14, 24, 22, 0.94);
+      --ivory: #fff9ec;
+      --ivory-soft: rgba(255, 248, 232, 0.78);
+      --ivory-dim: rgba(255, 248, 232, 0.48);
+      --gold: #dfb86a;
+      --gold-line: rgba(223, 184, 106, 0.42);
+      --hairline: rgba(255, 248, 232, 0.16);
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      --hand: 'Caveat', cursive;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: var(--forest-deep);
+      color: var(--ivory);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    #verso-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 1;
+      touch-action: none;
+    }
+
+    /* ---------- Whisper-Quiet Bare Editorial Top Margin (ZERO Pill Bars / Boxes!) ---------- */
+    #verso-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 44px;
+      padding: 0 26px;
+      z-index: 16;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(to bottom, rgba(10, 16, 15, 0.62), rgba(10, 16, 15, 0));
+      pointer-events: none;
+    }
+
+    .vh-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      pointer-events: auto;
+    }
+
+    .vh-link {
+      appearance: none;
+      border: none;
+      background: none;
+      color: var(--ivory-soft);
+      text-decoration: none;
+      font-family: var(--sans);
+      font-size: 10.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 0;
+      cursor: pointer;
+      border-bottom: 1px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
+      white-space: nowrap;
+    }
+    .vh-link:hover { color: var(--ivory); border-bottom-color: var(--gold); }
+
+    .vh-brand {
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: var(--ivory-dim);
+      white-space: nowrap;
+    }
+    .vh-brand em {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 15px;
+      letter-spacing: 0;
+      color: var(--ivory);
+    }
+
+    #vh-plate-label {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 240, 200, 0.68);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    /* ---------- Vertical Hairline Studio Folio Spine (I .. VI along far-left margin — ZERO pills!) ---------- */
+    #folio-spine {
+      position: fixed;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 15;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 8px 0;
+    }
+
+    .vs-spine-tick {
+      appearance: none;
+      border: none;
+      background: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 12px;
+      color: rgba(255, 248, 232, 0.36);
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+    .vs-spine-tick::before {
+      content: '';
+      width: 8px;
+      height: 1px;
+      background: currentColor;
+      transition: width 0.22s ease;
+    }
+    .vs-spine-tick:hover { color: rgba(255, 248, 232, 0.8); }
+    .vs-spine-tick.active {
+      color: var(--gold);
+    }
+    .vs-spine-tick.active::before {
+      width: 18px;
+    }
+
+    /* ---------- Quiet Hairline Toast ---------- */
+    #vs-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 58px;
+      transform: translateX(-50%) translateY(10px);
+      padding: 8px 18px;
+      border: 1px solid var(--gold-line);
+      background: var(--glass);
+      color: var(--ivory);
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 50;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    #vs-toast.on { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ---------- Overlays & Photographic Lightbox ---------- */
+    .vs-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(8, 14, 13, 0.78);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+    .vs-backdrop.open { opacity: 1; }
+
+    .vs-panel {
+      position: relative;
+      width: min(700px, 100%);
+      max-height: calc(100dvh - 36px);
+      overflow-y: auto;
+      background: var(--glass);
+      border: 1px solid var(--gold-line);
+      border-radius: 2px;
+      padding: 30px 32px;
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.6);
+      color: var(--ivory);
+    }
+    .vs-rsvp-panel { width: min(760px, 100%); }
+    .vs-wish-panel { width: min(530px, 100%); }
+
+    .vs-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--hairline);
+      background: rgba(14, 24, 22, 0.7);
+      color: var(--ivory-soft);
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 4;
+    }
+    .vs-close:hover { border-color: var(--gold); color: var(--ivory); }
+
+    .vs-kicker { font-size: 9.5px; font-weight: 500; letter-spacing: 0.15em; color: var(--gold); margin-bottom: 6px; }
+    .vs-heading { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 38px; line-height: 1.06; margin-bottom: 8px; }
+    .vs-lead { font-family: var(--serif); font-style: italic; font-size: 16.5px; line-height: 1.45; color: var(--ivory-soft); margin-bottom: 16px; }
+    .vs-countdown { display: inline-block; padding: 6px 12px; border: 1px solid var(--gold-line); font-size: 10px; letter-spacing: 0.14em; color: #ffe6ae; margin-bottom: 18px; }
+    .vs-two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .vs-bio-box { padding: 14px 16px; border: 1px solid var(--hairline); background: rgba(255, 248, 234, 0.03); }
+    .vs-bio-box h3 { font-family: var(--serif); font-style: italic; font-size: 22px; font-weight: 500; margin-bottom: 3px; }
+    .vs-parents { font-family: var(--serif); font-style: italic; font-size: 14px; color: var(--ivory-soft); margin-bottom: 10px; }
+    .vs-milestones { list-style: none; display: grid; gap: 6px; font-size: 11px; line-height: 1.45; color: var(--ivory-soft); }
+    .vs-milestones span { display: block; font-size: 9.5px; letter-spacing: 0.08em; color: var(--gold); }
+    .vs-divider-sec { padding-top: 15px; margin-top: 15px; border-top: 1px solid var(--hairline); }
+    .vs-venue { font-family: var(--serif); font-size: 21px; font-weight: 500; }
+    .vs-addr { font-size: 11.5px; color: var(--ivory-dim); margin-bottom: 6px; }
+    .vs-copy { font-size: 12px; line-height: 1.5; color: var(--ivory-soft); }
+    .vs-sched { display: grid; gap: 10px; }
+    .vs-sched-row { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 12px; }
+    .vs-time { font-size: 11.5px; font-weight: 500; color: var(--gold); padding-top: 2px; }
+    .vs-sched-title { font-size: 13px; font-weight: 500; margin-bottom: 2px; }
+    .vs-sched-sub { font-size: 11.5px; color: var(--ivory-soft); line-height: 1.45; }
+    .vs-swatch-line { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .vs-swatch-item { display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px; border: 1px solid var(--hairline); font-size: 10.5px; color: var(--ivory-soft); }
+    .vs-swatch-item i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+    .vs-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .vs-btn { appearance: none; padding: 10px 18px; border-radius: 2px; font-family: var(--sans); font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background 0.16s ease; }
+    .vs-btn-gold { background: var(--gold); border: 1px solid var(--gold); color: var(--forest-deep); }
+    .vs-btn-gold:hover { background: #fae0a4; }
+    .vs-btn-line { background: transparent; border: 1px solid var(--gold-line); color: var(--ivory); }
+    .vs-btn-line:hover { background: rgba(223, 184, 106, 0.12); }
+    .vs-full { width: 100%; }
+
+    .vs-wish-head { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+    .vs-wish-name { font-family: var(--serif); font-style: italic; font-size: 30px; font-weight: 500; margin-bottom: 8px; }
+    .vs-meta-strip { display: flex; flex-wrap: wrap; gap: 6px; }
+    .vs-meta-strip span { font-size: 10px; letter-spacing: 0.05em; padding: 3px 9px; border: 1px solid var(--hairline); color: var(--ivory-soft); }
+    .vs-quote { font-family: var(--serif); font-style: italic; font-size: 21px; line-height: 1.48; padding: 16px 18px; border-left: 2px solid var(--gold); background: rgba(255, 248, 234, 0.04); color: var(--ivory); }
+
+    .vs-rsvp-grid { display: grid; grid-template-columns: 196px minmax(0, 1fr); gap: 22px; align-items: start; }
+    .vs-preview-col { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+    .vs-preview-glass { width: 196px; height: 214px; border: 1px solid var(--gold-line); background: radial-gradient(circle at 50% 45%, rgba(62, 92, 82, 0.55), rgba(14, 22, 24, 0.92)); display: flex; align-items: center; justify-content: center; }
+    .vs-form { display: grid; gap: 12px; }
+    .vs-field-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+    .vs-field { display: grid; gap: 5px; font-size: 10.5px; letter-spacing: 0.05em; color: var(--ivory-soft); }
+    .vs-field input, .vs-field select, .vs-field textarea { width: 100%; padding: 8px 10px; border: 1px solid var(--hairline); border-radius: 2px; background: rgba(255, 248, 234, 0.06); color: var(--ivory); font-family: var(--sans); font-size: 12.5px; outline: none; }
+    .vs-field select option { background: #141c20; color: var(--ivory); }
+    .vs-field input:focus, .vs-field select:focus, .vs-field textarea:focus { border-color: var(--gold); }
+    .vs-option-grid, .vs-tint-grid { display: flex; flex-wrap: wrap; gap: 6px; }
+    .vs-opt, .vs-tint { appearance: none; display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border: 1px solid var(--hairline); background: transparent; color: var(--ivory-soft); font-family: var(--sans); font-size: 10.5px; cursor: pointer; }
+    .vs-tint i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .vs-opt.active, .vs-tint.active { border-color: var(--gold); background: rgba(223, 184, 106, 0.16); color: var(--ivory); }
+
+    /* 35mm Backlit Lightbox */
+    .vs-lb-shell { position: relative; width: min(1020px, 100%); max-height: calc(100dvh - 36px); display: flex; flex-direction: column; align-items: center; }
+    .vs-lb-stage { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 14px; align-items: center; width: 100%; }
+    .vs-lb-nav { appearance: none; width: 42px; height: 42px; border: 1px solid var(--hairline); background: rgba(14, 24, 22, 0.72); color: var(--ivory); font-size: 26px; line-height: 1; cursor: pointer; }
+    .vs-lb-nav:hover { border-color: var(--gold); color: var(--gold); }
+    .vs-lb-figure { margin: 0; background: var(--glass); border: 1px solid var(--gold-line); padding: 12px; text-align: center; }
+    .vs-lb-figure img { display: block; max-width: 100%; max-height: calc(100dvh - 150px); margin: 0 auto; object-fit: contain; }
+    .vs-lb-caption { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; padding: 12px 4px 2px; color: var(--ivory); text-align: left; }
+    .vs-lb-count { font-size: 10px; letter-spacing: 0.14em; color: var(--gold); margin-right: 10px; }
+    .vs-lb-caption strong { font-family: var(--serif); font-style: italic; font-size: 20px; font-weight: 500; }
+    .vs-lb-meta { display: flex; gap: 14px; font-size: 10.5px; letter-spacing: 0.06em; color: var(--ivory-soft); }
+
+    @media (max-width: 780px) {
+      #verso-header { padding: 0 14px; }
+      .vh-brand, #vh-plate-label { display: none; }
+      #folio-spine { display: none; }
+      .vs-two-col, .vs-rsvp-grid { grid-template-columns: 1fr; }
+      .vs-preview-glass { width: 100%; height: 176px; }
+      .vs-panel { padding: 22px 18px; }
+      .vs-lb-stage { grid-template-columns: 34px minmax(0, 1fr) 34px; gap: 8px; }
+      .vs-lb-nav { width: 34px; height: 34px; font-size: 20px; }
+    }
+  </style>
+  <script type="module" crossorigin src="../../../assets/vowsVerso-DhWli11-.js"></script>
+  <link rel="modulepreload" crossorigin href="../../../assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="stylesheet" crossorigin href="../../../assets/500-italic-CsN8FJ0O.css">
+  <link rel="stylesheet" crossorigin href="../../../assets/400-BpciznMz.css">
+  <link rel="stylesheet" crossorigin href="../../../assets/500-B1ena2Be.css">
+  <link rel="stylesheet" crossorigin href="../../../assets/400-Cj8Y1AJt.css">
+  <link rel="stylesheet" crossorigin href="../../../assets/600-B7Kmn5xs.css">
+</head>
+<body>
+  <canvas id="verso-canvas" aria-label="Two-sided backlit botanical folio wedding invitation for Kenji &amp; Freya"></canvas>
+
+  <header id="verso-header">
+    <div class="vh-group">
+      <a class="vh-link" href="../">← Vows</a>
+      <span class="vh-brand">No. 06 · <em>Verso</em></span>
+    </div>
+    <span id="vh-plate-label">I · Cover</span>
+    <div class="vh-group">
+      <button type="button" class="vh-link" id="nav-day">The Day</button>
+      <button type="button" class="vh-link" id="nav-rsvp">RSVP</button>
+      <button type="button" class="vh-link" id="nav-sound">Sound On</button>
+    </div>
+  </header>
+
+  <nav id="folio-spine" aria-label="Folio Plates">
+    <button type="button" class="vs-spine-tick active" data-plate="0" title="I · Cover">I</button>
+    <button type="button" class="vs-spine-tick" data-plate="1" title="II · Before They Met">II</button>
+    <button type="button" class="vs-spine-tick" data-plate="2" title="III · How They Met">III</button>
+    <button type="button" class="vs-spine-tick" data-plate="3" title="IV · 35mm Contact Sheet">IV</button>
+    <button type="button" class="vs-spine-tick" data-plate="4" title="V · The Wedding Day">V</button>
+    <button type="button" class="vs-spine-tick" data-plate="5" title="VI · The Keepsake Light Table">VI</button>
+  </nav>
+
+  <div id="vs-toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>

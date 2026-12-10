@@ -1,0 +1,231 @@
+{
+  "couple": {
+    "groom": {
+      "name": "Julian",
+      "fullName": "Julian Lindholm",
+      "parents": "son of Mr. & Mrs. Lindholm"
+    },
+    "bride": {
+      "name": "Hana",
+      "fullName": "Hana Sato",
+      "parents": "daughter of Mr. & Mrs. Sato"
+    },
+    "monogram": "J · H"
+  },
+  "hashtag": "#JulianAndHana",
+  "date": "2027-10-16T15:00:00+01:00",
+  "dateEnd": "2027-10-16T22:00:00+01:00",
+  "dateDisplay": "Saturday, October 16th, 2027",
+  "lid": {
+    "kicker": "A keepsake invitation from",
+    "clasp": "Unlatch the box",
+    "engraving": "Est. October 2027 · Lisbon"
+  },
+  "music": {
+    "mode": "synth",
+    "src": "",
+    "title": "Waltz for Two Windows (Original Comb Arrangement)"
+  },
+  "hud": {
+    "hints": [
+      "Wind the brass key on the right — or strum the steel tines.",
+      "Tap the glinting paper charms inside to unlatch the brass locket.",
+      "Touch any punched paper strip beside the box to roll a guest's 3 notes onto the drum.",
+      "Date, venue, dress code & calendar link live in The Day below."
+    ]
+  },
+  "movements": [
+    {
+      "id": "prelude",
+      "numeral": "I",
+      "year": "2019",
+      "title": "Before the first chord",
+      "caption": "Two lives turning on opposite halves of the same city — his drafting compass on one hill, her sketchbooks on another, waiting for the downbeat.",
+      "charm": {
+        "label": "The brass moon",
+        "note": "He used to walk home watching the moon rise over the river; she painted the very same crescent from her attic window."
+      }
+    },
+    {
+      "id": "rain",
+      "numeral": "II",
+      "year": "2021",
+      "title": "One awning, two strangers",
+      "caption": "A sudden October cloudburst outside a corner bookshop. One umbrella, two soaked sleeves, and a conversation that outlasted the rain by three hours.",
+      "charm": {
+        "label": "The bookshop lantern",
+        "note": "Neither of them ever finished the books they bought that afternoon. Both still keep the receipts."
+      }
+    },
+    {
+      "id": "bridge",
+      "numeral": "III",
+      "year": "2022",
+      "title": "The long way home",
+      "caption": "Every Friday they took the footbridge instead of the tram, letting the lanterns sway above the river until the last bakery closed.",
+      "charm": {
+        "label": "The paper boat",
+        "note": "Julian folded their tram tickets into a tiny boat on their third walk. It made it past two arches before surrendering."
+      }
+    },
+    {
+      "id": "seasons",
+      "numeral": "IV",
+      "year": "2023",
+      "title": "Four turns of the wheel",
+      "caption": "Spring petals in the courtyard, summer fireflies on the steps, autumn cedar, and winter tea — the year stopped feeling rushed once they shared it.",
+      "charm": {
+        "label": "The paper songbird",
+        "note": "A robin nested outside their kitchen sill that April and audited every single Sunday breakfast."
+      }
+    },
+    {
+      "id": "sundays",
+      "numeral": "V",
+      "year": "2025",
+      "title": "Small quiet rituals",
+      "caption": "Two chipped mugs on the balcony rail, warm cardamom buns, a record turning slow — the ordinary mornings that quietly became everything.",
+      "charm": {
+        "label": "The morning kettle",
+        "note": "Hana takes jasmine tea steeped exactly three minutes; Julian burns the first toast every single week without fail."
+      }
+    },
+    {
+      "id": "question",
+      "numeral": "VI",
+      "year": "2026",
+      "title": "The quietest yes",
+      "caption": "Under the glasshouse arches at dusk, with only the crickets listening, he opened a small wooden box. She answered before he finished the sentence.",
+      "charm": {
+        "label": "The glasshouse star",
+        "note": "He had practiced the speech for two weeks. In the end, he said five words and forgot the rest."
+      }
+    }
+  ],
+  "reveal": {
+    "gate": 3,
+    "guard": "Find {left} more glinting paper charm{s} inside the theater — or wind through to Movement VI — to unlatch the brass locket.",
+    "kicker": "The Encore · With all our love",
+    "line": "are getting married",
+    "promise": "To every quiet morning, every missed tram, and every song still waiting on the comb — we choose each other.",
+    "closing": "We cannot wait to share this afternoon with you."
+  },
+  "prints": [
+    {
+      "id": "bookshop",
+      "src": "",
+      "title": "After the rain",
+      "date": "October 2021",
+      "place": "Chiado, Lisbon",
+      "note": "Taken ten minutes after the storm cleared. You can still see my wet cuff holding the spare umbrella."
+    },
+    {
+      "id": "ferry",
+      "src": "",
+      "title": "The golden crossing",
+      "date": "June 2023",
+      "place": "Tagus River Ferry",
+      "note": "We missed the 5:15 boat and got the sunset one instead. Easily the best mistake of the summer."
+    },
+    {
+      "id": "kyoto",
+      "src": "",
+      "title": "Cedar & lanterns",
+      "date": "November 2024",
+      "place": "Higashiyama, Kyoto",
+      "note": "Meeting Hana's grandparents over roasted chestnuts and three pots of hojicha. Julian learned twelve polite phrases."
+    },
+    {
+      "id": "glasshouse",
+      "src": "",
+      "title": "Two minutes after yes",
+      "date": "October 2026",
+      "place": "Estufa Fria",
+      "note": "Our hands were shaking too much to focus the camera properly — somehow that made it our favorite frame."
+    }
+  ],
+  "details": {
+    "kicker": "The Day & Venue",
+    "events": [
+      { "name": "Garden Arrival & Strings", "time": "15:00 – 15:45", "place": "South Courtyard", "note": "Tea, citrus spritz & acoustic strings" },
+      { "name": "The Ceremony", "time": "16:00 – 17:00", "place": "The Glasshouse Pavilion", "note": "Unplugged · seated under the palms" },
+      { "name": "Candlelit Dinner & Dancing", "time": "18:00 – 22:00", "place": "The Orangerie Terrace", "note": "Long tables, toasts & late waltz" }
+    ],
+    "venue": {
+      "name": "The Glasshouse Conservatory",
+      "address": "14 Rua das Flores, 1200-194 Lisbon",
+      "mapsUrl": "https://maps.google.com/?q=Lisbon+Estufa+Fria"
+    },
+    "dressCode": {
+      "title": "Garden Formal",
+      "note": "Light breathable fabrics, comfortable shoes for garden gravel, and a light wrap for the evening breeze.",
+      "swatches": [
+        { "name": "Celadon", "hex": "#2f574d" },
+        { "name": "Champagne", "hex": "#d9be82" },
+        { "name": "Warm Linen", "hex": "#e8dec8" },
+        { "name": "Rosewood", "hex": "#b8685c" }
+      ]
+    },
+    "rsvp": { "deadline": "September 1st, 2027" },
+    "calendar": {
+      "title": "Julian & Hana's Wedding",
+      "description": "Garden Arrival at 15:00, Ceremony at 16:00, Candlelit Dinner & Dancing until 22:00. Dress code: Garden Formal. #JulianAndHana"
+    }
+  },
+  "wishes": [
+    {
+      "name": "Kenji & Yumi",
+      "side": "bride",
+      "attending": true,
+      "plusOnes": 1,
+      "song": "La Vie En Rose",
+      "motif": [0, 2, 4],
+      "message": "From Kyoto to Lisbon, we are bringing full hearts and comfortable dancing shoes. May your song never run out of spring."
+    },
+    {
+      "name": "Freja",
+      "side": "groom",
+      "attending": true,
+      "plusOnes": 0,
+      "song": "Harvest Moon",
+      "motif": [1, 3, 4],
+      "message": "I knew Julian was gone the moment he kept that bookshop receipt in his wallet. Welcome to the family, Hana!"
+    },
+    {
+      "name": "Mateo & Ines",
+      "side": "groom",
+      "attending": true,
+      "plusOnes": 1,
+      "song": "Beyond — Leon Bridges",
+      "motif": [2, 3, 0],
+      "message": "Already reserving our seats near the jasmine tea and the dancefloor. Counting down to October!"
+    },
+    {
+      "name": "Aunt Mei",
+      "side": "bride",
+      "attending": true,
+      "plusOnes": 0,
+      "song": "Moon River",
+      "motif": [4, 2, 0],
+      "message": "May your kitchen always smell of cardamom and your evenings stay as gentle as this melody."
+    },
+    {
+      "name": "Soren",
+      "side": "groom",
+      "attending": false,
+      "plusOnes": 0,
+      "song": "Here Comes the Sun",
+      "motif": [0, 3, 2],
+      "message": "Stuck on a ship crossing the Baltic, but I'll raise a mug at 16:00 sharp and listen to your chime from sea."
+    },
+    {
+      "name": "Clara",
+      "side": "bride",
+      "attending": true,
+      "plusOnes": 1,
+      "song": "September",
+      "motif": [3, 1, 4],
+      "message": "Two of the kindest souls I know, finally sharing one roof and one last dance. So thrilled for you both!"
+    }
+  ]
+}

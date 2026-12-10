@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>No. 07 · Fable — Arthur &amp; Camille</title>
+  <meta name="description" content="A fullscreen 3D papercut lightbox &amp; pop-up storybook film wedding invitation for Arthur Laurent &amp; Camille Moreau beside Lake Geneva.">
+  <style>
+    :root {
+      --plum-deep: #0b0716;
+      --velvet: rgba(18, 12, 34, 0.94);
+      --ivory: #fff9ee;
+      --ivory-soft: rgba(255, 246, 230, 0.84);
+      --ivory-dim: rgba(255, 244, 224, 0.54);
+      --gold: #e6bf6a;
+      --gold-line: rgba(230, 191, 106, 0.44);
+      --hairline: rgba(255, 244, 224, 0.16);
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      --hand: 'Caveat', cursive;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html, body {
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: var(--plum-deep);
+      color: var(--ivory);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    #fable-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 1;
+      touch-action: none;
+    }
+
+    /* Subtle cinema letterbox atmospheric scrim so subtitles & margin typography always glow crisply */
+    .fb-vignette {
+      position: fixed;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+      background:
+        linear-gradient(to bottom, rgba(10, 6, 22, 0.62) 0%, rgba(10, 6, 22, 0) 14%, rgba(10, 6, 22, 0) 68%, rgba(10, 6, 22, 0.78) 100%);
+    }
+
+    /* ---------- Whisper-Quiet Bare Top Margin (ZERO Pill Bars!) ---------- */
+    #fable-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 48px;
+      padding: 0 28px;
+      z-index: 16;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .fh-group {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      pointer-events: auto;
+    }
+    .fh-group:last-child {
+      justify-self: end;
+    }
+
+    .fh-link {
+      appearance: none;
+      border: none;
+      background: none;
+      color: var(--ivory-soft);
+      text-decoration: none;
+      font-family: var(--sans);
+      font-size: 10.5px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      padding: 4px 0;
+      cursor: pointer;
+      border-bottom: 1px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
+      white-space: nowrap;
+    }
+    .fh-link:hover { color: var(--ivory); border-bottom-color: var(--gold); }
+    .fh-link-gold { color: #f6d78e; }
+
+    .fh-brand {
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: var(--ivory-dim);
+      white-space: nowrap;
+    }
+    .fh-brand em {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 15.5px;
+      letter-spacing: 0;
+      color: var(--ivory);
+    }
+
+    #fh-act-label {
+      font-size: 10px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(255, 236, 190, 0.78);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    /* ---------- Quiet Vertical Star-Pip Spine Along Left Margin ---------- */
+    #fable-spine {
+      position: fixed;
+      left: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 15;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 13px;
+    }
+
+    .fb-spine-tick {
+      appearance: none;
+      border: none;
+      background: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 12px;
+      color: rgba(255, 244, 224, 0.36);
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+    .fb-spine-tick::before {
+      content: '✦';
+      font-style: normal;
+      font-size: 8px;
+      opacity: 0.5;
+      transition: transform 0.22s ease, opacity 0.22s ease;
+    }
+    .fb-spine-tick:hover { color: rgba(255, 244, 224, 0.9); }
+    .fb-spine-tick.active { color: var(--gold); }
+    .fb-spine-tick.active::before { transform: scale(1.45); opacity: 1; }
+
+    /* ---------- PROLOGUE CINEMA TITLE OVERLAY (Dissolves As You Fly Into The Arch) ---------- */
+    #fb-prologue {
+      position: fixed;
+      left: 50%;
+      top: 48%;
+      transform: translate(-50%, -50%);
+      z-index: 12;
+      text-align: center;
+      width: min(560px, 86vw);
+      transition: opacity 0.12s linear;
+    }
+
+    .fb-pro-kicker {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: #f6dc9b;
+      margin-bottom: 12px;
+      text-shadow: 0 2px 16px rgba(10, 5, 24, 0.9);
+    }
+
+    .fb-pro-title {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(48px, 7vw, 82px);
+      line-height: 1.02;
+      color: var(--ivory);
+      text-shadow: 0 8px 34px rgba(10, 5, 24, 0.85), 0 0 42px rgba(255, 232, 180, 0.28);
+      margin-bottom: 14px;
+    }
+
+    .fb-pro-sub {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: clamp(18px, 2.2vw, 23px);
+      line-height: 1.42;
+      color: rgba(255, 246, 232, 0.9);
+      text-shadow: 0 3px 20px rgba(10, 5, 24, 0.92);
+      margin-bottom: 28px;
+    }
+
+    #btn-begin-fable {
+      appearance: none;
+      padding: 13px 30px;
+      border: 1px solid rgba(244, 212, 140, 0.78);
+      background: rgba(20, 12, 36, 0.58);
+      backdrop-filter: blur(6px);
+      color: #fff6e2;
+      font-family: var(--sans);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.22s ease, color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+      box-shadow: 0 0 34px rgba(244, 206, 128, 0.22);
+    }
+    #btn-begin-fable:hover {
+      background: #ebd088;
+      color: #150d26;
+      transform: translateY(-1px);
+      box-shadow: 0 0 42px rgba(244, 206, 128, 0.45);
+    }
+
+    .fb-pro-hint {
+      margin-top: 16px;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 242, 218, 0.62);
+      text-shadow: 0 2px 12px rgba(8, 4, 20, 0.9);
+    }
+
+    /* ---------- FLOATING CINEMA FILM-PROLOGUE NARRATION (Zero Boxes / Zero Borders!) ---------- */
+    #fb-narration {
+      position: fixed;
+      left: 50%;
+      bottom: 34px;
+      transform: translateX(-50%);
+      width: min(740px, 88vw);
+      z-index: 11;
+      text-align: center;
+      pointer-events: none;
+      opacity: 0;
+    }
+
+    #fb-narr-kicker {
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #f4d286;
+      margin-bottom: 8px;
+      text-shadow: 0 2px 14px rgba(8, 4, 20, 0.95);
+    }
+
+    #fb-narr-line {
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 500;
+      font-size: clamp(20px, 2.35vw, 27px);
+      line-height: 1.38;
+      color: #fffaf0;
+      text-shadow: 0 4px 22px rgba(8, 4, 20, 0.98), 0 1px 4px rgba(0, 0, 0, 0.95);
+      margin-bottom: 8px;
+    }
+
+    #fb-narr-credit {
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: rgba(255, 242, 216, 0.74);
+      text-shadow: 0 2px 12px rgba(8, 4, 20, 0.95);
+    }
+
+    #fb-crown-links {
+      margin-top: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* ---------- CHAPTER V DEDICATED 35MM GALLERY WHISPER BAR ---------- */
+    #fb-gallery-hud {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%);
+      z-index: 12;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .fb-gal-meta {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 10px;
+      color: var(--ivory);
+      text-shadow: 0 2px 12px rgba(8, 4, 20, 0.95);
+    }
+    #fb-gal-count {
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+    }
+    #fb-gal-title {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 20px;
+    }
+
+    /* ---------- CHAPTER VI WISHING SKY WHISPER FOOTER ---------- */
+    #fb-sky-hud {
+      position: fixed;
+      left: 28px;
+      right: 28px;
+      bottom: 20px;
+      z-index: 12;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    #fb-sky-count {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 15.5px;
+      color: rgba(255, 244, 220, 0.82);
+      text-shadow: 0 2px 12px rgba(8, 4, 20, 0.95);
+    }
+    .fb-sky-actions {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    /* Floating Charm Hover Tooltip */
+    #fb-charm-tip {
+      position: fixed;
+      z-index: 25;
+      width: 244px;
+      padding: 10px 13px;
+      background: rgba(18, 11, 32, 0.94);
+      border: 1px solid var(--gold-line);
+      border-radius: 3px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity 0.16s ease, transform 0.16s ease;
+    }
+    #fb-charm-tip.on { opacity: 1; transform: translateY(0); }
+    #fb-charm-tip strong {
+      display: block;
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 500;
+      font-size: 16px;
+      color: var(--ivory);
+      margin-bottom: 3px;
+    }
+    #fb-charm-tip span {
+      display: block;
+      font-size: 11px;
+      line-height: 1.4;
+      color: rgba(246, 218, 158, 0.88);
+    }
+
+    /* 2px Golden Film Progress Hairline */
+    #fb-progress-track {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      z-index: 18;
+      background: rgba(255, 242, 214, 0.1);
+      pointer-events: none;
+    }
+    #fb-progress-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(to right, #b69ce6, #f5cb78);
+    }
+
+    /* ---------- Quiet Velvet Toast ---------- */
+    #fb-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 62px;
+      transform: translateX(-50%) translateY(10px);
+      padding: 9px 18px;
+      border: 1px solid var(--gold-line);
+      background: var(--velvet);
+      color: var(--ivory);
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 50;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    #fb-toast.on { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ---------- Velvet Overlays & 35mm Lightbox ---------- */
+    .fb-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(8, 5, 18, 0.8);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+    .fb-backdrop.open { opacity: 1; }
+
+    .fb-panel {
+      position: relative;
+      width: min(710px, 100%);
+      max-height: calc(100dvh - 36px);
+      overflow-y: auto;
+      background: var(--velvet);
+      border: 1px solid var(--gold-line);
+      border-radius: 3px;
+      padding: 30px 32px;
+      box-shadow: 0 32px 84px rgba(0, 0, 0, 0.65);
+      color: var(--ivory);
+    }
+    .fb-rsvp-panel { width: min(770px, 100%); }
+    .fb-wish-panel { width: min(530px, 100%); }
+
+    .fb-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--hairline);
+      background: rgba(18, 12, 34, 0.75);
+      color: var(--ivory-soft);
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      z-index: 4;
+    }
+    .fb-close:hover { border-color: var(--gold); color: var(--ivory); }
+
+    .fb-kicker { font-size: 9.5px; font-weight: 500; letter-spacing: 0.15em; color: var(--gold); margin-bottom: 6px; }
+    .fb-heading { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 38px; line-height: 1.06; margin-bottom: 8px; }
+    .fb-lead { font-family: var(--serif); font-style: italic; font-size: 16.5px; line-height: 1.45; color: var(--ivory-soft); margin-bottom: 16px; }
+    .fb-countdown { display: inline-block; padding: 6px 12px; border: 1px solid var(--gold-line); font-size: 10px; letter-spacing: 0.14em; color: #ffe5a6; margin-bottom: 18px; }
+
+    .fb-two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .fb-bio-box { padding: 14px 16px; border: 1px solid var(--hairline); background: rgba(255, 244, 224, 0.03); }
+    .fb-bio-box h3 { font-family: var(--serif); font-style: italic; font-size: 22px; font-weight: 500; margin-bottom: 3px; }
+    .fb-parents { font-family: var(--serif); font-style: italic; font-size: 14px; color: var(--ivory-soft); margin-bottom: 10px; }
+    .fb-milestones { list-style: none; display: grid; gap: 6px; font-size: 11px; line-height: 1.45; color: var(--ivory-soft); }
+    .fb-milestones span { display: block; font-size: 9.5px; letter-spacing: 0.08em; color: var(--gold); }
+
+    .fb-divider-sec { padding-top: 15px; margin-top: 15px; border-top: 1px solid var(--hairline); }
+    .fb-venue { font-family: var(--serif); font-size: 21px; font-weight: 500; }
+    .fb-addr { font-size: 11.5px; color: var(--ivory-dim); margin-bottom: 6px; }
+    .fb-copy { font-size: 12px; line-height: 1.5; color: var(--ivory-soft); }
+    .fb-sched { display: grid; gap: 10px; }
+    .fb-sched-row { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 12px; }
+    .fb-time { font-size: 11.5px; font-weight: 500; color: var(--gold); padding-top: 2px; }
+    .fb-sched-title { font-size: 13px; font-weight: 500; margin-bottom: 2px; }
+    .fb-sched-sub { font-size: 11.5px; color: var(--ivory-soft); line-height: 1.45; }
+
+    .fb-swatch-line { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+    .fb-swatch-item { display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px; border: 1px solid var(--hairline); font-size: 10.5px; color: var(--ivory-soft); }
+    .fb-swatch-item i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+
+    .fb-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .fb-btn { appearance: none; padding: 10px 18px; border-radius: 2px; font-family: var(--sans); font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background 0.16s ease; }
+    .fb-btn-gold { background: var(--gold); border: 1px solid var(--gold); color: var(--plum-deep); }
+    .fb-btn-gold:hover { background: #fbe1a2; }
+    .fb-btn-line { background: transparent; border: 1px solid var(--gold-line); color: var(--ivory); }
+    .fb-btn-line:hover { background: rgba(230, 191, 106, 0.14); }
+    .fb-full { width: 100%; }
+
+    .fb-wish-head { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+    .fb-wish-name { font-family: var(--serif); font-style: italic; font-size: 30px; font-weight: 500; margin-bottom: 8px; }
+    .fb-meta-strip { display: flex; flex-wrap: wrap; gap: 6px; }
+    .fb-meta-strip span { font-size: 10px; letter-spacing: 0.05em; padding: 3px 9px; border: 1px solid var(--hairline); color: var(--ivory-soft); }
+    .fb-quote { font-family: var(--serif); font-style: italic; font-size: 21px; line-height: 1.48; padding: 16px 18px; border-left: 2px solid var(--gold); background: rgba(255, 244, 224, 0.04); color: var(--ivory); }
+
+    .fb-rsvp-grid { display: grid; grid-template-columns: 196px minmax(0, 1fr); gap: 22px; align-items: start; }
+    .fb-preview-col { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+    .fb-preview-box {
+      width: 196px;
+      height: 214px;
+      border: 1px solid var(--gold-line);
+      background: radial-gradient(circle at 50% 45%, rgba(114, 72, 118, 0.56), rgba(16, 10, 28, 0.94));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .fb-form { display: grid; gap: 12px; }
+    .fb-field-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+    .fb-field { display: grid; gap: 5px; font-size: 10.5px; letter-spacing: 0.05em; color: var(--ivory-soft); }
+    .fb-field input, .fb-field select, .fb-field textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--hairline);
+      border-radius: 2px;
+      background: rgba(255, 244, 224, 0.06);
+      color: var(--ivory);
+      font-family: var(--sans);
+      font-size: 12.5px;
+      outline: none;
+    }
+    .fb-field select option { background: #19112b; color: var(--ivory); }
+    .fb-field input:focus, .fb-field select:focus, .fb-field textarea:focus { border-color: var(--gold); }
+
+    .fb-option-grid, .fb-tint-grid { display: flex; flex-wrap: wrap; gap: 6px; }
+    .fb-opt, .fb-tint {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border: 1px solid var(--hairline);
+      background: transparent;
+      color: var(--ivory-soft);
+      font-family: var(--sans);
+      font-size: 10.5px;
+      cursor: pointer;
+    }
+    .fb-tint i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .fb-opt.active, .fb-tint.active { border-color: var(--gold); background: rgba(230, 191, 106, 0.18); color: var(--ivory); }
+
+    /* 35mm Full-Screen Photographic Lightbox */
+    .fb-lb-shell { position: relative; width: min(1020px, 100%); max-height: calc(100dvh - 36px); display: flex; flex-direction: column; align-items: center; }
+    .fb-lb-stage { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 14px; align-items: center; width: 100%; }
+    .fb-lb-nav { appearance: none; width: 42px; height: 42px; border: 1px solid var(--hairline); background: rgba(18, 12, 34, 0.78); color: var(--ivory); font-size: 26px; line-height: 1; cursor: pointer; }
+    .fb-lb-nav:hover { border-color: var(--gold); color: var(--gold); }
+    .fb-lb-figure { margin: 0; background: var(--velvet); border: 1px solid var(--gold-line); padding: 12px; text-align: center; }
+    .fb-lb-figure img { display: block; max-width: 100%; max-height: calc(100dvh - 150px); margin: 0 auto; object-fit: contain; }
+    .fb-lb-caption { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; padding: 12px 4px 2px; color: var(--ivory); text-align: left; }
+    .fb-lb-count { font-size: 10px; letter-spacing: 0.14em; color: var(--gold); margin-right: 10px; }
+    .fb-lb-caption strong { font-family: var(--serif); font-style: italic; font-size: 20px; font-weight: 500; }
+    .fb-lb-meta { display: flex; gap: 14px; font-size: 10.5px; letter-spacing: 0.06em; color: var(--ivory-soft); }
+
+    @media (max-width: 780px) {
+      #fable-header {
+        display: flex;
+        justify-content: space-between;
+        height: calc(46px + env(safe-area-inset-top));
+        padding: env(safe-area-inset-top) 14px 0;
+      }
+      .fh-group { gap: 12px; }
+      .fh-link { font-size: 9.5px; letter-spacing: 0.08em; padding: 8px 0; }
+      .fh-brand, #fh-act-label { display: none; }
+
+      /* Mobile bottom horizontal chapter rail (thumb-accessible!) */
+      #fable-spine {
+        left: 50%;
+        top: auto;
+        bottom: calc(10px + env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+        padding: 4px 12px;
+      }
+      .fb-spine-tick {
+        font-size: 11.5px;
+        gap: 4px;
+        padding: 6px 2px;
+      }
+
+      #fb-prologue { width: min(340px, 86vw); top: 47%; }
+      .fb-pro-title { font-size: clamp(40px, 11vw, 56px); }
+      .fb-pro-sub { font-size: 17px; margin-bottom: 22px; }
+      #btn-begin-fable { padding: 13px 24px; font-size: 10.5px; }
+
+      #fb-narration {
+        bottom: calc(52px + env(safe-area-inset-bottom));
+        width: calc(100vw - 28px);
+      }
+      #fb-narr-line { font-size: clamp(17.5px, 4.6vw, 22px); line-height: 1.35; }
+      #fb-narr-credit { font-size: 10px; }
+      #fb-crown-links {
+        margin-top: 10px;
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      #fb-gallery-hud {
+        bottom: calc(50px + env(safe-area-inset-bottom));
+        width: calc(100vw - 24px);
+        gap: 12px;
+      }
+      #fb-gal-title { font-size: 17px; }
+
+      #fb-sky-hud {
+        left: 14px;
+        right: 14px;
+        bottom: calc(48px + env(safe-area-inset-bottom));
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+      }
+      #fb-sky-count { font-size: 13px; }
+      .fb-sky-actions { gap: 16px; }
+
+      #fb-toast {
+        bottom: calc(92px + env(safe-area-inset-bottom));
+        width: calc(100vw - 32px);
+        text-align: center;
+      }
+
+      .fb-two-col, .fb-rsvp-grid { grid-template-columns: 1fr; }
+      .fb-preview-box { width: 100%; height: 176px; }
+      .fb-panel { padding: 22px 16px; }
+      .fb-heading { font-size: 31px; }
+      .fb-lb-stage { grid-template-columns: 34px minmax(0, 1fr) 34px; gap: 6px; }
+      .fb-lb-nav { width: 34px; height: 34px; font-size: 20px; }
+      .fb-lb-figure { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="fable-canvas" aria-label="3D papercut lightbox &amp; pop-up storybook wedding invitation for Arthur &amp; Camille"></canvas>
+  <div class="fb-vignette" aria-hidden="true"></div>
+
+  <header id="fable-header">
+    <div class="fh-group">
+      <a class="fh-link" href="../">← Vows</a>
+      <span class="fh-brand">No. 07 · <em>Fable</em></span>
+    </div>
+    <span id="fh-act-label">Prologue</span>
+    <div class="fh-group">
+      <button type="button" class="fh-link fh-link-gold" id="nav-play">Play Fable</button>
+      <button type="button" class="fh-link" id="nav-day">The Day</button>
+      <button type="button" class="fh-link" id="nav-rsvp">RSVP</button>
+      <button type="button" class="fh-link" id="nav-sound">Sound On</button>
+    </div>
+  </header>
+
+  <nav id="fable-spine" aria-label="Storybook Chapters">
+    <button type="button" class="fb-spine-tick active" data-prog="0" title="Prologue">0</button>
+    <button type="button" class="fb-spine-tick" data-prog="1" title="I · Once Upon a Balcony">I</button>
+    <button type="button" class="fb-spine-tick" data-prog="2" title="II · Spoiler: No White Stallion">II</button>
+    <button type="button" class="fb-spine-tick" data-prog="3" title="III · The Fifth-Floor Power Outage">III</button>
+    <button type="button" class="fb-spine-tick" data-prog="4" title="IV · The Real Crown">IV</button>
+    <button type="button" class="fb-spine-tick" data-prog="5" title="V · Out of the Storybook (35mm Portraits)">V</button>
+    <button type="button" class="fb-spine-tick" data-prog="6" title="VI · Happily Ever After">VI</button>
+  </nav>
+
+  <!-- Opening Cinema Gate Overlay -->
+  <section id="fb-prologue" aria-label="Prologue">
+    <div class="fb-pro-kicker">No. 07 · A 3D Papercut Fable</div>
+    <h1 class="fb-pro-title">Arthur &amp; Camille</h1>
+    <p class="fb-pro-sub">Every girl is handed the same fairy tale.<br>Real life rarely reads the script.</p>
+    <button type="button" id="btn-begin-fable">▶ &nbsp;Begin the Fable</button>
+    <div class="fb-pro-hint">or scroll slowly to fly through</div>
+  </section>
+
+  <!-- Floating Film-Prologue Subtitles (Chapters I..IV) -->
+  <section id="fb-narration" aria-live="polite">
+    <div id="fb-narr-kicker"></div>
+    <p id="fb-narr-line"></p>
+    <div id="fb-narr-credit"></div>
+    <div id="fb-crown-links">
+      <button type="button" class="fh-link fh-link-gold" id="btn-crown-day">The Day &amp; Schedule →</button>
+      <button type="button" class="fh-link" id="btn-crown-gallery">Step Out of the Storybook · 35mm Portraits →</button>
+    </div>
+  </section>
+
+  <!-- Dedicated Chapter V 35mm Portrait Pavilion Whisper Bar -->
+  <section id="fb-gallery-hud" aria-label="35mm Pre-Wedding Portrait Controls">
+    <button type="button" class="fh-link" id="btn-gal-prev">‹ Prev</button>
+    <div class="fb-gal-meta">
+      <span id="fb-gal-count">01 / 08</span>
+      <span id="fb-gal-title">Where Real Life Won</span>
+    </div>
+    <button type="button" class="fh-link fh-link-gold" id="btn-gal-zoom">Inspect 35mm ↗</button>
+    <button type="button" class="fh-link" id="btn-gal-next">Next ›</button>
+    <button type="button" class="fh-link" id="btn-gal-sky">Pop-Up Kingdom →</button>
+  </section>
+
+  <!-- Chapter VI Pop-Up Storybook Kingdom Whisper Footer -->
+  <section id="fb-sky-hud" aria-label="Pop-Up Kingdom Controls">
+    <span id="fb-sky-count">7 backlit pop-up keepsakes glowing across their storybook kingdom</span>
+    <div class="fb-sky-actions">
+      <button type="button" class="fh-link" id="btn-sky-day">The Day &amp; Schedule</button>
+      <button type="button" class="fh-link fh-link-gold" id="btn-sky-rsvp">Craft a Pop-Up Keepsake · RSVP →</button>
+    </div>
+  </section>
+
+  <div id="fb-charm-tip" role="tooltip"></div>
+  <div id="fb-progress-track"><div id="fb-progress-fill"></div></div>
+  <div id="fb-toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/src/vows-fable.js"></script>
+</body>
+</html>

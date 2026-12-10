@@ -177,7 +177,9 @@ to swap a plate, replace a JPEG and edit `EXHIBIT_DATA` in `src/visions.js`.
 `/projects/vows/` is an index of invitation templates — each couple gets a
 different concept. **No. 01: Thread** lives at `/projects/vows/thread/`,
 **No. 02: Open House** at `/projects/vows/home/` (its full build spec
-is [projects/vows/home/SPEC.md](projects/vows/home/SPEC.md)).
+is [projects/vows/home/SPEC.md](projects/vows/home/SPEC.md)), and
+**No. 03: Music Box** at `/projects/vows/musicbox/` (spec:
+[projects/vows/musicbox/SPEC.md](projects/vows/musicbox/SPEC.md)).
 
 #### No. 01 — Thread (`/projects/vows/thread/`)
 
@@ -262,6 +264,24 @@ however many hundreds there are. Practical details are never gated
 `public/projects/vows/home/config.json`; store: `src/vows-home/store.js`
 (same BACKEND.md contract); spec:
 [projects/vows/home/SPEC.md](projects/vows/home/SPEC.md).
+
+#### No. 03 — Music Box (`/projects/vows/musicbox/`)
+
+Where Thread is cinema and Open House is architecture, **Music Box** is an
+heirloom mechanical instrument you hold and play. Unlatch the brass clasp on a
+sunlit celadon-lacquer box engraved with the guest's name (`?to=`), turn the
+brass winding key, and watch six multi-layer cut-paper (*tatebanko*) shadow-box
+movements turn in sync with a real plucked steel-comb melody (complete with
+spring-tension physics and natural *ritardando* slowdown, plus a one-tap
+Auto-wind mode). Guests can strum the 12 steel tines directly like a kalimba to
+send golden motes rising into the theater, discover glinting paper charms in
+each scene to unlatch the center brass locket for the Grand Encore reveal, flip
+3D keepsake prints, download a `.ics` calendar invite with dress code swatches,
+and **punch their own 3-note chime onto the spinning brass cylinder** when they
+RSVP — so every guest's wish literally becomes playable music on the drum.
+Config: `public/projects/vows/musicbox/config.json`; store:
+`src/vows-musicbox/store.js`; spec:
+[projects/vows/musicbox/SPEC.md](projects/vows/musicbox/SPEC.md).
 
 ### Lab — experimental UI (`/projects/lab/`)
 
@@ -362,11 +382,11 @@ lens, not just Home, and so do open tabs.
 
 ## Deployment — GitHub Pages
 
-`npm run deploy` builds `dist/` and pushes it to the `gh-pages` branch:
+`.github/workflows/deploy.yml` builds and deploys on every push to `main`:
 
 1. Push the repo to GitHub
-2. **Settings → Pages → Source: Deploy from a branch → `gh-pages` / root**
-3. `npm run deploy` → live at `https://<user>.github.io/<repo>/`
+2. **Settings → Pages → Source: GitHub Actions**
+3. Push to `main` → live at `https://<user>.github.io/<repo>/`
 
 `base: './'` in `vite.config.js` plus `import.meta.env.BASE_URL` data fetches
 mean it works from any subpath unchanged.

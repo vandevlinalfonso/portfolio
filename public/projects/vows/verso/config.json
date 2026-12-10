@@ -1,0 +1,293 @@
+{
+  "edition": "No. 06 · Verso",
+  "editionMeta": "THE VERSO EDITION · VOL. VI · EDINBURGH · SATURDAY, OCTOBER 9, 2027",
+  "couple": {
+    "groom": {
+      "name": "Kenji",
+      "full": "Kenji Sato",
+      "parents": "Second son of Mr. Hiroshi Sato & Mrs. Yumiko Sato",
+      "born": "Kyoto · May 18, 1995",
+      "craft": "Acoustic Architect",
+      "hometown": "Kyoto, Japan",
+      "sideTitle": "RECTO · THE GROOM",
+      "photo": "./photos/groom-solo.jpg",
+      "photoNote": "Roll #08 · Frame 11 — Old Town Sandstone Arch, Edinburgh",
+      "pullQuote": "“He always carried a quiet notebook and left room in the margin for whatever the evening sky was about to say.”",
+      "beforeSummary": "Grew up sketching rain on Kyoto temple eaves; moved abroad with a worn notebook and climbed Calton Hill every quiet Tuesday dusk.",
+      "story": [
+        "Born during Kyoto’s early summer rains, Kenji grew up beside his father Hiroshi’s cedar woodworking bench and his mother Yumiko’s shelves of old vinyl records. Long before he became an acoustic architect, he learned to measure a room not in square meters, but by how softly a voice settled inside it.",
+        "When work carried him overseas to Edinburgh in 2019, he kept one grounding habit: every Tuesday at 18:40, notebook tucked in his wool coat, he walked up the stone steps of Calton Hill to sketch the fading northern light before heading home."
+      ],
+      "milestones": [
+        { "year": "1995", "place": "Kyoto", "note": "Born to Hiroshi & Yumiko Sato beside cedar eaves and vinyl jazz." },
+        { "year": "2019", "place": "Edinburgh", "note": "Moved overseas to design quiet timber concert rooms." },
+        { "year": "2022", "place": "Tuesdays, 18:40", "note": "Same hillside stone bench every week, sketching an empty horizon." }
+      ]
+    },
+    "bride": {
+      "name": "Freya",
+      "full": "Freya Lindqvist",
+      "parents": "Eldest daughter of Mr. Henrik Lindqvist & Mrs. Astrid Lindqvist",
+      "born": "Gothenburg · October 3, 1996",
+      "craft": "35mm Film Photographer",
+      "hometown": "Gothenburg, Sweden",
+      "sideTitle": "VERSO · THE BRIDE",
+      "photo": "./photos/bride-solo.jpg",
+      "photoNote": "Roll #08 · Frame 19 — Calton Hill Railing, Golden Hour",
+      "pullQuote": "“She never rushed the light — she waited until the wind went still and the last exposure felt like a promise.”",
+      "beforeSummary": "Raised by Gothenburg's salty harbor light; chased golden hour across three cities with a battered 35mm camera every windy Thursday.",
+      "story": [
+        "Raised along Gothenburg’s misty harbor by Henrik and Astrid Lindqvist, Freya inherited her father’s battered Nikon FM2 at sixteen and promptly turned the family utility closet into a weekend darkroom. She learned early that the truest portraits happen in the quiet minute after people forget the lens.",
+        "Arriving in Edinburgh in 2020 with two suitcases and a box of Portra 400, she discovered a favorite windy stone railing overlooking the Firth of Forth — visiting every Thursday evening at 18:40, hoping to catch one last frame of gold."
+      ],
+      "milestones": [
+        { "year": "1996", "place": "Gothenburg", "note": "Born to Henrik & Astrid Lindqvist amid harbor mist and darkroom trays." },
+        { "year": "2020", "place": "Edinburgh", "note": "Arrived with two suitcases and a silver Nikon FM2, photographing northern dusk." },
+        { "year": "2022", "place": "Thursdays, 18:40", "note": "Same hillside railing every week, waiting for the final minute of light." }
+      ]
+    },
+    "monogram": "K · F",
+    "blessing": "With the joyful blessing of Mr. Hiroshi Sato & Mrs. Yumiko Sato, and Mr. Henrik Lindqvist & Mrs. Astrid Lindqvist"
+  },
+  "date": "2027-10-09T16:30:00+01:00",
+  "dateDisplay": "Saturday, October 9, 2027",
+  "dateShort": "09 · X · 2027",
+  "hashtag": "#KenjiAndFreya",
+  "venue": {
+    "name": "The Palm House Conservatory",
+    "region": "Royal Botanic Garden · Edinburgh",
+    "address": "Arboretum Place, Edinburgh EH3 5NZ, Scotland",
+    "note": "Private carriages gather at the West Gate at 16:00. Autumn wool tailoring or flowing silk is welcomed as twilight settles beneath the arched Victorian glass.",
+    "mapsUrl": "https://maps.google.com/?q=Royal+Botanic+Garden+Edinburgh"
+  },
+  "chapters": [
+    {
+      "roman": "I",
+      "tag": "2022 – 2023 · CALTON HILL",
+      "title": "Two Sides of the Same Week",
+      "lead": "For eighteen months they stood at the exact same hillside railing — missing each other by forty-eight hours.",
+      "body": "His sketches were always dated Tuesdays; her contact sheets were always stamped Thursdays. Friends joked later that they had already photographed the exact same clouds, the exact same distant harbor ferry, and the exact same autumn light without ever sharing a single frame.",
+      "photo": "./photos/story-hillside.jpg",
+      "frameNote": "Roll #14 · Frame 06 — Calton Hill Overlook, Autumn Dusk"
+    },
+    {
+      "roman": "II",
+      "tag": "OCTOBER 14, 2023 · THE DOWNPOUR",
+      "title": "A Torn Page & The Last Exposure",
+      "lead": "One sudden Saturday squall broke both of their schedules — and brought them under the same clear umbrella.",
+      "body": "When a sudden Scottish shower caught Freya switching film rolls in the open air, Kenji held his notebook open over her camera without a word. They ducked down the cobbled lane toward a tiny corner café, talked past closing time over two cold coffees, and never went back to separate days of the week.",
+      "photo": "./photos/story-rain-coffee.jpg",
+      "frameNote": "Roll #14 · Frame 24 — Victoria Street Cobbles After Rain"
+    },
+    {
+      "roman": "III",
+      "tag": "AUTUMN 2026 · ROYAL BOTANIC GARDEN",
+      "title": "Beneath the Arched Glass",
+      "lead": "Three autumns later, morning light streamed through the Palm House dome and answered every empty page.",
+      "body": "On a quiet October morning before the gardens opened to the public, Kenji led Freya beneath the soaring cast-iron arches of the Edinburgh Palm House. In his pocket was a single folded sheet printed on both sides — and a simple question: would she spend every sunset on the same side of the paper?",
+      "photo": "./photos/story-conservatory.jpg",
+      "frameNote": "Roll #21 · Frame 36 — The Palm House Dome, Morning Light"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g-1",
+      "src": "./photos/story-conservatory.jpg",
+      "title": "Under the Arched Glass",
+      "location": "Palm House Conservatory, Edinburgh",
+      "frame": "Portra 400 · Frame 36",
+      "category": "Conservatory",
+      "aspect": "landscape"
+    },
+    {
+      "id": "g-2",
+      "src": "./photos/groom-solo.jpg",
+      "title": "Quiet Margin — Kenji",
+      "location": "Old Town Sandstone Arch",
+      "frame": "Portra 400 · Frame 11",
+      "category": "Portraits",
+      "aspect": "portrait"
+    },
+    {
+      "id": "g-3",
+      "src": "./photos/bride-solo.jpg",
+      "title": "Golden Hour — Freya",
+      "location": "Calton Hill Railing",
+      "frame": "Portra 400 · Frame 19",
+      "category": "Portraits",
+      "aspect": "portrait"
+    },
+    {
+      "id": "g-4",
+      "src": "./photos/story-hillside.jpg",
+      "title": "Same Horizon at Last",
+      "location": "Calton Hill Overlook",
+      "frame": "Portra 400 · Frame 06",
+      "category": "Autumn Walk",
+      "aspect": "landscape"
+    },
+    {
+      "id": "g-5",
+      "src": "./photos/gallery-embrace.jpg",
+      "title": "Held in Morning Light",
+      "location": "Botanic Glasshouse Doorway",
+      "frame": "Portra 400 · Frame 29",
+      "category": "Conservatory",
+      "aspect": "portrait"
+    },
+    {
+      "id": "g-6",
+      "src": "./photos/story-rain-coffee.jpg",
+      "title": "After the Squall",
+      "location": "Old Town Cobbles",
+      "frame": "Portra 400 · Frame 24",
+      "category": "Autumn Walk",
+      "aspect": "landscape"
+    },
+    {
+      "id": "g-7",
+      "src": "./photos/gallery-hands.jpg",
+      "title": "Through Warm Light",
+      "location": "Botanic Garden Terrace",
+      "frame": "Portra 400 · Frame 31",
+      "category": "Conservatory",
+      "aspect": "portrait"
+    },
+    {
+      "id": "g-8",
+      "src": "./photos/gallery-walk.jpg",
+      "title": "The Long Avenue Home",
+      "location": "Royal Botanic Avenue",
+      "frame": "Portra 400 · Frame 34",
+      "category": "Autumn Walk",
+      "aspect": "landscape"
+    }
+  ],
+  "schedule": [
+    {
+      "time": "16:30",
+      "title": "Botanical Prelude & Tea",
+      "detail": "Roasted hojicha, Nordic cardamom buns, and solo cello beneath the arched Victorian glass."
+    },
+    {
+      "time": "17:30",
+      "title": "Vows Beneath the Dome",
+      "detail": "Exchange of vows and both families’ blessings as golden October light filters through the palm canopy."
+    },
+    {
+      "time": "19:00",
+      "title": "Candlelit Conservatory Supper",
+      "detail": "Seasonal Scottish, Japanese & Swedish tasting table shared beneath hanging glasshouse lanterns."
+    },
+    {
+      "time": "21:30",
+      "title": "First Dance & Night Garden",
+      "detail": "String quartet beneath the illuminated dome, espresso & whisky bar, and dancing into the autumn night."
+    }
+  ],
+  "attire": {
+    "title": "Botanical Evening Tailoring & Glasshouse Hues",
+    "note": "Formal evening tailoring or flowing autumn dresses inspired by our sunlit conservatory palette: deep pine, amber honey, dusty rosewood, slate, and warm parchment.",
+    "swatches": [
+      { "name": "Conservatory Pine", "hex": "#213a33" },
+      { "name": "Morning Honey", "hex": "#e2b262" },
+      { "name": "Pressed Rosewood", "hex": "#b46c6d" },
+      { "name": "Edinburgh Slate", "hex": "#334252" },
+      { "name": "Cotton Vellum", "hex": "#f2ece0" }
+    ]
+  },
+  "tints": [
+    { "id": "amber", "label": "Morning Honey", "hex": "#f2b866", "glow": "rgba(242, 184, 102, 0.55)" },
+    { "id": "rose", "label": "Pressed Rose", "hex": "#e27d87", "glow": "rgba(226, 125, 135, 0.52)" },
+    { "id": "cobalt", "label": "Harbor Blue", "hex": "#7ca3dc", "glow": "rgba(124, 163, 220, 0.52)" },
+    { "id": "emerald", "label": "Glasshouse Mint", "hex": "#7db89d", "glow": "rgba(125, 184, 157, 0.52)" },
+    { "id": "pearl", "label": "Sunlit Ivory", "hex": "#f7ebd0", "glow": "rgba(247, 235, 208, 0.58)" }
+  ],
+  "flowers": [
+    { "id": "sakura", "label": "Kyoto Sakura" },
+    { "id": "bluebell", "label": "Nordic Bluebell" },
+    { "id": "jasmine", "label": "Star Jasmine" },
+    { "id": "poppy", "label": "Autumn Poppy" },
+    { "id": "olive", "label": "Olive Sprig" },
+    { "id": "eucalyptus", "label": "Silver Eucalyptus" }
+  ],
+  "wishes": [
+    {
+      "id": "seed-1",
+      "name": "Mika & Ren Sato",
+      "city": "Kyoto",
+      "side": "Kenji's side",
+      "attending": true,
+      "guests": 2,
+      "flower": "sakura",
+      "tint": "rose",
+      "message": "Kenji filled entire notebooks with quiet skies — seeing Freya step under the conservatory arch beside him brought happy tears to Mom and Dad. Counting down to Edinburgh!"
+    },
+    {
+      "id": "seed-2",
+      "name": "Oskar & Linnea",
+      "city": "Gothenburg",
+      "side": "Freya's side",
+      "attending": true,
+      "guests": 2,
+      "flower": "bluebell",
+      "tint": "cobalt",
+      "message": "Holding the broadsheet up to the morning window gave us chills. Freya, you always waited for the truest light — and you found it."
+    },
+    {
+      "id": "seed-3",
+      "name": "Callum Reid",
+      "city": "Edinburgh",
+      "side": "Both",
+      "attending": true,
+      "guests": 1,
+      "flower": "eucalyptus",
+      "tint": "emerald",
+      "message": "As the café owner who watched you two talk past closing time after that October rain — I knew by cup two we'd be raising glasses in the Palm House!"
+    },
+    {
+      "id": "seed-4",
+      "name": "Yuki Tanaka",
+      "city": "Tokyo",
+      "side": "Kenji's side",
+      "attending": true,
+      "guests": 1,
+      "flower": "jasmine",
+      "tint": "amber",
+      "message": "Two hemispheres, one sunlit archway. Wishing Kenji and Freya a lifetime of quiet sketches, warm light, and laughter."
+    },
+    {
+      "id": "seed-5",
+      "name": "Maja & Erik Holm",
+      "city": "Stockholm",
+      "side": "Freya's side",
+      "attending": true,
+      "guests": 2,
+      "flower": "poppy",
+      "tint": "amber",
+      "message": "Packing our autumn coats and extra Portra rolls. May your home always glow like October light through conservatory glass."
+    },
+    {
+      "id": "seed-6",
+      "name": "Alistair & Fiona",
+      "city": "London",
+      "side": "Both",
+      "attending": true,
+      "guests": 2,
+      "flower": "olive",
+      "tint": "pearl",
+      "message": "Cannot wait to celebrate both families coming together from Kyoto and Gothenburg beneath the Edinburgh dome!"
+    },
+    {
+      "id": "seed-7",
+      "name": "Haruka Mori",
+      "city": "Osaka",
+      "side": "Kenji's side",
+      "attending": false,
+      "guests": 0,
+      "flower": "sakura",
+      "tint": "pearl",
+      "message": "Sending a pressed Kyoto blossom across the miles — holding this sheet up to my morning window and wishing you endless joy."
+    }
+  ]
+}

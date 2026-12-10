@@ -1,0 +1,329 @@
+{
+  "edition": "No. 07 · Fable",
+  "couple": {
+    "bride": {
+      "name": "Camille",
+      "full": "Camille Moreau",
+      "parents": "Eldest daughter of Mr. Marc Moreau & Mrs. Sophie Moreau",
+      "born": "Geneva · June 12, 1996",
+      "craft": "Children's Book Editor",
+      "hometown": "Geneva, Switzerland",
+      "photo": "./photos/camille-solo.jpg",
+      "dreamLine": "Grew up reading dog-eared fairy tales under a wool blanket — certain that one day a prince on a white stallion would ride right up to her balcony.",
+      "milestones": [
+        { "year": "1996", "place": "Geneva", "note": "Raised by Marc & Sophie Moreau amid tall bookshelves and Lake Geneva fog." },
+        { "year": "2019", "place": "Old Town", "note": "Became a children's book editor who still believed in happy endings." },
+        { "year": "2022", "place": "Fifth Floor", "note": "Carried armfuls of manuscripts up five flights whenever the lift broke." }
+      ]
+    },
+    "groom": {
+      "name": "Arthur",
+      "full": "Arthur Laurent",
+      "parents": "Second son of Mr. Olivier Laurent & Mrs. Claire Laurent",
+      "born": "Lyon · March 8, 1995",
+      "craft": "Bicycle Framebuilder & Coffee Roaster",
+      "hometown": "Lyon, France",
+      "photo": "./photos/arthur-solo.jpg",
+      "realityLine": "Life never sent a knight in gleaming armor. It sent Arthur — grease on his cuffs, a squeaky blue secondhand bicycle, burnt garlic bread, and zero grand speeches.",
+      "milestones": [
+        { "year": "1995", "place": "Lyon", "note": "Raised by Olivier & Claire Laurent beside espresso roasters and bike tools." },
+        { "year": "2020", "place": "Geneva", "note": "Opened a tiny bicycle frame workshop two streets from her bookshop." },
+        { "year": "2022", "place": "Rainy Tuesdays", "note": "Always carried a spare umbrella and an extra paper bag of warm brioche." }
+      ]
+    },
+    "monogram": "A · C",
+    "blessing": "With the joyful blessing of Mr. Olivier Laurent & Mrs. Claire Laurent, and Mr. Marc Moreau & Mrs. Sophie Moreau"
+  },
+  "date": "2027-09-18T16:30:00+02:00",
+  "dateDisplay": "Saturday, September 18, 2027",
+  "dateShort": "18 · IX · 2027",
+  "hashtag": "#ArthurAndCamille",
+  "venue": {
+    "name": "L'Orangerie du Lac",
+    "region": "Lake Geneva · Switzerland",
+    "address": "Route du Lac 42, 1820 Montreux, Switzerland",
+    "note": "Lakefront shuttle boats depart Montreux Pier at 15:45. A light velvet or wool wrap is welcomed for the starlit lakeside dusk.",
+    "mapsUrl": "https://maps.google.com/?q=Montreux+Lake+Geneva+Switzerland"
+  },
+  "acts": [
+    {
+      "id": "prologue",
+      "roman": "0",
+      "progress": 0,
+      "title": "Prologue",
+      "kicker": "NO. 07 · A 3D PAPERCUT FABLE"
+    },
+    {
+      "id": "castle",
+      "roman": "I",
+      "progress": 1,
+      "title": "Once Upon a Balcony",
+      "kicker": "CHAPTER I · THE FAIRY TALE SHE GREW UP WITH"
+    },
+    {
+      "id": "knight",
+      "roman": "II",
+      "progress": 2,
+      "title": "Spoiler: No White Stallion",
+      "kicker": "CHAPTER II · EXPECTATION VS. REAL LIFE"
+    },
+    {
+      "id": "rescue",
+      "roman": "III",
+      "progress": 3,
+      "title": "The Fifth-Floor Power Outage",
+      "kicker": "CHAPTER III · THE RESCUE NOT IN ANY BOOK"
+    },
+    {
+      "id": "crown",
+      "roman": "IV",
+      "progress": 4,
+      "title": "The Real Crown",
+      "kicker": "CHAPTER IV · HER UNEXPECTED PRINCE"
+    },
+    {
+      "id": "gallery",
+      "roman": "V",
+      "progress": 5,
+      "title": "Out of the Storybook",
+      "kicker": "CHAPTER V · 35MM PRE-WEDDING PORTRAITS"
+    },
+    {
+      "id": "sky",
+      "roman": "VI",
+      "progress": 6,
+      "title": "Happily Ever After",
+      "kicker": "CHAPTER VI · THEIR POP-UP STORYBOOK KINGDOM"
+    }
+  ],
+  "narration": [
+    {
+      "from": 0.45,
+      "to": 1.48,
+      "kicker": "CHAPTER I · ONCE UPON A BALCONY",
+      "line": "In a quiet bookshop town beside Lake Geneva, Camille Moreau grew up folded inside dog-eared fairy tales — certain that love would arrive with crystal towers and a prince riding out of the clouds.",
+      "credit": "Camille Moreau · Eldest daughter of Mr. Marc Moreau & Mrs. Sophie Moreau"
+    },
+    {
+      "from": 1.56,
+      "to": 1.92,
+      "kicker": "CHAPTER II · EXPECTATION",
+      "line": "Naturally, life was supposed to send a gleaming knight on a rearing white stallion…",
+      "credit": "Click the cardboard knight — or keep gliding forward"
+    },
+    {
+      "from": 1.94,
+      "to": 2.52,
+      "kicker": "CHAPTER II · REAL LIFE INSTEAD",
+      "line": "Life never read that script. It sent Arthur Laurent — grease on his cuffs, a squeaky blue secondhand bicycle, warm roasted coffee, and the gentlest laugh she had ever heard.",
+      "credit": "Arthur Laurent · Second son of Mr. Olivier Laurent & Mrs. Claire Laurent"
+    },
+    {
+      "from": 2.62,
+      "to": 3.48,
+      "kicker": "CHAPTER III · THE FIFTH-FLOOR POWER OUTAGE",
+      "line": "There was no dragon to slay and no tower to storm — only a Tuesday thunderstorm, a broken lift, and sharing warm brioche from a torn paper bag on the fifth-floor stairs until the lights returned.",
+      "credit": "Rue des Alpes · Geneva · One ordinary rainy Tuesday"
+    },
+    {
+      "from": 3.58,
+      "to": 4.48,
+      "kicker": "CHAPTER IV · THE REAL CROWN",
+      "line": "She never needed rescuing from a castle. She found the quiet, steady prince who shows up every rainy Tuesday — and together with both their families, they invite you to begin their real chapter beside Lake Geneva.",
+      "credit": "Saturday, September 18, 2027 · L'Orangerie du Lac · Montreux"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "f-1",
+      "src": "./photos/story-proposal.jpg",
+      "title": "Where Real Life Won",
+      "location": "L'Orangerie du Lac, Lake Geneva",
+      "note": "No crystal castle — just golden alpine light and two steady hands.",
+      "frame": "Plate 01 · Portra 400"
+    },
+    {
+      "id": "f-2",
+      "src": "./photos/camille-solo.jpg",
+      "title": "The Girl With the Storybook",
+      "location": "Geneva Old Town Bookshop",
+      "note": "Camille — still keeping dog-eared fairy tales beside her desk.",
+      "frame": "Plate 02 · Portra 400"
+    },
+    {
+      "id": "f-3",
+      "src": "./photos/arthur-solo.jpg",
+      "title": "The Squeaky Blue Bicycle",
+      "location": "Croix-Rousse, Lyon",
+      "note": "Arthur — zero armor, infinite patience, best espresso in town.",
+      "frame": "Plate 03 · Portra 400"
+    },
+    {
+      "id": "f-4",
+      "src": "./photos/story-stairwell.jpg",
+      "title": "Fifth-Floor Brioche",
+      "location": "Rue des Alpes Stairwell",
+      "note": "The power outage that turned a miserable Tuesday into their favorite story.",
+      "frame": "Plate 04 · Portra 400"
+    },
+    {
+      "id": "f-5",
+      "src": "./photos/story-bicycle.jpg",
+      "title": "No White Stallion Needed",
+      "location": "Lake Geneva Autumn Promenade",
+      "note": "Two wheels, golden plane leaves, and walking home the long way.",
+      "frame": "Plate 05 · Portra 400"
+    },
+    {
+      "id": "f-6",
+      "src": "./photos/gallery-dance.jpg",
+      "title": "Midnight Without a Curfew",
+      "location": "Lakeside Stone Terrace",
+      "note": "No glass slippers lost — and nobody rushing home at twelve.",
+      "frame": "Plate 06 · Portra 400"
+    },
+    {
+      "id": "f-7",
+      "src": "./photos/gallery-hands.jpg",
+      "title": "Her Quiet Promise",
+      "location": "Montreux Stone Parapet",
+      "note": "Golden lake light spilling across their intertwined fingers.",
+      "frame": "Plate 07 · Portra 400"
+    },
+    {
+      "id": "f-8",
+      "src": "./photos/gallery-twilight.jpg",
+      "title": "After the Last Chapter",
+      "location": "Lake Geneva Blue Hour",
+      "note": "Where the storybook ends and their real life begins.",
+      "frame": "Plate 08 · Portra 400"
+    }
+  ],
+  "schedule": [
+    {
+      "time": "16:30",
+      "title": "Lakeside Champagne & String Prelude",
+      "detail": "Warm brioche, Lake Geneva white wines, and acoustic harp along the sunlit stone terrace."
+    },
+    {
+      "time": "17:30",
+      "title": "Vows Beneath the Orangerie Arches",
+      "detail": "Exchange of vows and blessings from the Laurent and Moreau families as golden light crosses the water."
+    },
+    {
+      "time": "19:00",
+      "title": "Candlelit Storybook Supper",
+      "detail": "French-Swiss autumn tasting menu, family toasts, and glowing papercut table lanterns."
+    },
+    {
+      "time": "21:30",
+      "title": "First Dance & Midnight Without a Curfew",
+      "detail": "Live quartet, espresso & pastry cart, and dancing beneath the starry Lake Geneva sky."
+    }
+  ],
+  "attire": {
+    "title": "Midnight Storybook & Candlelit Tailoring",
+    "note": "Evening tailoring or flowing silk gowns in twilight hues: midnight plum, champagne gold, dusty rose, soft ivory, and alpine slate.",
+    "swatches": [
+      { "name": "Midnight Violet", "hex": "#231c3d" },
+      { "name": "Storybook Gold", "hex": "#e4bd68" },
+      { "name": "Velvet Rose", "hex": "#a85064" },
+      { "name": "Candlelit Peach", "hex": "#edb082" },
+      { "name": "Moonlit Ivory", "hex": "#f6efe4" }
+    ]
+  },
+  "glowTints": [
+    { "id": "honey", "label": "Candle Honey", "hex": "#f5cb78", "halo": "rgba(245, 203, 120, 0.65)" },
+    { "id": "rose", "label": "Storybook Rose", "hex": "#e48c9e", "halo": "rgba(228, 140, 158, 0.6)" },
+    { "id": "moon", "label": "Moonlit Ivory", "hex": "#f8f0dc", "halo": "rgba(248, 240, 220, 0.68)" },
+    { "id": "lilac", "label": "Twilight Lilac", "hex": "#b79ee6", "halo": "rgba(183, 158, 230, 0.6)" },
+    { "id": "peach", "label": "Warm Apricot", "hex": "#f2a47a", "halo": "rgba(242, 164, 122, 0.62)" }
+  ],
+  "charms": [
+    { "id": "turret", "label": "Castle Turret" },
+    { "id": "cottage", "label": "Lakeside Cottage" },
+    { "id": "storybook", "label": "Open Storybook" },
+    { "id": "arbor", "label": "Rose Arbor" },
+    { "id": "crown", "label": "Storybook Crown" },
+    { "id": "bicycle", "label": "Squeaky Bicycle" }
+  ],
+  "wishes": [
+    {
+      "id": "seed-1",
+      "name": "Chloé Moreau",
+      "city": "Geneva",
+      "side": "Camille's side",
+      "attending": true,
+      "guests": 2,
+      "charm": "turret",
+      "tint": "honey",
+      "message": "As Camille's little sister, I watched her read 400 fairy tales — and Arthur showing up on his squeaky blue bicycle beat every single prince in print!"
+    },
+    {
+      "id": "seed-2",
+      "name": "Julien & Léa",
+      "city": "Lyon",
+      "side": "Arthur's side",
+      "attending": true,
+      "guests": 2,
+      "charm": "bicycle",
+      "tint": "peach",
+      "message": "Arthur once said he'd never be a romantic hero, then walked half an hour in pouring rain just to bring Camille warm brioche. Cannot wait for Lake Geneva!"
+    },
+    {
+      "id": "seed-3",
+      "name": "Hélène & Pierre",
+      "city": "Lausanne",
+      "side": "Both",
+      "attending": true,
+      "guests": 2,
+      "charm": "cottage",
+      "tint": "moon",
+      "message": "Watching the cardboard knight tip straight onto the stage floor made us burst out laughing! Wishing you a lifetime of unhurried mornings and zero curfews."
+    },
+    {
+      "id": "seed-4",
+      "name": "Matilde Rossi",
+      "city": "Zurich",
+      "side": "Camille's side",
+      "attending": true,
+      "guests": 1,
+      "charm": "arbor",
+      "tint": "rose",
+      "message": "The best stories are never the ones with glass slippers — they're the ones where two people laugh on the stairwell in the dark."
+    },
+    {
+      "id": "seed-5",
+      "name": "Nicolas & Emma",
+      "city": "Paris",
+      "side": "Arthur's side",
+      "attending": true,
+      "guests": 2,
+      "charm": "storybook",
+      "tint": "honey",
+      "message": "Raising our glasses to the Laurent and Moreau families! May your home always smell of fresh roasted coffee and warm paper pages."
+    },
+    {
+      "id": "seed-6",
+      "name": "Sébastien Blanc",
+      "city": "Annecy",
+      "side": "Both",
+      "attending": true,
+      "guests": 2,
+      "charm": "crown",
+      "tint": "lilac",
+      "message": "Counting down the days to September by Lake Geneva — so thrilled to celebrate our favorite unlikely fairy tale!"
+    },
+    {
+      "id": "seed-7",
+      "name": "Claire & Hugo",
+      "city": "Bordeaux",
+      "side": "Arthur's side",
+      "attending": false,
+      "guests": 0,
+      "charm": "cottage",
+      "tint": "peach",
+      "message": "Sending a glowing miniature cottage from Bordeaux — wishing Arthur & Camille endless joy, adventure, and laughter."
+    }
+  ]
+}

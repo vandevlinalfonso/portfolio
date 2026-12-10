@@ -28,8 +28,8 @@ const WORKS = [
   {
     href: './vows/',
     title: 'Vows',
-    desc: 'A collection of interactive wedding invitations: each couple gets a different concept. No. 01: a continuous film opened by a red thread. No. 02: an explorable apartment where every object holds a memory.',
-    tags: ['Interaction design', 'Canvas film', 'Config template'],
+    desc: 'A collection of interactive wedding invitations: each couple gets a different concept. No. 01: a continuous film opened by a red thread. No. 02: an explorable apartment where every object holds a memory. No. 03: a wind-up heirloom music box where guests punch chimes onto their song. No. 04: a fullscreen amber-lit darkroom with liquid developer physics and a brass magnifying glass. No. 05: an unfolding linen puzzle-letter with Matteo and Sofia perspectives that opens into a 3D pop-up terrace and living coastal atlas. No. 06: a five-plate two-sided backlit botanical folio where peeling the curling corner flips Recto and Verso and lifting each sheet to morning light fuses their portraits, story, and 35mm pre-wedding contact sheet before opening into a backlit studio light table. No. 07: a fullscreen 3D papercut lightbox and pop-up storybook film where folding away fairy-tale props warms the light to reveal her unexpected prince and builds a backlit pop-up storybook kingdom of guest keepsakes beside Lake Geneva. No. 08: a Harry Potter wedding spellbook featuring an awakening Marauder’s Map, a Polyjuice Potion switcher and transforming Room of Requirement that reshapes every visit between Theo’s and Bea’s sides of the story, a Forbidden Forest silver Deluminator & Silver Stag Patronus, a swirling 35mm Pensieve with Invisibility Cloak lens, a talking Sorting Hat, seven hidden Horcruxes, a catchable Golden Snitch, and live strolling guest footsteps across the Great Hall.',
+    tags: ['Interaction design', 'Canvas & fluid sim', 'Procedural audio', 'Config template'],
     year: '2026',
     status: 'Live',
     peek: { gradient: 'linear-gradient(135deg, #f7ece4, #efc8c4 55%, #d9a05b)', label: 'L ♥ S', color: '#7a3b3b' }

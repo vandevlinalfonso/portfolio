@@ -1,9 +1,11 @@
 -- ============================================================
 -- Vows collection — database schema (Postgres / Supabase-ready)
 --
--- One database serves BOTH invitation templates:
---   template = 'thread'  → /projects/vows/thread/  (lantern wishes)
---   template = 'home'    → /projects/vows/home/    (dictionary entries)
+-- One database serves ALL invitation templates:
+--   template = 'thread'    → /projects/vows/thread/    (lantern wishes)
+--   template = 'home'      → /projects/vows/home/      (gallery wall frames)
+--   template = 'musicbox'  → /projects/vows/musicbox/  (brass drum chimes; `word` stores 3-note motif)
+--   template = 'lightbox'  → /projects/vows/lightbox/  (cut-paper lanterns; `word` stores "<stencil>:<tint>")
 --
 -- Two tables:
 --   guests  — the invitation list. Each guest gets a private link
@@ -25,7 +27,7 @@ create extension if not exists pgcrypto;  -- gen_random_uuid()
 
 create table if not exists public.guests (
   id            uuid primary key default gen_random_uuid(),
-  template      text not null check (template in ('thread', 'home')),
+  template      text not null check (template in ('thread', 'home', 'musicbox', 'lightbox')),
   -- the private link token, e.g. 'tante-mira-x4k2'. Keep it unguessable
   -- enough that guests can't stumble into each other's greetings.
   slug          text not null unique check (slug ~ '^[a-z0-9-]{3,60}$'),
@@ -45,7 +47,7 @@ create index if not exists guests_template_idx on public.guests (template);
 
 create table if not exists public.wishes (
   id          uuid primary key default gen_random_uuid(),
-  template    text not null check (template in ('thread', 'home')),
+  template    text not null check (template in ('thread', 'home', 'musicbox', 'lightbox')),
   -- set when the guest came through a ?g= link; null for open links
   guest_id    uuid references public.guests (id) on delete set null,
   name        text not null check (char_length(name) between 1 and 60),

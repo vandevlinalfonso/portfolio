@@ -1,0 +1,216 @@
+{
+  "edition": "No. 04 · Darkroom",
+  "rollCode": "ROLL 04 · ILFORD HP5+ 400",
+  "couple": {
+    "groom": { "name": "Rowan", "full": "Rowan Mercer" },
+    "bride": { "name": "Clara", "full": "Clara Lindqvist" },
+    "initials": "R & C"
+  },
+  "date": "2027-11-13T16:30:00-08:00",
+  "dateDisplay": "Saturday, November 13, 2027",
+  "dateShort": "13 · XI · 2027",
+  "venue": {
+    "name": "The Foundry Conservatory",
+    "address": "418 NW Alder Street, Portland, Oregon",
+    "note": "Glasshouse doors open at 4:30 pm. Warm coats advised for the courtyard lantern toast.",
+    "mapsUrl": "https://maps.google.com/?q=418+NW+Alder+St+Portland+OR"
+  },
+  "schedule": [
+    { "time": "16:30", "title": "Arrival & First Light", "detail": "Mulled cider in the fern nave while the glass roof dims to twilight." },
+    { "time": "17:15", "title": "The Vows Beneath the Arches", "detail": "String quartet and spoken vows beneath the central conservatory dome." },
+    { "time": "18:30", "title": "Long-Table Candlelit Supper", "detail": "Seasonal Pacific Northwest harvest dinner, natural wine, and toasts." },
+    { "time": "21:00", "title": "Portrait Booth & Late Dancing", "detail": "Live 35mm darkroom portraits, warm espresso martinis, and records until midnight." }
+  ],
+  "attire": {
+    "title": "Evening Darkroom & Botanical",
+    "note": "Rich wool, velvet, silk, or crisp black tie optional — wear something warm enough for a November conservatory evening.",
+    "swatches": [
+      { "name": "Selenium Ink", "hex": "#19171c" },
+      { "name": "Warm Sepia", "hex": "#6a4c39" },
+      { "name": "Amber Ochre", "hex": "#a46b38" },
+      { "name": "Conservatory Moss", "hex": "#2f4038" },
+      { "name": "Fiber Ivory", "hex": "#e8dfd1" }
+    ]
+  },
+  "frames": [
+    {
+      "id": "awning",
+      "code": "01A",
+      "year": "2022",
+      "title": "Under One Awning",
+      "location": "Powell's Corner, Portland",
+      "meta": "35mm · f/2.0 · 1/60s",
+      "caption": "A November cloudburst trapped two strangers beneath a narrow canvas awning — one holding an old rangefinder, the other cradling a wet folio of etchings.",
+      "loupeNotes": [
+        { "x": 0.34, "y": 0.42, "tag": "EXPOSURE NOTE", "text": "f/2.0 · rain struck the lens just as she laughed" },
+        { "x": 0.67, "y": 0.66, "tag": "MARGIN", "text": "her dry umbrella stayed folded the whole half hour" }
+      ]
+    },
+    {
+      "id": "window",
+      "code": "08A",
+      "year": "2023",
+      "title": "The Borrowed Roll",
+      "location": "Hawthorne Morning Table",
+      "meta": "50mm · f/2.8 · 1/125s",
+      "caption": "She returned his spare 35mm roll with twelve frames still unshot. Between slatted morning sunlight and cooling porcelain cups, neither hurried to finish the film.",
+      "loupeNotes": [
+        { "x": 0.31, "y": 0.54, "tag": "DODGE +1/2", "text": "hold back the cup steam so the light bars stay crisp" },
+        { "x": 0.68, "y": 0.46, "tag": "MARGIN", "text": "the receipt from this café still lives inside his camera bag" }
+      ]
+    },
+    {
+      "id": "pier",
+      "code": "14A",
+      "year": "2024",
+      "title": "Coastal Fog at Dawn",
+      "location": "Astoria Timber Pier",
+      "meta": "35mm · f/5.6 · 1/250s",
+      "caption": "We drove two hours before sunrise for a storm that never cleared. In the silver salt fog, the coast narrowed to wet timber and footsteps falling into the same cadence.",
+      "loupeNotes": [
+        { "x": 0.48, "y": 0.34, "tag": "BURN +1 STOP", "text": "keep the sea mist luminous behind the furthest piling" },
+        { "x": 0.64, "y": 0.72, "tag": "46.1879° N", "text": "first morning we sketched a house with a shared darkroom" }
+      ]
+    },
+    {
+      "id": "conservatory",
+      "code": "22A",
+      "year": "2025",
+      "title": "The Conservatory Key",
+      "location": "The Foundry Glasshouse",
+      "meta": "28mm · f/4.0 · 1/125s",
+      "caption": "Through wrought-iron ribs and rain-beaded glass, winter ferns caught the low northern sun. We stood under the tallest arch and promised to return with everyone we love.",
+      "loupeNotes": [
+        { "x": 0.37, "y": 0.35, "tag": "LIGHT STUDY", "text": "northern sun clears the ridge at 4:30 pm in November" },
+        { "x": 0.66, "y": 0.62, "tag": "FLOOR PLAN", "text": "the long supper tables sit right beneath this arch" }
+      ]
+    },
+    {
+      "id": "double",
+      "code": "29A",
+      "year": "2026",
+      "title": "Double Exposure",
+      "location": "Two Negatives, One Frame",
+      "meta": "50mm · DOUBLE EXP.",
+      "doubleExposure": true,
+      "caption": "Two separate portraits accidentally wound onto the same piece of film — slide the negative carrier into alignment to bring Rowan and Clara into a single frame.",
+      "loupeNotes": [
+        { "x": 0.50, "y": 0.35, "tag": "11:42 PM", "text": "the ring box was hidden inside an empty Ilford canister" },
+        { "x": 0.70, "y": 0.67, "tag": "PRINT ORDER", "text": "do not crop — preserve the raw film rebate" }
+      ]
+    },
+    {
+      "id": "proof",
+      "code": "36A",
+      "year": "2027",
+      "title": "The Master Proof",
+      "location": "November 13 · Portland",
+      "meta": "FINAL CONTACT PROOF",
+      "isMasterProof": true,
+      "caption": "The final frame on Roll 04 is an open invitation. Expose your own pressed-botanical photogram under the enlarger and clip your note onto our drying line.",
+      "loupeNotes": [
+        { "x": 0.27, "y": 0.28, "tag": "PROOF OK", "text": "approved for print — R & C" },
+        { "x": 0.72, "y": 0.74, "tag": "418 NW ALDER", "text": "doors open 4:30 pm · bring a favorite story" }
+      ]
+    }
+  ],
+  "specimens": [
+    { "id": "olive", "label": "Olive Sprig" },
+    { "id": "fern", "label": "Pressed Fern" },
+    { "id": "key", "label": "Glasshouse Key" },
+    { "id": "feathers", "label": "Twin Feathers" },
+    { "id": "poppy", "label": "Wild Poppy" },
+    { "id": "waxseal", "label": "Wax Ring" }
+  ],
+  "baths": [
+    { "id": "selenium", "label": "Selenium", "bg": "#1a191e", "mid": "#4a474f", "paper": "#efe8dc" },
+    { "id": "sepia", "label": "Warm Sepia", "bg": "#2b1c12", "mid": "#755238", "paper": "#f5e7d0" },
+    { "id": "cyanotype", "label": "Cyanotype", "bg": "#0e2747", "mid": "#26558b", "paper": "#eef4fb" }
+  ],
+  "wishes": [
+    {
+      "id": "seed-1",
+      "name": "Astrid & Henrik",
+      "side": "Clara's side",
+      "attending": true,
+      "guests": 2,
+      "specimen": "olive",
+      "bath": "selenium",
+      "angle": -0.18,
+      "frameCode": "02B",
+      "message": "Flying in from Oslo with warm wool coats and an extra roll of Portra. May your darkroom always smell of cedar and good coffee."
+    },
+    {
+      "id": "seed-2",
+      "name": "Mateo",
+      "side": "Rowan's side",
+      "attending": true,
+      "guests": 1,
+      "specimen": "key",
+      "bath": "sepia",
+      "angle": 0.24,
+      "frameCode": "05B",
+      "message": "I was there the week Rowan kept forgetting to advance the film because he wouldn't stop talking about Clara. Wouldn't miss this for the world."
+    },
+    {
+      "id": "seed-3",
+      "name": "Soren & Maya",
+      "side": "Both",
+      "attending": true,
+      "guests": 2,
+      "specimen": "fern",
+      "bath": "cyanotype",
+      "angle": -0.09,
+      "frameCode": "09B",
+      "message": "Saving our best dance shoes for beneath the conservatory glass. Here is to a lifetime of slow Sundays and prints drying overhead."
+    },
+    {
+      "id": "seed-4",
+      "name": "Mormor Ingrid",
+      "side": "Clara's side",
+      "attending": true,
+      "guests": 1,
+      "specimen": "poppy",
+      "bath": "sepia",
+      "angle": 0.14,
+      "frameCode": "12B",
+      "message": "My dearest Clara and Rowan — may every winter evening in your house hold the warmth of a lit enlarger lamp."
+    },
+    {
+      "id": "seed-5",
+      "name": "Devon & Jules",
+      "side": "Rowan's side",
+      "attending": true,
+      "guests": 2,
+      "specimen": "feathers",
+      "bath": "selenium",
+      "angle": -0.22,
+      "frameCode": "17B",
+      "message": "Two seats claimed at the long table! Already rehearsing a toast that stays safely under three minutes."
+    },
+    {
+      "id": "seed-6",
+      "name": "Camille",
+      "side": "Clara's side",
+      "attending": false,
+      "guests": 0,
+      "specimen": "waxseal",
+      "bath": "cyanotype",
+      "angle": 0.08,
+      "frameCode": "21B",
+      "message": "Sending a cyanotype from Lisbon since our little one arrives that week — raising a glass of port to the conservatory at midnight."
+    },
+    {
+      "id": "seed-7",
+      "name": "Theo & Linnea",
+      "side": "Both",
+      "attending": true,
+      "guests": 2,
+      "specimen": "olive",
+      "bath": "sepia",
+      "angle": 0.2,
+      "frameCode": "24B",
+      "message": "From rainy Portland bookshops to a glasshouse full of friends — count both of us in until the last record stops spinning."
+    }
+  ]
+}

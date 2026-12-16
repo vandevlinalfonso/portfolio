@@ -1,13 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>(function(){var d=document.documentElement,c=null;try{c=JSON.parse(localStorage.getItem('aob-theme'))}catch(e){}if(!c||!c.vars)c={"id":"devsecops","vars":{"--accent":"#2fb6c4","--accent-rgb":"47, 182, 196","--accent-ink":"#16757f"}};for(var k in c.vars)d.style.setProperty(k,c.vars[k]);d.setAttribute('data-lens',c.id)})();</script>
+  <script>(function(){var d=document.documentElement,c=null;try{c=JSON.parse(localStorage.getItem('aob-theme'))}catch(e){}if(!c||!c.vars)c={"id":"devsecops","vars":{"--accent":"#32c5d4","--accent-rgb":"50, 197, 212","--accent-ink":"#156e78"}};for(var k in c.vars)d.style.setProperty(k,c.vars[k]);d.setAttribute('data-lens',c.id)})();</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DevSecOps · Security as Code</title>
   <meta name="description" content="The working notes of a DevSecOps engineer. Security built into the pipeline, enforced early, holding the line before anything ships.">
   <style>
+    /* ---------- DevSecOps Obsidian Contrast Tokens ---------- */
+
+    html[data-lens="devsecops"] {
+      --bg: #07090b;
+      --surface: #0b0f14;
+      --fg: #f1efe9;
+      --fg-dim: rgba(241, 239, 233, 0.74);
+      --fg-faint: rgba(241, 239, 233, 0.54);
+      --line: rgba(241, 239, 233, 0.11);
+      --line-strong: rgba(241, 239, 233, 0.22);
+    }
+
+    /* ---------- Fixed WebGL Stage & Directional Readability Scrim ---------- */
+
     #canvas-container {
       position: fixed;
       inset: 0;
@@ -15,34 +29,130 @@
       pointer-events: none;
     }
 
+    /* Pure GPU-composited directional veil: keeps typography on velvety obsidian
+       without ever boxing the 3D collimator or running backdrop-filter blurs. */
+    #stage-scrim {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    #stage-scrim::before,
+    #stage-scrim::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity;
+    }
+
+    /* Left-column reading veil (Hero, Disciplines, Doctrine, Contact) */
+    #stage-scrim::before {
+      background:
+        linear-gradient(90deg, rgba(7, 9, 11, 0.82) 0%, rgba(7, 9, 11, 0.56) 36%, rgba(7, 9, 11, 0.12) 68%, rgba(7, 9, 11, 0.28) 100%),
+        radial-gradient(ellipse at 72% 50%, rgba(7, 9, 11, 0) 24%, rgba(7, 9, 11, 0.42) 100%);
+      opacity: 1;
+    }
+
+    /* Right-column reading veil (Section 01 · The System, where copy moves right) */
+    #stage-scrim::after {
+      background:
+        linear-gradient(270deg, rgba(7, 9, 11, 0.84) 0%, rgba(7, 9, 11, 0.58) 38%, rgba(7, 9, 11, 0.10) 68%, rgba(7, 9, 11, 0.26) 100%),
+        radial-gradient(ellipse at 28% 50%, rgba(7, 9, 11, 0) 24%, rgba(7, 9, 11, 0.42) 100%);
+      opacity: 0;
+    }
+
+    body[data-section="1"] #stage-scrim::before { opacity: 0; }
+    body[data-section="1"] #stage-scrim::after { opacity: 1; }
+
+    /* Breach lens keeps its lighter untouched forensic stage */
+    html[data-lens="breach"] #stage-scrim { display: none; }
+
+    /* ---------- Top Scroll Progress Hairline & Frame Scrim ---------- */
+
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      z-index: 60;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      opacity: 0.75;
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .frame-top {
+      background: linear-gradient(
+        to bottom,
+        rgba(7, 9, 11, 0.92) 0%,
+        rgba(7, 9, 11, 0.62) 64%,
+        rgba(7, 9, 11, 0) 100%
+      );
+      padding-bottom: 36px;
+    }
+
     /* ---------- Telemetry ---------- */
 
     #telemetry {
       display: flex;
-      gap: 20px;
+      align-items: center;
+      gap: 16px;
       color: var(--fg-dim);
       text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #telemetry > div {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    #telemetry > div + div {
+      padding-left: 16px;
+      border-left: 1px solid var(--line);
     }
 
     #telemetry .t-label {
       color: var(--fg-faint);
-      margin-right: 6px;
+      margin-right: 0;
     }
 
-    #t-decay { color: var(--fg); transition: color 0.6s ease; }
+    #t-decay { color: var(--fg); transition: color 0.4s ease; }
     #t-decay.critical { color: var(--accent); }
-    #t-status { color: #7da87d; }
+
+    #t-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #54c49c;
+    }
+
+    #t-status::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
 
     #t-status.degrading {
       color: var(--accent);
-      animation: status-blink 1s steps(2, start) infinite;
+      animation: status-blink 1.4s steps(2, start) infinite;
     }
 
     @keyframes status-blink {
-      50% { opacity: 0.3; }
+      50% { opacity: 0.42; }
     }
 
-    /* Section index, right edge */
+    /* ---------- Right-edge micrometer section index ---------- */
+
     #section-nav {
       position: fixed;
       right: var(--margin);
@@ -51,7 +161,7 @@
       z-index: 50;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
       text-align: right;
     }
 
@@ -63,19 +173,27 @@
       letter-spacing: 2px;
       color: var(--fg-faint);
       cursor: pointer;
-      padding: 2px 0;
-      transition: color 0.3s ease;
+      padding: 4px 0;
+      transition: color 0.25s ease;
       display: flex;
       align-items: center;
       justify-content: flex-end;
       gap: 10px;
+      font-variant-numeric: tabular-nums;
     }
 
     #section-nav button .nav-label {
       opacity: 0;
       transform: translateX(6px);
-      transition: opacity 0.3s ease, transform 0.3s ease;
+      transition: opacity 0.25s ease, transform 0.25s ease;
       text-transform: uppercase;
+    }
+
+    #section-nav button .nav-tick {
+      width: 12px;
+      height: 1px;
+      background: var(--line-strong, rgba(232, 230, 225, 0.22));
+      transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
     }
 
     #section-nav button:hover .nav-label,
@@ -84,16 +202,25 @@
       transform: translateX(0);
     }
 
+    #section-nav button:hover { color: var(--fg); }
+
     #section-nav button.active {
       color: var(--accent);
     }
+
+    #section-nav button.active .nav-tick {
+      width: 24px;
+      background: var(--accent);
+    }
+
+    /* ---------- Sound Toggle ---------- */
 
     #sound-toggle {
       position: fixed;
       bottom: 24px;
       right: var(--margin);
       z-index: 50;
-      background: none;
+      background: rgba(11, 15, 20, 0.84);
       border: 1px solid var(--line);
       color: var(--fg-dim);
       font-family: var(--mono);
@@ -102,12 +229,19 @@
       text-transform: uppercase;
       padding: 8px 14px;
       cursor: pointer;
-      transition: color 0.3s ease, border-color 0.3s ease, transform 0.25s ease-out;
+      transition: color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease-out;
       will-change: transform;
     }
 
-    #sound-toggle:hover { color: var(--fg); border-color: var(--fg-dim); }
-    #sound-toggle.on { color: var(--accent); border-color: var(--accent); }
+    #sound-toggle:hover {
+      color: var(--fg);
+      border-color: var(--line-strong, var(--fg-dim));
+      background: rgba(16, 22, 30, 0.92);
+    }
+    #sound-toggle.on {
+      color: var(--accent);
+      border-color: rgba(var(--accent-rgb), 0.55);
+    }
 
     /* ---------- Content sections ---------- */
 
@@ -121,7 +255,7 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding: 18vh var(--margin);
+      padding: 16vh var(--margin);
       max-width: 1560px;
       margin: 0 auto;
       width: 100%;
@@ -129,88 +263,172 @@
 
     /* ---------- 00 Hero ---------- */
 
+    #s-hero {
+      position: relative;
+      padding-top: 18vh;
+      padding-bottom: 14vh;
+    }
+
     #s-hero h1 {
-      font-size: clamp(56px, 11vw, 152px);
+      font-size: clamp(54px, 9.8vw, 144px);
       font-weight: 700;
       line-height: 0.94;
-      letter-spacing: -0.025em;
-      margin-bottom: 40px;
+      letter-spacing: -0.03em;
+      margin-bottom: 32px;
+      color: var(--fg);
+      text-shadow: 0 4px 36px rgba(7, 9, 11, 0.72);
     }
 
     #s-hero h1 .accent { color: var(--accent); }
 
     .hero-lede {
       font-family: var(--display);
-      font-weight: 300;
-      font-size: clamp(16px, 1.6vw, 21px);
-      line-height: 1.55;
+      font-weight: 400;
+      font-size: clamp(16px, 1.5vw, 20px);
+      line-height: 1.65;
       color: var(--fg-dim);
-      max-width: 540px;
+      max-width: 520px;
+      text-shadow: 0 2px 18px rgba(7, 9, 11, 0.65);
     }
 
+    /* Structured 3-column architectural spec strip */
     .hero-meta {
-      margin-top: 48px;
+      margin-top: 44px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      max-width: 660px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px 32px;
+    }
+
+    .hm-item {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .hm-key {
+      font-family: var(--mono);
       font-size: 10px;
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--fg-faint);
+    }
+
+    .hm-val {
+      font-family: var(--display);
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--fg);
+      line-height: 1.35;
+    }
+
+    /* Graceful fallback styling for Breach lens span-based heroMeta */
+    .hero-meta > span {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--fg-faint);
+    }
+    .hero-meta > span b { color: var(--fg-dim); font-weight: 400; }
+
+    .hero-foot {
+      position: absolute;
+      bottom: 36px;
+      left: var(--margin);
+      right: calc(var(--margin) + 140px);
       display: flex;
-      gap: 32px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
       flex-wrap: wrap;
     }
 
-    .hero-meta span b { color: var(--fg-dim); font-weight: 400; }
-
     .scroll-cue {
-      position: absolute;
-      bottom: 40px;
-      left: var(--margin);
       font-size: 10px;
-      letter-spacing: 3px;
+      letter-spacing: 2.5px;
       text-transform: uppercase;
       color: var(--fg-faint);
-      animation: cue-pulse 2.6s ease-in-out infinite;
+      animation: cue-pulse 3s ease-in-out infinite;
     }
 
-    #s-hero { position: relative; }
-
     @keyframes cue-pulse {
-      0%, 100% { opacity: 0.3; }
-      50% { opacity: 0.85; }
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.9; }
+    }
+
+    /* Quiet live rim-interception telemetry synced with the 3D Collimator */
+    #gate-telemetry {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--fg-faint);
+      font-variant-numeric: tabular-nums;
+    }
+
+    html[data-lens="breach"] #gate-telemetry { display: none; }
+
+    #gate-telemetry .gate-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: 0.85;
+    }
+
+    #gate-telemetry .gate-sep {
+      color: var(--line-strong, rgba(241, 239, 233, 0.24));
+    }
+
+    #gate-intercepts {
+      color: var(--fg);
+      transition: color 0.35s ease;
+    }
+
+    #gate-intercepts.ping {
+      color: #e25638;
     }
 
     /* ---------- Shared section type ---------- */
 
     h2 {
-      font-size: clamp(34px, 5.6vw, 80px);
+      font-size: clamp(32px, 5.2vw, 72px);
       font-weight: 500;
-      line-height: 1.02;
-      letter-spacing: -0.02em;
-      margin-bottom: 36px;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      margin-bottom: 32px;
       max-width: 14em;
+      color: var(--fg);
+      text-shadow: 0 3px 28px rgba(7, 9, 11, 0.65);
     }
 
     .body-copy {
       font-family: var(--display);
-      font-weight: 300;
-      font-size: clamp(15px, 1.4vw, 19px);
-      line-height: 1.65;
+      font-weight: 400;
+      font-size: clamp(15px, 1.35vw, 18px);
+      line-height: 1.7;
       color: var(--fg-dim);
-      max-width: 560px;
+      max-width: 540px;
     }
 
-    .body-copy + .body-copy { margin-top: 24px; }
+    .body-copy + .body-copy { margin-top: 20px; }
 
     .sec-hint {
-      margin-top: 18px;
-      margin-bottom: 8px;
-      font-size: 10px;
-      letter-spacing: 2px;
+      margin-top: 12px;
+      margin-bottom: 12px;
+      font-size: 11px;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
       color: var(--fg-faint);
+      line-height: 1.6;
     }
 
-    /* ---------- 01 Specimen: two-column ---------- */
+    /* ---------- 01 System: two-column + specification ledger ---------- */
 
     #s-specimen .cols {
       display: grid;
@@ -220,51 +438,141 @@
 
     #s-specimen .cols > div:first-child { grid-column: 2; }
 
-    /* ---------- 02 Incidents: case rows ---------- */
+    .sys-ledger {
+      margin-top: 36px;
+      border-top: 1px solid var(--line);
+      max-width: 540px;
+    }
+
+    html[data-lens="breach"] .sys-ledger { display: none; }
+
+    .sys-row {
+      display: grid;
+      grid-template-columns: 128px minmax(0, 1fr);
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+
+    .sys-key {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: var(--fg-faint);
+    }
+
+    .sys-val {
+      font-family: var(--display);
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--fg);
+      line-height: 1.45;
+    }
+
+    /* ---------- 02 Disciplines: precision console rows ---------- */
 
     #case-list {
       margin-top: 28px;
       border-bottom: 1px solid var(--line);
+      max-width: 1140px;
     }
 
     .case-row {
+      position: relative;
       display: grid;
-      grid-template-columns: 72px minmax(0, 1fr) 130px 80px 56px;
-      align-items: baseline;
+      grid-template-columns: 68px minmax(0, 1fr) 128px 68px 44px;
+      align-items: center;
       width: 100%;
       text-align: left;
-      background: none;
+      background: transparent;
       border: none;
       border-top: 1px solid var(--line);
-      padding: 26px 0;
+      padding: 24px 16px 24px 18px;
       cursor: pointer;
       color: var(--fg);
       font-family: var(--mono);
-      transition: padding-left 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    /* Left surgical accent rail (pure GPU transform, zero reflow) */
+    .case-row::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--accent);
+      transform: scaleY(0);
+      transform-origin: center;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+      opacity: 0;
+    }
+
+    .case-row.examined::before {
+      transform: scaleY(0.45);
+      opacity: 0.65;
+    }
+
+    .case-row:is(:hover, :focus-visible) {
+      background: rgba(var(--accent-rgb), 0.055);
+    }
+
+    .case-row:is(:hover, :focus-visible)::before {
+      transform: scaleY(1);
+      opacity: 1;
     }
 
     .case-row .c-idx {
       font-size: 11px;
       letter-spacing: 2px;
       color: var(--fg-faint);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .case-row .c-main {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-right: 24px;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    .case-row:is(:hover, :focus-visible) .c-main {
+      transform: translateX(8px);
     }
 
     .case-row .c-title {
       font-family: var(--display);
-      font-size: clamp(20px, 2.6vw, 38px);
+      font-size: clamp(20px, 2.35vw, 34px);
       font-weight: 500;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.015em;
       text-transform: uppercase;
-      transition: color 0.3s ease;
-      padding-right: 24px;
+      line-height: 1.08;
+      color: var(--fg);
+      transition: color 0.25s ease;
+    }
+
+    .case-row .c-impact {
+      font-family: var(--display);
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--fg-dim);
+      line-height: 1.4;
+      transition: color 0.25s ease;
     }
 
     .case-row .c-class,
     .case-row .c-year {
       font-size: 10px;
-      letter-spacing: 2px;
+      letter-spacing: 1.8px;
       text-transform: uppercase;
       color: var(--fg-faint);
+      font-variant-numeric: tabular-nums;
     }
 
     .case-row .c-arrow {
@@ -273,15 +581,12 @@
       color: var(--accent);
       opacity: 0;
       transform: translateX(-8px);
-      transition: opacity 0.3s ease, transform 0.3s ease;
+      transition: opacity 0.25s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
       text-align: right;
     }
 
-    .case-row:is(:hover, :focus-visible) {
-      padding-left: 16px;
-    }
-
     .case-row:is(:hover, :focus-visible) .c-title { color: var(--accent); }
+    .case-row:is(:hover, :focus-visible) .c-impact { color: var(--fg); }
 
     .case-row:is(:hover, :focus-visible) .c-arrow {
       opacity: 1;
@@ -295,17 +600,23 @@
 
     /* ---------- 03 Doctrine ---------- */
 
+    #quote-list {
+      max-width: 720px;
+    }
+
     .quote {
       font-family: var(--display);
-      font-weight: 300;
-      font-size: clamp(24px, 3.8vw, 54px);
-      line-height: 1.18;
-      letter-spacing: -0.015em;
+      font-weight: 400;
+      font-size: clamp(22px, 3.1vw, 44px);
+      line-height: 1.24;
+      letter-spacing: -0.018em;
       color: var(--fg);
-      max-width: 18em;
-      margin-bottom: 9vh;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+      margin-bottom: 7vh;
       display: flex;
       gap: 28px;
+      text-shadow: 0 3px 26px rgba(7, 9, 11, 0.65);
     }
 
     .quote:last-child { margin-bottom: 0; }
@@ -315,35 +626,45 @@
       font-size: 11px;
       letter-spacing: 2px;
       color: var(--accent);
-      padding-top: 14px;
+      padding-top: 10px;
       flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
     }
 
     /* ---------- 04 Contact ---------- */
 
     #contact-link {
       font-family: var(--display);
-      font-size: clamp(44px, 8.5vw, 120px);
+      font-size: clamp(44px, 8.2vw, 116px);
       font-weight: 700;
-      letter-spacing: -0.025em;
-      line-height: 1;
+      letter-spacing: -0.03em;
+      line-height: 0.98;
       text-transform: uppercase;
       color: var(--fg);
       text-decoration: none;
       display: inline-block;
-      margin-bottom: 56px;
-      transition: color 0.3s ease;
+      margin-bottom: 52px;
+      transition: color 0.25s ease;
+      text-shadow: 0 4px 32px rgba(7, 9, 11, 0.72);
     }
 
     #contact-link:hover { color: var(--accent); }
 
-    #contact-link .arrow { color: var(--accent); }
+    #contact-link .arrow {
+      color: var(--accent);
+      display: inline-block;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #contact-link:hover .arrow {
+      transform: translateX(10px);
+    }
 
     #socials {
       display: flex;
-      gap: 36px;
+      gap: 32px;
       flex-wrap: wrap;
-      margin-bottom: 96px;
+      margin-bottom: 76px;
     }
 
     #socials a {
@@ -353,8 +674,8 @@
       color: var(--fg-dim);
       text-decoration: none;
       border-bottom: 1px solid var(--line);
-      padding-bottom: 6px;
-      transition: color 0.3s ease, border-color 0.3s ease;
+      padding-bottom: 8px;
+      transition: color 0.25s ease, border-color 0.25s ease;
     }
 
     #socials a:hover {
@@ -367,20 +688,20 @@
       align-items: baseline;
       gap: 32px;
       flex-wrap: wrap;
-      margin-bottom: 56px;
+      margin-bottom: 52px;
     }
 
     .more-evidence .sec-hint { margin: 0; }
 
     .more-evidence a {
       font-family: var(--display);
-      font-size: clamp(18px, 2vw, 26px);
+      font-size: clamp(18px, 2vw, 24px);
       font-weight: 500;
       text-transform: uppercase;
       letter-spacing: -0.01em;
       color: var(--fg);
       text-decoration: none;
-      transition: color 0.3s ease;
+      transition: color 0.25s ease;
     }
 
     .more-evidence a:hover { color: var(--accent); }
@@ -396,18 +717,19 @@
       flex-wrap: wrap;
       border-top: 1px solid var(--line);
       padding-top: 24px;
+      font-variant-numeric: tabular-nums;
     }
 
-    /* ---------- Case panel (right sheet) ---------- */
+    /* ---------- Case Dossier Panel (solid anodized obsidian, zero blur jank) ---------- */
 
     #panel-scrim {
       position: fixed;
       inset: 0;
       z-index: 90;
-      background: rgba(5, 5, 6, 0.6);
+      background: rgba(4, 6, 8, 0.74);
       opacity: 0;
       visibility: hidden;
-      transition: opacity 0.4s ease, visibility 0.4s ease;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
     }
 
     #project-panel {
@@ -415,15 +737,15 @@
       top: 0;
       right: 0;
       height: 100vh;
-      width: min(540px, 100vw);
-      background: rgba(12, 12, 13, 0.97);
+      width: min(560px, 100vw);
+      background: #0a0e13;
       border-left: 1px solid var(--line);
-      padding: 96px 48px 48px;
+      padding: 88px 44px 48px;
       z-index: 100;
       overflow-y: auto;
       transform: translateX(101%);
-      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-      backdrop-filter: blur(14px);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
     }
 
     body.panel-open #project-panel { transform: translateX(0); }
@@ -433,15 +755,35 @@
       visibility: visible;
     }
 
-    .panel-close {
+    .panel-bar {
       position: absolute;
-      top: 28px;
+      top: 24px;
       right: 28px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .panel-esc {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 1px;
+      color: var(--fg-faint);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 3px 7px;
+      user-select: none;
+    }
+
+    .panel-close {
+      position: relative;
       width: 30px;
       height: 30px;
+      background: none;
+      border: none;
       cursor: pointer;
-      opacity: 0.5;
-      transition: opacity 0.3s ease;
+      opacity: 0.65;
+      transition: opacity 0.25s ease;
     }
 
     .panel-close:hover { opacity: 1; }
@@ -451,8 +793,8 @@
       content: '';
       position: absolute;
       top: 50%;
-      left: 0;
-      width: 100%;
+      left: 3px;
+      width: 24px;
       height: 1px;
       background: var(--fg);
     }
@@ -461,31 +803,44 @@
     .panel-close::after { transform: rotate(-45deg); }
 
     #panel-meta {
-      font-size: 9px;
+      font-size: 10px;
       letter-spacing: 2px;
       color: var(--accent);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       text-transform: uppercase;
     }
 
     .panel-title {
       font-family: var(--display);
-      font-size: clamp(26px, 3vw, 38px);
+      font-size: clamp(26px, 3vw, 36px);
       font-weight: 500;
       text-transform: uppercase;
-      letter-spacing: -0.01em;
-      line-height: 1.05;
-      margin-bottom: 40px;
+      letter-spacing: -0.015em;
+      line-height: 1.08;
+      margin-bottom: 16px;
+      color: var(--fg);
+    }
+
+    .panel-impact {
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--fg);
+      padding: 12px 16px;
+      margin-bottom: 32px;
+      background: rgba(var(--accent-rgb), 0.06);
+      border-left: 2px solid var(--accent);
     }
 
     .panel-section {
-      margin-bottom: 26px;
+      margin-bottom: 24px;
       padding-left: 16px;
       border-left: 1px solid var(--line);
     }
 
     .panel-label {
-      font-size: 9px;
+      font-size: 10px;
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--fg-faint);
@@ -494,18 +849,19 @@
 
     .panel-content {
       font-family: var(--display);
-      font-weight: 300;
+      font-weight: 400;
       font-size: 15px;
-      line-height: 1.65;
+      line-height: 1.68;
       color: var(--fg-dim);
     }
 
     /* ---------- Responsive ---------- */
 
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
       #s-specimen .cols { grid-template-columns: 1fr; }
       #s-specimen .cols > div:first-child { grid-column: 1; }
-      .case-row { grid-template-columns: 48px minmax(0, 1fr) auto; }
+      .hero-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .case-row { grid-template-columns: 48px minmax(0, 1fr) auto; padding: 20px 12px; }
       .case-row .c-year, .case-row .c-arrow { display: none; }
     }
 
@@ -513,25 +869,38 @@
       #telemetry { display: none; }
       #section-nav { display: none; }
       section { padding: 14vh var(--margin); }
+      .hero-meta { grid-template-columns: 1fr; gap: 16px; }
+      .hero-foot { right: var(--margin); bottom: 24px; }
+      #gate-telemetry { display: none; }
+      .sys-row { grid-template-columns: 1fr; gap: 4px; }
+      .quote { gap: 16px; }
+      #project-panel { padding: 76px 24px 36px; }
+
+      /* Even dark backdrop behind centered mobile text */
+      #stage-scrim::before,
+      #stage-scrim::after {
+        background: radial-gradient(ellipse at 50% 45%, rgba(7, 9, 11, 0.42) 0%, rgba(7, 9, 11, 0.80) 100%);
+      }
     }
   </style>
-  <script type="module" crossorigin src="./assets/main-B2troUP1.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/Cursor-CUqbFgDa.js">
-  <link rel="modulepreload" crossorigin href="./assets/three-core-pBkkod5-.js">
-  <link rel="modulepreload" crossorigin href="./assets/gsap-core-C8pce-KX.js">
-  <link rel="modulepreload" crossorigin href="./assets/TextScramble-DloupxSv.js">
-  <link rel="modulepreload" crossorigin href="./assets/AudioManager-ChXxF-Pe.js">
-  <link rel="modulepreload" crossorigin href="./assets/Quality-TTk3dsl2.js">
-  <link rel="modulepreload" crossorigin href="./assets/PostProcessing-C0GqjOr1.js">
-  <link rel="stylesheet" crossorigin href="./assets/Cursor-DnlcXBV7.css">
-  <link rel="stylesheet" crossorigin href="./assets/300-D6FYcssG.css">
-  <link rel="stylesheet" crossorigin href="./assets/500-B1ena2Be.css">
+  <script type="module" crossorigin src="/portfolio/assets/main-Crs-n0Wy.js"></script>
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-5vYlY7pF.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/three-core-Dd_aXLBX.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/gsap-core-C8pce-KX.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/TextScramble-DloupxSv.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/AudioManager-mQFo0rjB.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Quality-TTk3dsl2.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/PostProcessing-BoOXD-Zc.js">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-BhzllIc2.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/300-BWxnd66e.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/400-DGNVkKCb.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/500-C06Fha5N.css">
 </head>
-<body>
+<body data-section="0">
   <div id="loading-screen">
     <div class="boot">
-      <div class="boot-header">Forensic Runtime v3.0.0</div>
+      <div class="boot-header">Pipeline Runtime v3.0.0</div>
       <div id="boot-log"></div>
       <div class="boot-progress"><div id="boot-progress-fill"></div></div>
     </div>
@@ -550,6 +919,8 @@
   </div>
 
   <div id="canvas-container"></div>
+  <div id="stage-scrim" aria-hidden="true"></div>
+  <div id="scroll-progress" aria-hidden="true"></div>
 
   <div class="frame-top">
     <div class="frame-id">
@@ -584,20 +955,28 @@
         line before anything ships.
       </p>
       <div class="hero-meta" data-reveal data-lens-copy="heroMeta">
-        <span><b>Role</b> · DevSecOps / Platform Security</span>
-        <span><b>Posture</b> · Shift-left, automated</span>
-        <span><b>Status</b> · Guarding the pipeline</span>
+        <div class="hm-item"><span class="hm-key">Role</span><span class="hm-val">DevSecOps / Platform Security</span></div>
+        <div class="hm-item"><span class="hm-key">Posture</span><span class="hm-val">Shift-left, automated</span></div>
+        <div class="hm-item"><span class="hm-key">Status</span><span class="hm-val">Guarding the pipeline</span></div>
       </div>
-      <div class="scroll-cue" data-lens-copy="scrollCue">Trace the pipeline ↓</div>
+      <div class="hero-foot">
+        <div class="scroll-cue" data-lens-copy="scrollCue">Trace the pipeline ↓</div>
+        <div id="gate-telemetry" aria-hidden="true">
+          <span class="gate-dot"></span>
+          <span>5 sectors armed</span>
+          <span class="gate-sep">/</span>
+          <span>Rim interceptions <span id="gate-intercepts">00</span></span>
+        </div>
+      </div>
     </section>
 
-    <section id="s-specimen" data-section="1" data-name="Specimen">
+    <section id="s-specimen" data-section="1" data-name="System">
       <div class="cols">
         <div>
           <div class="sec-label" data-reveal data-lens-copy="specimenEyebrow">01 · The System</div>
           <h2 data-reveal data-lens-copy="specimenTitle">Defense that never sleeps.</h2>
           <p class="body-copy" data-reveal data-lens-copy="specimenBody1">
-            The machine behind this text is the gate every change must pass.
+            The machine beside this text is the gate every change must pass.
             Raw strands stream in from the void, chaotic and untested, and the
             aperture aligns them into one ordered braid. A flawed strand is
             severed at the rim before it ever enters. Nothing flawed ships.
@@ -607,15 +986,29 @@
             finished state: you build the machine that catches problems
             automatically, every commit, every day, so the humans can sleep.
           </p>
+          <div class="sys-ledger" data-reveal>
+            <div class="sys-row">
+              <span class="sys-key">Aperture</span>
+              <span class="sys-val">12-blade continuous policy collimator</span>
+            </div>
+            <div class="sys-row">
+              <span class="sys-key">Enforcement</span>
+              <span class="sys-val">Pre-merge review &amp; build-time verification</span>
+            </div>
+            <div class="sys-row">
+              <span class="sys-key">Fault Policy</span>
+              <span class="sys-val">Sever at outer rim · zero silent bypass</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="s-incidents" data-section="2" data-name="Incidents">
+    <section id="s-incidents" data-section="2" data-name="Disciplines">
       <div class="sec-label" data-reveal data-lens-copy="incidentsEyebrow">02 · Disciplines</div>
       <h2 data-reveal data-lens-copy="incidentsTitle">Where security meets the pipeline.</h2>
       <p class="sec-hint" data-reveal data-lens-copy="incidentsHint">
-        Hover to ignite a sector of the aperture · Open one to read the approach · What you review is sealed onto the ring
+        Hover to engage a sector of the aperture · Open one to inspect the control · Reviewed disciplines seal permanently onto the housing
       </p>
       <div id="case-list"></div>
     </section>
@@ -646,9 +1039,13 @@
   <div id="panel-scrim"></div>
 
   <aside id="project-panel" aria-hidden="true">
-    <div class="panel-close" id="panel-close"></div>
+    <div class="panel-bar">
+      <span class="panel-esc">ESC</span>
+      <button type="button" class="panel-close" id="panel-close" aria-label="Close panel"></button>
+    </div>
     <div id="panel-meta"></div>
     <div class="panel-title" id="panel-title"></div>
+    <div class="panel-impact" id="panel-impact"></div>
     <div class="panel-section">
       <div class="panel-label" data-lens-copy="panelLabelContext">Context</div>
       <div class="panel-content" id="panel-context"></div>

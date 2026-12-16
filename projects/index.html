@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>(function(){var d=document.documentElement,c=null;try{c=JSON.parse(localStorage.getItem('aob-theme'))}catch(e){}if(!c||!c.vars)c={"id":"devsecops","vars":{"--accent":"#2fb6c4","--accent-rgb":"47, 182, 196","--accent-ink":"#16757f"}};for(var k in c.vars)d.style.setProperty(k,c.vars[k]);d.setAttribute('data-lens',c.id)})();</script>
+  <script>(function(){var d=document.documentElement,c=null;try{c=JSON.parse(localStorage.getItem('aob-theme'))}catch(e){}if(!c||!c.vars)c={"id":"devsecops","vars":{"--accent":"#32c5d4","--accent-rgb":"50, 197, 212","--accent-ink":"#156e78"}};for(var k in c.vars)d.style.setProperty(k,c.vars[k]);d.setAttribute('data-lens',c.id)})();</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -44,9 +44,10 @@
     .work {
       display: grid;
       grid-template-columns: 64px 1fr auto;
-      align-items: baseline;
+      align-items: center;
+      min-height: 224px;
       gap: 28px;
-      padding: 44px 0 40px;
+      padding: 36px 0;
       border-bottom: 1px solid var(--line);
       text-decoration: none;
       color: var(--fg);
@@ -62,6 +63,8 @@
     }
 
     .work .w-no {
+      align-self: start;
+      padding-top: 8px;
       font-size: 11px;
       letter-spacing: 2px;
       color: var(--fg-faint);
@@ -71,9 +74,10 @@
     .work .w-main { min-width: 0; }
 
     .work .w-title {
+      display: block;
       font-family: var(--display);
       text-transform: uppercase;
-      font-size: clamp(34px, 5.6vw, 76px);
+      font-size: clamp(34px, 5.4vw, 72px);
       font-weight: 500;
       line-height: 1;
       letter-spacing: -0.02em;
@@ -89,12 +93,16 @@
 
     .work .w-desc {
       font-family: var(--display);
-      font-weight: 300;
+      font-weight: 400;
       font-size: 14px;
-      line-height: 1.5;
+      line-height: 1.55;
       color: var(--fg-dim);
-      max-width: 460px;
+      max-width: 520px;
       margin-top: 14px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
 
     .work .w-tags {
@@ -109,6 +117,8 @@
     }
 
     .work .w-side {
+      align-self: start;
+      padding-top: 6px;
       text-align: right;
       font-size: 10px;
       letter-spacing: 2px;
@@ -194,21 +204,27 @@
     }
 
     @media (max-width: 760px) {
-      .work { grid-template-columns: 36px 1fr; }
+      .work {
+        grid-template-columns: 36px 1fr;
+        min-height: 0;
+        padding: 32px 0;
+      }
       .work .w-side {
         grid-column: 2;
         flex-direction: row;
         margin-top: 14px;
+        padding-top: 0;
       }
       #peek { display: none; }
     }
   </style>
-  <script type="module" crossorigin src="../assets/projects-COLfMtLy.js"></script>
-  <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="../assets/Cursor-CUqbFgDa.js">
-  <link rel="stylesheet" crossorigin href="../assets/Cursor-DnlcXBV7.css">
-  <link rel="stylesheet" crossorigin href="../assets/300-D6FYcssG.css">
-  <link rel="stylesheet" crossorigin href="../assets/500-B1ena2Be.css">
+  <script type="module" crossorigin src="/portfolio/assets/projects-BLC80Hlf.js"></script>
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-5vYlY7pF.js">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-BhzllIc2.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/300-BWxnd66e.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/400-DGNVkKCb.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/500-C06Fha5N.css">
 </head>
 <body>
   <div id="cursor-dot"></div>

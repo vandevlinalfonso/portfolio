@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>(function(){var d=document.documentElement,c=null;try{c=JSON.parse(localStorage.getItem('aob-theme'))}catch(e){}if(!c||!c.vars)c={"id":"devsecops","vars":{"--accent":"#32c5d4","--accent-rgb":"50, 197, 212","--accent-ink":"#156e78"}};for(var k in c.vars)d.style.setProperty(k,c.vars[k]);d.setAttribute('data-lens',c.id)})();</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-lens-tpl="Caustic · {title}">Caustic · Security as Code</title>
+  <meta name="description" content="A gravitational & dark-energy optics puzzle: bend starlight around eclipse monoliths with miniature gravity wells and repulsive de Sitter cores.">
+  <style>
+    body { overflow: hidden; touch-action: none; background: #06080c; }
+
+    #caustic-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      z-index: 0;
+      cursor: grab;
+    }
+    #caustic-canvas:active { cursor: grabbing; }
+
+    /* Mode-driven layer visibility: attract | play | sandbox | win */
+    .cs-layer {
+      transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.5s;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    body[data-mode="attract"] .show-attract,
+    body[data-mode="play"] .show-play,
+    body[data-mode="sandbox"] .show-sandbox,
+    body[data-mode="win"] .show-win {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+    body:not([data-mode="play"]) .play-only { display: none; }
+    body:not([data-mode="sandbox"]) .sandbox-only { display: none; }
+
+    .cs-btn {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: rgba(8, 10, 14, 0.78);
+      border: 1px solid var(--line);
+      color: var(--fg-dim);
+      padding: 10px 16px;
+      cursor: pointer;
+      transition: color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+    }
+    .cs-btn:hover { color: var(--fg); border-color: var(--fg-dim); }
+    .cs-btn.primary { color: var(--accent); border-color: var(--accent); }
+    .cs-btn.primary:hover { background: var(--accent); color: var(--bg); }
+    .cs-btn.on { color: var(--accent); border-color: rgba(var(--accent-rgb), 0.55); }
+    .cs-btn.sm { padding: 7px 11px; font-size: 9px; letter-spacing: 1.6px; }
+    .cs-btn[hidden] { display: none; }
+
+    /* ---------- Telemetry ---------- */
+    #telemetry { display: flex; gap: 18px; color: var(--fg-dim); text-align: right; font-variant-numeric: tabular-nums; }
+    #telemetry .t-label { color: var(--fg-faint); margin-right: 6px; }
+    #t-lock { color: var(--fg-dim); transition: color 0.25s ease; }
+    #t-lock.live { color: var(--accent); }
+    #t-lock.danger { color: #ff5940; }
+    .cs-crumb { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); transition: color 0.25s ease, border-color 0.25s ease; }
+    .cs-crumb:hover { color: var(--accent); border-color: var(--accent); }
+
+    /* ---------- Intro (attract) ---------- */
+    #cs-intro {
+      position: fixed;
+      left: var(--margin);
+      bottom: 11vh;
+      z-index: 20;
+      max-width: 520px;
+      transform: translateY(12px);
+    }
+    body[data-mode="attract"] #cs-intro { transform: translateY(0); }
+    #cs-intro h1 {
+      font-size: clamp(54px, 8.6vw, 122px);
+      font-weight: 700;
+      line-height: 0.92;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+      text-shadow: 0 4px 36px rgba(6, 8, 12, 0.85);
+    }
+    #cs-intro h1 .accent { color: var(--accent); }
+    .cs-kicker {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--fg-dim);
+      margin-bottom: 18px;
+    }
+    .cs-lede {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(15px, 1.35vw, 18px);
+      line-height: 1.62;
+      color: var(--fg-dim);
+      margin-bottom: 28px;
+      text-shadow: 0 2px 20px rgba(6, 8, 12, 0.8);
+    }
+    .cs-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .cs-note { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--fg-faint); }
+
+    /* ---------- Left Sector Rail ---------- */
+    #cs-pips {
+      position: fixed;
+      left: var(--margin);
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cs-pip {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: none;
+      border: none;
+      padding: 3px 0;
+      cursor: pointer;
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: 1.8px;
+      color: var(--fg-faint);
+      transition: color 0.25s ease;
+    }
+    .cs-pip .pip-dot {
+      width: 7px;
+      height: 7px;
+      border: 1px solid var(--line);
+      transform: rotate(45deg);
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+    .cs-pip.current { color: var(--fg); }
+    .cs-pip.current .pip-dot { border-color: var(--fg); background: rgba(241, 239, 233, 0.3); }
+    .cs-pip.done { color: var(--accent); }
+    .cs-pip.done .pip-dot { border-color: var(--accent); background: var(--accent); }
+
+    /* ---------- Live Status Toast ---------- */
+    #cs-status {
+      position: fixed;
+      top: 84px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 25;
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--fg-dim);
+      text-align: center;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    #cs-status.flash { color: var(--accent); }
+
+    /* ---------- Bottom Optical Instrument Dock ---------- */
+    #cs-dock {
+      position: fixed;
+      left: var(--margin);
+      right: var(--margin);
+      bottom: 20px;
+      z-index: 25;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      pointer-events: none;
+    }
+    #cs-dock > * { pointer-events: auto; }
+
+    .cs-brief {
+      max-width: 520px;
+      background: rgba(8, 10, 14, 0.78);
+      border: 1px solid var(--line);
+      padding: 12px 16px;
+    }
+    .cs-brief-top {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+    #cs-level-kicker {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    #cs-level-name {
+      font-family: var(--display);
+      font-size: 15px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--fg);
+    }
+    #cs-level-hint {
+      font-family: var(--display);
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.45;
+      color: var(--fg-dim);
+    }
+
+    .cs-controls {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    .cs-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    #cs-lens-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(8, 10, 14, 0.82);
+      border: 1px solid var(--line);
+      padding: 4px 8px;
+    }
+    #cs-lens-bar[hidden] { display: none; }
+    #cs-sel-label {
+      font-size: 9.5px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--fg);
+      margin-right: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ---------- Victory Overlay ---------- */
+    #cs-win {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: radial-gradient(circle at 50% 50%, rgba(6, 8, 12, 0.35), rgba(6, 8, 12, 0.88));
+    }
+    #cs-win[hidden] { display: none; }
+    .cw-card {
+      width: min(540px, 100%);
+      border: 1px solid var(--line);
+      border-top: 1px solid var(--accent);
+      background: rgba(10, 12, 16, 0.96);
+      padding: 40px 40px 34px;
+    }
+    .cw-card h2 {
+      font-size: clamp(30px, 4.4vw, 48px);
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+      margin-bottom: 16px;
+    }
+    .cw-card p {
+      font-family: var(--display);
+      font-size: 15px;
+      line-height: 1.62;
+      color: var(--fg-dim);
+      margin-bottom: 18px;
+    }
+    #cw-time {
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+    .cw-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    @media (max-width: 820px) {
+      #cs-pips, #telemetry { display: none; }
+      #cs-dock {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        bottom: 12px;
+        left: 12px;
+        right: 12px;
+      }
+      .cs-brief { max-width: none; padding: 10px 12px; }
+      .cs-controls { align-items: stretch; }
+      .cs-row { justify-content: space-between; }
+      #cs-status { top: 68px; white-space: normal; width: 88vw; }
+    }
+  </style>
+  <script type="module" crossorigin src="/portfolio/assets/rangeCaustic-LsG8xoiA.js"></script>
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-5vYlY7pF.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Quality-TTk3dsl2.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/levels-De3TCTB-.js">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-BhzllIc2.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/300-BWxnd66e.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/400-DGNVkKCb.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/500-C06Fha5N.css">
+</head>
+<body data-mode="attract">
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <canvas id="caustic-canvas"></canvas>
+
+  <header class="frame-top">
+    <div class="frame-id">
+      <div class="case-id" data-lens-tpl="{file} · Annex">System 0001 · Annex</div>
+      <div class="examiner"><a class="cs-crumb" href="../">Mini-Games</a> · 02</div>
+    </div>
+    <nav class="frame-nav" aria-label="Pages">
+      <a href="../../../" data-lens-tpl="{home}">Home</a>
+      <a href="../../" class="active">Projects</a>
+      <a href="../../../cv/">Dossier</a>
+      <a href="../../../writeups/">Writeups</a>
+    </nav>
+    <div id="telemetry" aria-hidden="true">
+      <div class="play-only"><span class="t-label">Sector</span><span id="t-sector">01/08</span></div>
+      <div class="play-only"><span class="t-label">Time</span><span id="t-time">00:00</span></div>
+      <div class="play-only"><span class="t-label">Relay</span><span id="t-lock">0%</span></div>
+    </div>
+  </header>
+
+  <section id="cs-intro" class="cs-layer show-attract">
+    <div class="sec-label">Mini-Games · 02</div>
+    <h1>Caus<span class="accent">tic</span></h1>
+    <div class="cs-kicker">Gravitational &amp; dark-energy optics</div>
+    <p class="cs-lede">
+      Starlight only travels straight in empty space. Drag miniature gravity
+      wells (+M) and repulsive de Sitter dark-energy cores (−M) to bend light
+      around eclipse barriers, avoid void mines, and focus bright caustics onto
+      every relay crystal.
+    </p>
+    <div class="cs-actions">
+      <button type="button" class="cs-btn primary" id="cs-begin">Launch Simulation</button>
+      <button type="button" class="cs-btn" id="cs-continue" hidden>Continue</button>
+      <button type="button" class="cs-btn" id="cs-sandbox-btn">Optical Sandbox</button>
+    </div>
+    <div class="cs-note" id="cs-note">8 optical sectors · real-time geodesic caustics</div>
+  </section>
+
+  <nav id="cs-pips" class="cs-layer show-play" aria-label="Optical Sectors"></nav>
+
+  <div id="cs-status" class="cs-layer show-play show-sandbox"></div>
+
+  <div id="cs-dock" class="cs-layer show-play show-sandbox">
+    <div class="cs-brief">
+      <div class="cs-brief-top">
+        <span id="cs-level-kicker">01 · Gravitational Lensing</span>
+        <span id="cs-level-name">Einstein Ring</span>
+      </div>
+      <div id="cs-level-hint">Drag the Gravity Well to bend starlight into the crystal.</div>
+    </div>
+
+    <div class="cs-controls">
+      <div class="cs-row">
+        <div id="cs-lens-bar" hidden>
+          <span id="cs-sel-label">Gravity +1.2×</span>
+          <button type="button" class="cs-btn sm" id="cs-mass-down" title="Decrease lens mass (-)">−M</button>
+          <button type="button" class="cs-btn sm" id="cs-mass-up" title="Increase lens mass (+)">+M</button>
+          <button type="button" class="cs-btn sm" id="cs-flip" title="Flip Gravity ↔ Dark Energy (F / Right-Click)">Flip ⇄</button>
+        </div>
+        <button type="button" class="cs-btn sm sandbox-only" id="sb-add-grav">+ Gravity</button>
+        <button type="button" class="cs-btn sm sandbox-only" id="sb-add-dark">+ Dark Energy</button>
+        <button type="button" class="cs-btn sm sandbox-only" id="sb-emitter">Source: Beam</button>
+        <button type="button" class="cs-btn sm sandbox-only" id="sb-clear">Clear</button>
+      </div>
+      <div class="cs-row">
+        <button type="button" class="cs-btn sm" id="cs-reset">Reset</button>
+        <button type="button" class="cs-btn sm" id="cs-sound">Sound: On</button>
+        <button type="button" class="cs-btn sm" id="cs-exit">Exit</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="cs-win" class="show-win" hidden>
+    <div class="cw-card">
+      <div class="sec-label">Optics · 08 / 08</div>
+      <h2>All relays aligned.</h2>
+      <p>
+        Eight gravitational sectors focused through pure spacetime curvature
+        and repulsive vacuum optics — zero mirrors, zero lenses of glass.
+      </p>
+      <div id="cw-time"></div>
+      <div class="cw-actions">
+        <button type="button" class="cs-btn primary" id="cs-again">Run Again</button>
+        <button type="button" class="cs-btn" id="cs-win-sandbox">Open Sandbox</button>
+        <a class="cs-btn" href="../" style="text-decoration:none">All Mini-Games →</a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

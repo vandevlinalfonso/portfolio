@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>(function(){var d=document.documentElement,c=null;try{c=JSON.parse(localStorage.getItem('aob-theme'))}catch(e){}if(!c||!c.vars)c={"id":"devsecops","vars":{"--accent":"#2fb6c4","--accent-rgb":"47, 182, 196","--accent-ink":"#16757f"}};for(var k in c.vars)d.style.setProperty(k,c.vars[k]);d.setAttribute('data-lens',c.id)})();</script>
+  <script>(function(){var d=document.documentElement,c=null;try{c=JSON.parse(localStorage.getItem('aob-theme'))}catch(e){}if(!c||!c.vars)c={"id":"devsecops","vars":{"--accent":"#32c5d4","--accent-rgb":"50, 197, 212","--accent-ink":"#156e78"}};for(var k in c.vars)d.style.setProperty(k,c.vars[k]);d.setAttribute('data-lens',c.id)})();</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -55,7 +55,7 @@
     #t-plate.live { color: var(--accent); }
     .rz-crumb { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); transition: color 0.3s ease, border-color 0.3s ease; }
     .rz-crumb:hover { color: var(--accent); border-color: var(--accent); }
-    body:not([data-mode="vault"]) #telemetry .vault-only { display: none; }
+    body:not([data-mode="vault"]) .vault-only { display: none; }
 
     /* ---------- Intro (attract) ---------- */
     #rz-intro {
@@ -139,15 +139,65 @@
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--fg-faint);
+      font-variant-numeric: tabular-nums;
     }
     .rk-stats b { color: var(--fg); font-weight: 400; margin-left: 6px; }
+    .rk-strobe-wrap {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    #rk-strobe {
+      display: block;
+      width: 100%;
+      height: 18px;
+      border: 1px solid var(--line);
+      background: rgba(10, 10, 11, 0.55);
+    }
+    .rk-badges {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      min-height: 14px;
+    }
+    #rk-compass { color: var(--accent); opacity: 0; transition: opacity 0.25s ease; }
+    #rk-compass.on { opacity: 1; }
+    #rk-drift { color: #e2833c; display: none; }
+    #rk-drift.on { display: inline; }
     .rk-hint {
-      margin-top: 14px;
+      margin-top: 12px;
       font-family: var(--display);
       font-weight: 300;
       font-size: 13px;
       line-height: 1.55;
       color: var(--fg-dim);
+    }
+    #rz-strike {
+      border-color: var(--line);
+      color: var(--fg-faint);
+      transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    #rz-strike.armed {
+      color: var(--bg);
+      background: var(--accent);
+      border-color: var(--accent);
+      box-shadow: 0 0 18px rgba(var(--accent-rgb), 0.45);
+    }
+    .ro-rank {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(var(--accent-rgb), 0.45);
+      padding: 6px 12px;
+      margin-bottom: 18px;
     }
 
     /* ---------- Keyring ---------- */
@@ -276,16 +326,16 @@
       #rz-intro { bottom: 6vh; }
     }
   </style>
-  <script type="module" crossorigin src="../../../assets/rangeResonance-D9LBchJb.js"></script>
-  <link rel="modulepreload" crossorigin href="../../../assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="../../../assets/Cursor-CUqbFgDa.js">
-  <link rel="modulepreload" crossorigin href="../../../assets/Quality-TTk3dsl2.js">
-  <link rel="modulepreload" crossorigin href="../../../assets/three-core-pBkkod5-.js">
-  <link rel="modulepreload" crossorigin href="../../../assets/PostProcessing-C0GqjOr1.js">
-  <link rel="modulepreload" crossorigin href="../../../assets/glyph-GmXeSW2Z.js">
-  <link rel="stylesheet" crossorigin href="../../../assets/Cursor-DnlcXBV7.css">
-  <link rel="stylesheet" crossorigin href="../../../assets/300-D6FYcssG.css">
-  <link rel="stylesheet" crossorigin href="../../../assets/500-B1ena2Be.css">
+  <script type="module" crossorigin src="/portfolio/assets/rangeResonance-B6_e8i1u.js"></script>
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-5vYlY7pF.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Quality-TTk3dsl2.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/three-core-Dd_aXLBX.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/PostProcessing-BoOXD-Zc.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/glyph-CRXKY_u5.js">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-BhzllIc2.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/300-BWxnd66e.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/500-C06Fha5N.css">
 </head>
 <body data-mode="attract">
   <div id="cursor-dot"></div>
@@ -303,7 +353,7 @@
   <header class="frame-top">
     <div class="frame-id">
       <div class="case-id" data-lens-tpl="{file} · Annex">System 0001 · Annex</div>
-      <div class="examiner"><a class="rz-crumb" href="../">Range</a> · Exercise 01</div>
+      <div class="examiner"><a class="rz-crumb" href="../">Mini-Games</a> · 01</div>
     </div>
     <nav class="frame-nav" aria-label="Pages">
       <a href="../../../" data-lens-tpl="{home}">Home</a>
@@ -342,6 +392,13 @@
       </svg>
     </div>
     <div class="rk-stats"><span>Match<b id="rk-match">0%</b></span><span>Tune<b id="rk-tune">0%</b></span></div>
+    <div class="rk-strobe-wrap">
+      <canvas id="rk-strobe" width="424" height="36" aria-hidden="true"></canvas>
+      <div class="rk-badges">
+        <span id="rk-compass"></span>
+        <span id="rk-drift">Thermal Drift</span>
+      </div>
+    </div>
     <p class="rk-hint" id="rk-hint"></p>
   </aside>
 
@@ -351,8 +408,11 @@
     <div class="rr-read">
       <span id="rr-hz">88.0 Hz</span>
       <span id="rr-mode">Between modes</span>
-      <span class="rr-tip">Wheel or ← → to tune · Shift for fine · Drag up off the rail for a vernier<span class="drive-tip"> · Drag on the plate to move the drive</span></span>
+      <span class="rr-tip">Space to ping pitch · Enter to strike when armed · Wheel / ← → to tune<span class="drive-tip"> · Drag plate to move drive</span></span>
       <span class="rr-buttons">
+        <button class="rz-btn vault-only" id="rz-ping" title="Ping target tumbler pitch (Space)">Ping</button>
+        <button class="rz-btn vault-only" id="rz-strike" title="Instant precision bolt strike when armed (Enter)">Strike</button>
+        <button class="rz-btn vault-only" id="rz-guide" title="Hint drive zone (G)">Guide</button>
         <button class="rz-btn" id="rz-scatter">Scatter</button>
         <button class="rz-btn" id="rz-sound">Sound: On</button>
         <button class="rz-btn" id="rz-exit">Exit</button>
@@ -365,6 +425,7 @@
     <div class="ro-card">
       <div class="sec-label">Vault · 07 / 07</div>
       <h2 id="ro-title">The vault is open.</h2>
+      <div class="ro-rank" id="ro-rank">Rank · S</div>
       <p id="ro-body"></p>
       <div class="ro-meta" id="ro-time"></div>
       <div id="ro-code"></div>

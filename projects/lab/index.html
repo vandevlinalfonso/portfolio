@@ -24,7 +24,7 @@
       display: block;
     }
 
-    /* ---------- Switcher ---------- */
+    /* ---------- Experiment Switcher ---------- */
 
     #lab-ui {
       position: fixed;
@@ -35,17 +35,17 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 14px;
-      padding: 0 var(--margin) 30px;
+      gap: 12px;
+      padding: 0 var(--margin) 24px;
       pointer-events: none;
     }
 
     #lab-hint {
-      font-size: 10px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: var(--fg-faint);
-      transition: opacity 0.5s ease;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--fg-dim);
+      transition: opacity var(--t-slow) var(--ease);
       text-align: center;
     }
 
@@ -62,47 +62,38 @@
 
     #lab-tabs button {
       flex: 0 0 auto;
+      height: 36px;
       font-family: var(--mono);
-      font-size: 10px;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      background: rgba(10, 10, 11, 0.55);
-      backdrop-filter: blur(8px);
+      font-size: 12px;
+      line-height: 16px;
+      background: rgba(16, 20, 26, 0.88);
       border: 1px solid var(--line);
-      color: var(--fg-faint);
-      padding: 12px 20px;
+      border-radius: var(--r-sm);
+      color: var(--fg-dim);
+      padding: 0 16px;
       cursor: pointer;
-      transition: color 0.3s ease, border-color 0.3s ease;
+      transition: color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
     }
 
-    #lab-tabs button:is(:hover, :focus-visible) { color: var(--fg); }
+    #lab-tabs button:is(:hover, :focus-visible) {
+      color: var(--fg);
+      background: var(--surface-raised);
+      border-color: var(--line-strong);
+    }
+
+    #lab-tabs button:active { transform: scale(0.98); }
 
     /* inset: the scrolling strip would clip an outside ring */
-    #lab-tabs button:focus-visible { outline-offset: -4px; }
+    #lab-tabs button:focus-visible { outline-offset: -3px; }
 
     #lab-tabs button.active {
       color: var(--accent);
-      border-color: var(--accent);
-    }
-
-    #lab-title {
-      position: fixed;
-      top: 50%;
-      left: var(--margin);
-      transform: translateY(-50%);
-      z-index: 30;
-      pointer-events: none;
-      writing-mode: vertical-rl;
-      font-size: 10px;
-      letter-spacing: 6px;
-      text-transform: uppercase;
-      color: var(--fg-ghost);
-      opacity: 0.7;
+      background: var(--surface-raised);
+      border-color: rgba(var(--accent-rgb), 0.5);
     }
 
     @media (max-width: 640px) {
-      #lab-title { display: none; }
-      #lab-ui { padding-left: 0; padding-right: 0; }
+      #lab-ui { padding-left: 0; padding-right: 0; padding-bottom: 16px; }
       #lab-hint { padding: 0 var(--margin); }
       #lab-tabs {
         align-self: stretch;
@@ -111,16 +102,16 @@
         scroll-padding-inline: var(--margin);
         scroll-snap-type: x mandatory;
       }
-      #lab-tabs button { padding: 11px 13px; scroll-snap-align: center; }
+      #lab-tabs button { padding: 0 12px; scroll-snap-align: center; }
     }
   </style>
-  <script type="module" crossorigin src="/portfolio/assets/lab-C2nugXwk.js"></script>
+  <script type="module" crossorigin src="/portfolio/assets/lab-D5Mt8Uxy.js"></script>
   <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-5vYlY7pF.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-CVCd0eU-.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/Quality-TTk3dsl2.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/three-core-Dd_aXLBX.js">
-  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-BhzllIc2.css">
-  <link rel="stylesheet" crossorigin href="/portfolio/assets/300-BWxnd66e.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-CB8w5F7J.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/400-DGNVkKCb.css">
   <link rel="stylesheet" crossorigin href="/portfolio/assets/500-C06Fha5N.css">
 </head>
 <body>
@@ -130,7 +121,7 @@
   <header class="frame-top">
     <div class="frame-id">
       <div class="case-id" data-lens-tpl="{file} · Annex">System 0001 · Annex</div>
-      <div class="examiner">Lab · Experimental UI</div>
+      <div class="examiner">Lab · Physics playground</div>
     </div>
     <nav class="frame-nav" aria-label="Pages">
       <a href="../../" data-lens-tpl="{home}">Home</a>
@@ -139,8 +130,6 @@
       <a href="../../writeups/">Writeups</a>
     </nav>
   </header>
-
-  <div id="lab-title">Experiment in progress · touch everything</div>
 
   <div id="stage"></div>
 
@@ -151,7 +140,7 @@
 
   <div id="webgl-fallback">
     <div class="inner">
-      <h1>Hardware Acceleration Required</h1>
+      <h1>Hardware acceleration required</h1>
       <p>These experiments need WebGL. <a href="../">Back to projects</a>.</p>
     </div>
   </div>

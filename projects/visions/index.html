@@ -22,47 +22,41 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      padding: 18vh var(--margin);
+      padding: 128px var(--margin);
       max-width: 1560px;
       margin: 0 auto;
       width: 100%;
     }
 
     .v-intro h1 {
-      font-size: clamp(56px, 11vw, 152px);
-      font-weight: 700;
-      line-height: 0.94;
-      letter-spacing: -0.025em;
-      margin-bottom: 36px;
+      font-size: clamp(44px, 8vw, 112px);
+      font-weight: 500;
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      margin-bottom: 28px;
     }
 
     .v-intro h1 .accent { color: var(--accent); }
 
     .v-lede {
       font-family: var(--display);
-      font-weight: 300;
-      font-size: clamp(16px, 1.6vw, 21px);
-      line-height: 1.55;
+      font-weight: 400;
+      font-size: clamp(16px, 1.45vw, 20px);
+      line-height: 1.6;
       color: var(--fg-dim);
-      max-width: 520px;
+      max-width: 34rem;
     }
 
     .v-intro { position: relative; }
 
     .scroll-cue {
       position: absolute;
-      bottom: 40px;
+      bottom: 32px;
       left: var(--margin);
-      font-size: 10px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
       color: var(--fg-faint);
-      animation: cue-pulse 2.6s ease-in-out infinite;
-    }
-
-    @keyframes cue-pulse {
-      0%, 100% { opacity: 0.3; }
-      50% { opacity: 0.85; }
     }
 
     /* Exhibit scroll runways — empty, they only provide travel distance */
@@ -71,40 +65,40 @@
     .v-outro { text-align: left; }
 
     .v-outro h2 {
-      font-size: clamp(34px, 5.6vw, 80px);
+      font-size: clamp(32px, 5vw, 68px);
       font-weight: 500;
-      letter-spacing: -0.02em;
-      line-height: 1.02;
+      letter-spacing: -0.025em;
+      line-height: 1.04;
       margin-bottom: 32px;
     }
 
     .v-outro a {
       font-family: var(--display);
-      font-size: clamp(18px, 2vw, 26px);
+      font-size: clamp(18px, 1.8vw, 24px);
       font-weight: 500;
-      text-transform: uppercase;
       color: var(--fg);
       text-decoration: none;
-      transition: color 0.3s ease;
+      transition: color var(--t-fast) var(--ease);
     }
 
     .v-outro a:hover { color: var(--accent); }
 
-    /* ---------- Museum plaques ---------- */
+    /* ---------- Museum plaques (clean dark surface + hairline, no radial blob) ---------- */
 
     .plaque {
       position: fixed;
       left: var(--margin);
-      bottom: 72px;
+      bottom: 64px;
       z-index: 40;
-      width: min(360px, 78vw);
-      padding: 16px 24px 16px 18px;
-      border-left: 1px solid var(--accent);
-      background: radial-gradient(ellipse at 20% 60%, rgba(5, 5, 8, 0.78), rgba(5, 5, 8, 0) 75%);
-      text-shadow: 0 1px 14px rgba(0, 0, 0, 0.85);
+      width: min(368px, 82vw);
+      padding: 20px 24px;
+      background: rgba(16, 20, 26, 0.88);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--accent);
+      border-radius: var(--r-md);
       opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.9s ease, transform 0.9s ease;
+      transform: translateY(10px);
+      transition: opacity var(--t-slow) var(--ease), transform var(--t-slow) var(--ease);
       pointer-events: none;
     }
 
@@ -115,26 +109,26 @@
     }
 
     .plaque .p-no {
-      font-size: 9px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
       color: var(--accent);
-      margin-bottom: 12px;
+      margin-bottom: 8px;
+      font-variant-numeric: tabular-nums;
     }
 
     .plaque .p-title {
       font-family: var(--display);
-      font-size: clamp(28px, 3.4vw, 44px);
+      font-size: clamp(24px, 3vw, 36px);
       font-weight: 500;
-      text-transform: uppercase;
       letter-spacing: -0.02em;
-      line-height: 1;
-      margin-bottom: 14px;
+      line-height: 1.08;
+      margin-bottom: 12px;
     }
 
     .plaque .p-desc {
       font-family: var(--display);
-      font-weight: 300;
+      font-weight: 400;
       font-size: 14px;
       line-height: 1.6;
       color: var(--fg-dim);
@@ -143,13 +137,14 @@
     }
 
     .plaque .p-meta {
-      font-size: 9px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
       color: var(--fg-faint);
       display: flex;
-      gap: 18px;
+      gap: 16px;
       flex-wrap: wrap;
+      font-variant-numeric: tabular-nums;
     }
 
     /* Exhibit progress, right edge */
@@ -163,23 +158,24 @@
       flex-direction: column;
       gap: 12px;
       align-items: flex-end;
-      font-size: 10px;
-      letter-spacing: 2px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
       color: var(--fg-faint);
+      font-variant-numeric: tabular-nums;
     }
 
     #v-progress .vp {
       display: flex;
       align-items: center;
-      gap: 10px;
-      text-transform: uppercase;
-      transition: color 0.4s ease;
+      gap: 12px;
+      transition: color var(--t-fast) var(--ease);
     }
 
     #v-progress .vp .bar {
       width: 36px;
       height: 1px;
-      background: var(--line);
+      background: var(--line-strong);
       position: relative;
       overflow: hidden;
     }
@@ -199,26 +195,25 @@
       position: fixed;
       inset: 0;
       z-index: 60;
-      background: #e8e6e1;
+      background: var(--fg);
       opacity: 0;
       pointer-events: none;
     }
 
     @media (max-width: 768px) {
       #v-progress { display: none; }
-      .plaque { bottom: 32px; }
-      .frame-nav a { letter-spacing: 1px; }
+      .plaque { bottom: 24px; }
     }
   </style>
-  <script type="module" crossorigin src="/portfolio/assets/visions-BGOcmKNz.js"></script>
+  <script type="module" crossorigin src="/portfolio/assets/visions-DqORGQyl.js"></script>
   <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-5vYlY7pF.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-CVCd0eU-.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/three-core-Dd_aXLBX.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/PostProcessing-BoOXD-Zc.js">
-  <link rel="modulepreload" crossorigin href="/portfolio/assets/AudioManager-mQFo0rjB.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/AudioManager-CsE45VoP.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/Quality-TTk3dsl2.js">
-  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-BhzllIc2.css">
-  <link rel="stylesheet" crossorigin href="/portfolio/assets/300-BWxnd66e.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-CB8w5F7J.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/400-DGNVkKCb.css">
   <link rel="stylesheet" crossorigin href="/portfolio/assets/500-C06Fha5N.css">
 </head>
 <body>
@@ -232,9 +227,9 @@
 
   <div id="webgl-fallback">
     <div class="inner">
-      <h1>Gallery Unavailable</h1>
+      <h1>Gallery unavailable</h1>
       <p>This gallery requires WebGL, which your browser does not support or has disabled.</p>
-      <p><a href="../../">Return to the case file</a></p>
+      <p><a href="../../">Return to home</a></p>
     </div>
   </div>
 
@@ -258,8 +253,8 @@
 
   <main>
     <section class="v-intro">
-      <div class="sec-label">Annex · Visual Work</div>
-      <h1>Visions<br><span class="accent">in three plates.</span></h1>
+      <div class="sec-label">Annex · Visual work</div>
+      <h1>Visions<br><span class="accent">in three plates</span></h1>
       <p class="v-lede">
         Photomanipulation from another life. Each plate hangs in the dark
         and gains depth: scroll, and the camera drifts through the surface
@@ -273,11 +268,11 @@
     <section class="v-exhibit" data-exhibit="2"></section>
 
     <section class="v-outro">
-      <div class="sec-label">End of Annex</div>
-      <h2>The examination<br>continues.</h2>
+      <div class="sec-label">End of annex</div>
+      <h2>The examination<br>continues</h2>
       <p style="display:flex; gap:32px; flex-wrap:wrap;">
-        <a href="../">← All Projects</a>
-        <a href="../../writeups/">Machine Writeups →</a>
+        <a href="../">← All projects</a>
+        <a href="../../writeups/">Machine writeups →</a>
       </p>
     </section>
   </main>

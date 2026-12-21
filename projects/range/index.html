@@ -13,28 +13,28 @@
       z-index: 2;
       max-width: 1560px;
       margin: 0 auto;
-      padding: 22vh var(--margin) 14vh;
+      padding: 128px var(--margin) 96px;
       min-height: 100vh;
     }
 
     .rg-head h1 {
-      font-size: clamp(52px, 10vw, 140px);
-      font-weight: 700;
-      line-height: 0.94;
-      letter-spacing: -0.025em;
-      margin-bottom: 30px;
+      font-size: clamp(44px, 7.6vw, 104px);
+      font-weight: 500;
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
     }
 
     .rg-head h1 .accent { color: var(--accent); }
 
     .rg-lede {
       font-family: var(--display);
-      font-weight: 300;
-      font-size: clamp(15px, 1.5vw, 20px);
-      line-height: 1.55;
+      font-weight: 400;
+      font-size: clamp(16px, 1.4vw, 19px);
+      line-height: 1.6;
       color: var(--fg-dim);
-      max-width: 560px;
-      margin-bottom: 12vh;
+      max-width: 35rem;
+      margin-bottom: 64px;
     }
 
     /* ---------- Exercise index ---------- */
@@ -42,38 +42,55 @@
     #exercises { border-top: 1px solid var(--line); }
 
     .ex {
+      position: relative;
       display: grid;
-      grid-template-columns: 64px 168px minmax(0, 1fr) auto;
+      grid-template-columns: 56px 160px minmax(0, 1fr) 160px;
       align-items: center;
-      gap: 36px;
-      padding: 44px 0;
+      gap: 32px;
+      padding: 36px 16px 36px 12px;
       border-bottom: 1px solid var(--line);
       text-decoration: none;
       color: var(--fg);
       opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
+      transform: translateY(10px);
+      transition: opacity var(--t-slow) var(--ease), transform var(--t-slow) var(--ease), background-color var(--t-fast) var(--ease);
+    }
+
+    a.ex::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--accent);
+      transform: scaleY(0);
+      transition: transform var(--t-med) var(--ease);
     }
 
     .ex.in { opacity: 1; transform: translateY(0); }
 
     .ex .x-no {
       align-self: start;
-      padding-top: 6px;
-      font-size: 11px;
-      letter-spacing: 2px;
+      padding-top: 4px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
       color: var(--fg-faint);
-      transition: color 0.35s ease;
+      font-variant-numeric: tabular-nums;
+      transition: color var(--t-fast) var(--ease);
     }
 
-    /* The figure: two stacked canvases crossfading between plate modes */
+    /* The figure: live simulation thumbnail */
     .ex .x-fig {
       position: relative;
-      width: 168px;
+      width: 160px;
       aspect-ratio: 1;
       border: 1px solid var(--line);
-      background: radial-gradient(circle at 50% 50%, #15171b, #0a0a0b 78%);
-      transition: border-color 0.45s ease;
+      border-radius: var(--r-md);
+      background: var(--surface);
+      overflow: hidden;
+      transition: border-color var(--t-med) var(--ease);
     }
 
     .ex .x-fig canvas {
@@ -81,7 +98,7 @@
       inset: 12px;
       width: calc(100% - 24px);
       height: calc(100% - 24px);
-      transition: opacity 1.2s ease;
+      transition: opacity 600ms var(--ease);
     }
 
     .ex .x-fig::after {
@@ -89,109 +106,117 @@
       position: absolute;
       left: 50%;
       top: 50%;
-      width: 5px;
-      height: 5px;
-      margin: -2.5px 0 0 -2.5px;
+      width: 4px;
+      height: 4px;
+      margin: -2px 0 0 -2px;
       border-radius: 50%;
       background: var(--fg-dim);
     }
 
     .ex .x-kicker {
-      font-size: 10px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
       color: var(--accent);
-      margin-bottom: 14px;
+      margin-bottom: 8px;
     }
 
     .ex .x-title {
       display: block;
       font-family: var(--display);
-      text-transform: uppercase;
-      font-size: clamp(34px, 5.6vw, 76px);
+      font-size: clamp(30px, 4.4vw, 56px);
       font-weight: 500;
-      line-height: 1;
-      letter-spacing: -0.02em;
-      transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), color 0.35s ease;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      transition: transform var(--t-med) var(--ease), color var(--t-fast) var(--ease);
     }
 
     .ex .x-brief {
       font-family: var(--display);
-      font-weight: 300;
-      font-size: 14px;
+      font-weight: 400;
+      font-size: 15px;
       line-height: 1.55;
       color: var(--fg-dim);
-      max-width: 480px;
-      margin-top: 14px;
+      max-width: 520px;
+      margin-top: 12px;
     }
 
     .ex .x-meta {
       display: flex;
-      gap: 14px;
+      gap: 16px;
       flex-wrap: wrap;
-      margin-top: 14px;
-      font-size: 9px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      margin-top: 16px;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
       color: var(--fg-faint);
     }
 
     .ex .x-side {
       align-self: start;
       text-align: right;
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 16px;
       color: var(--fg-faint);
+      font-variant-numeric: tabular-nums;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 8px;
       align-items: flex-end;
     }
 
     .ex .x-status {
-      color: var(--accent);
-      border: 1px solid rgba(var(--accent-rgb), 0.4);
-      padding: 4px 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--fg);
     }
 
-    .ex .x-status.dim { color: var(--fg-faint); border-color: var(--line); }
+    .ex .x-status::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .ex .x-status.dim { color: var(--fg-faint); }
+    .ex .x-status.dim::before { background: var(--fg-faint); }
 
     .ex .x-cta {
-      margin-top: 18px;
+      margin-top: 12px;
       color: var(--fg-dim);
       border-bottom: 1px solid var(--line);
-      padding-bottom: 3px;
-      transition: color 0.35s ease, border-color 0.35s ease;
+      padding-bottom: 4px;
+      transition: color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
     }
 
-    a.ex:is(:hover, :focus-visible) .x-title { transform: translateX(16px); color: var(--accent); }
+    a.ex:is(:hover, :focus-visible) { background: var(--surface); }
+    a.ex:is(:hover, :focus-visible)::before { transform: scaleY(1); }
+    a.ex:is(:hover, :focus-visible) .x-title { transform: translateX(6px); color: var(--accent); }
     a.ex:is(:hover, :focus-visible) .x-no { color: var(--accent); }
-    a.ex:is(:hover, :focus-visible) .x-fig { border-color: rgba(var(--accent-rgb), 0.55); }
+    a.ex:is(:hover, :focus-visible) .x-fig { border-color: rgba(var(--accent-rgb), 0.45); }
     a.ex:is(:hover, :focus-visible) .x-cta { color: var(--accent); border-color: var(--accent); }
 
     /* Reserved slot: the next exercise, sealed */
     .ex.sealed .x-title { color: var(--fg-faint); }
-    .ex.sealed .x-fig {
-      background:
-        repeating-linear-gradient(45deg, rgba(var(--accent-rgb), 0.05) 0 8px, transparent 8px 16px),
-        #0a0a0b;
-    }
+    .ex.sealed .x-fig { background: var(--surface); }
     .ex.sealed .x-fig::after,
     .ex[data-id="caustic"] .x-fig::after { display: none; }
     .ex.sealed .x-bars { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; max-width: 360px; }
-    .ex.sealed .x-bars span { height: 8px; background: var(--line); }
+    .ex.sealed .x-bars span { height: 8px; border-radius: 2px; background: var(--line); }
     .ex.sealed .x-bars span:nth-child(1) { width: 78%; }
     .ex.sealed .x-bars span:nth-child(2) { width: 54%; }
 
     .rg-foot {
-      margin-top: 14vh;
+      margin-top: 80px;
       display: flex;
-      gap: 36px;
+      gap: 32px;
       flex-wrap: wrap;
-      font-size: 11px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      font-family: var(--mono);
+      font-size: 13px;
+      line-height: 20px;
     }
 
     .rg-foot a {
@@ -199,34 +224,34 @@
       text-decoration: none;
       border-bottom: 1px solid var(--line);
       padding-bottom: 4px;
-      transition: color 0.3s ease, border-color 0.3s ease;
+      transition: color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
     }
 
     .rg-foot a:hover { color: var(--accent); border-color: var(--accent); }
 
     @media (max-width: 900px) {
-      .ex { grid-template-columns: 36px 112px minmax(0, 1fr); gap: 22px; }
+      .ex { grid-template-columns: 36px 112px minmax(0, 1fr); gap: 20px; }
       .ex .x-fig { width: 112px; }
       .ex .x-side { grid-column: 3; flex-direction: row; flex-wrap: wrap; align-items: center; text-align: left; }
       .ex .x-cta { margin-top: 0; }
     }
 
     @media (max-width: 560px) {
-      .ex { grid-template-columns: 1fr; gap: 18px; }
+      main { padding: 112px var(--margin) 64px; }
+      .ex { grid-template-columns: 1fr; gap: 16px; padding: 28px 8px; }
       .ex .x-no { padding-top: 0; }
-      .ex .x-fig { width: 132px; }
+      .ex .x-fig { width: 128px; }
       .ex .x-side { grid-column: 1; }
       a.ex:is(:hover, :focus-visible) .x-title { transform: none; }
     }
   </style>
-  <script type="module" crossorigin src="/portfolio/assets/range-D-Cuw0sm.js"></script>
+  <script type="module" crossorigin src="/portfolio/assets/range-bA6GbPKE.js"></script>
   <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-5vYlY7pF.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/Cursor-CVCd0eU-.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/Quality-TTk3dsl2.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/glyph-CRXKY_u5.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/levels-De3TCTB-.js">
-  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-BhzllIc2.css">
-  <link rel="stylesheet" crossorigin href="/portfolio/assets/300-BWxnd66e.css">
+  <link rel="stylesheet" crossorigin href="/portfolio/assets/Cursor-CB8w5F7J.css">
   <link rel="stylesheet" crossorigin href="/portfolio/assets/400-DGNVkKCb.css">
   <link rel="stylesheet" crossorigin href="/portfolio/assets/500-C06Fha5N.css">
 </head>
@@ -237,7 +262,7 @@
   <header class="frame-top">
     <div class="frame-id">
       <div class="case-id" data-lens-tpl="{file} · Annex">System 0001 · Annex</div>
-      <div class="examiner">Mini-Games · Playable Physics</div>
+      <div class="examiner">Mini-Games · Playable physics</div>
     </div>
     <nav class="frame-nav" aria-label="Pages">
       <a href="../../" data-lens-tpl="{home}">Home</a>
@@ -250,7 +275,7 @@
   <main>
     <div class="rg-head">
       <div class="sec-label">Annex · Mini-Games</div>
-      <h1>Mini-<br><span class="accent">Games.</span></h1>
+      <h1>Mini-<br><span class="accent">Games</span></h1>
       <p class="rg-lede">
         Every game here runs on a real simulation whose rules you discover by
         hand — acoustics, wave geometry, and bent spacetime. No scripted

@@ -25,7 +25,9 @@
 
     html, body {
       width: 100%;
+      height: 100%;
       height: 100dvh;
+      min-height: -webkit-fill-available;
       overflow: hidden;
     }
 
@@ -53,8 +55,7 @@
 
     .label {
       font-size: 10.5px;
-      letter-spacing: 4.5px;
-      text-transform: uppercase;
+      letter-spacing: 0.02em;
       color: var(--brass);
       font-weight: 600;
     }
@@ -66,8 +67,7 @@
       left: 16px;
       z-index: 110;
       font-size: 11px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      letter-spacing: 0.02em;
       text-decoration: none;
       color: rgba(61, 52, 43, 0.76);
       padding: 6px 10px;
@@ -187,8 +187,7 @@
 
     #door-date {
       font-size: 12px;
-      letter-spacing: 3.5px;
-      text-transform: uppercase;
+      letter-spacing: 0.02em;
       color: var(--ink-soft);
     }
 
@@ -202,9 +201,8 @@
       border: 2px solid var(--brass);
       background: radial-gradient(circle at 36% 32%, #f7e1b0, #d8ad64 70%);
       cursor: pointer;
-      box-shadow: 0 6px 20px rgba(90, 60, 30, 0.3), 0 0 0 6px rgba(185, 138, 71, 0.16);
-      animation: bell-breathe 2.6s ease-in-out infinite;
-      transition: transform 0.2s ease;
+      box-shadow: 0 4px 14px rgba(60, 40, 20, 0.24);
+      transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), border-color 160ms cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     #door-bell::after {
@@ -216,15 +214,11 @@
       box-shadow: inset 0 2px 5px rgba(90, 60, 30, 0.4);
     }
 
-    #door-bell:hover { transform: translate(-50%, -50%) scale(1.08); }
+    #door-bell:hover { border-color: #8f6528; }
+    #door-bell:active { transform: translate(-50%, -50%) scale(0.96); }
     #door-bell.rung {
       animation: bell-ring 0.48s ease;
       pointer-events: none;
-    }
-
-    @keyframes bell-breathe {
-      0%, 100% { box-shadow: 0 6px 20px rgba(90, 60, 30, 0.3), 0 0 0 5px rgba(185, 138, 71, 0.14); }
-      50% { box-shadow: 0 6px 24px rgba(90, 60, 30, 0.36), 0 0 0 13px rgba(185, 138, 71, 0.04); }
     }
 
     @keyframes bell-ring {
@@ -244,15 +238,9 @@
       pointer-events: none;
       white-space: nowrap;
       text-shadow: 0 2px 10px rgba(253, 246, 232, 0.9);
-      animation: hint-pulse 2.6s ease-in-out infinite;
-      transition: opacity 0.3s ease;
+      transition: opacity 220ms cubic-bezier(0.22, 1, 0.36, 1);
     }
-    #door-bell-label.off { opacity: 0; animation: none; }
-
-    @keyframes hint-pulse {
-      0%, 100% { opacity: 0.6; }
-      50% { opacity: 1; }
-    }
+    #door-bell-label.off { opacity: 0; }
 
     /* ============ THE PANORAMIC APARTMENT ============ */
 
@@ -317,8 +305,7 @@
       display: block;
       margin-top: 5px;
       font-size: 9.5px;
-      letter-spacing: 2.6px;
-      text-transform: uppercase;
+      letter-spacing: 0.02em;
       color: rgba(61, 52, 43, 0.78);
       text-shadow: 0 1px 8px rgba(253, 246, 232, 0.9);
     }
@@ -335,7 +322,6 @@
       margin-top: 2px;
       font-size: 9px;
       letter-spacing: 1.8px;
-      text-transform: uppercase;
       color: rgba(61, 52, 43, 0.5);
     }
 
@@ -508,8 +494,7 @@
 
     .mem-whose {
       font-size: 10px;
-      letter-spacing: 2.4px;
-      text-transform: uppercase;
+      letter-spacing: 0.02em;
       color: var(--ink-soft);
     }
 
@@ -562,8 +547,7 @@
 
     .rev-kicker {
       font-size: 11px;
-      letter-spacing: 6px;
-      text-transform: uppercase;
+      letter-spacing: 0.02em;
       color: var(--brass);
       margin-bottom: 16px;
     }
@@ -573,32 +557,22 @@
       font-weight: 500;
       font-style: italic;
       line-height: 1.02;
-      background: linear-gradient(110deg, #7a5c44 38%, #b98a47 48%, #e0b66a 50%, #b98a47 52%, #7a5c44 62%);
-      background-size: 240% 100%;
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: gold-sweep 7s ease-in-out infinite;
+      color: #4d3522;
     }
 
-    @keyframes gold-sweep {
-      0%, 100% { background-position: 120% 0; }
-      50% { background-position: -20% 0; }
-    }
-
-    .rev-names .amp { font-size: 0.6em; }
+    .rev-names .amp { font-size: 0.6em; color: var(--terracotta); }
     .rev-line { font-size: clamp(19px, 3vw, 26px); font-style: italic; margin: 8px 0 14px; }
-    .rev-date { font-size: 14px; letter-spacing: 5px; text-transform: uppercase; color: var(--terracotta); }
+    .rev-date { font-size: 14px; letter-spacing: 0.02em; color: var(--terracotta); }
 
     .rev-count { display: flex; justify-content: center; margin-top: 24px; }
     .rev-count .cd { padding: 0 clamp(10px, 3.4vw, 34px); border-right: 1px solid var(--brass-soft); }
     .rev-count .cd:last-child { border-right: none; }
     .rev-count .cd b { display: block; font-size: clamp(26px, 5vw, 46px); font-weight: 500; font-style: italic; line-height: 1.1; font-variant-numeric: tabular-nums; }
-    .rev-count .cd span { font-size: 9.5px; letter-spacing: 2.6px; text-transform: uppercase; color: var(--ink-soft); }
+    .rev-count .cd span { font-size: 9.5px; letter-spacing: 0.02em; color: var(--ink-soft); }
 
     .rev-parents { margin-top: 22px; font-size: 14px; font-style: italic; line-height: 1.7; color: var(--ink-soft); }
     .rev-closing { margin-top: 18px; font-family: var(--hand); font-size: 21px; color: rgba(61, 52, 43, 0.9); }
-    .rev-tag { margin-top: 10px; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--brass); }
+    .rev-tag { margin-top: 10px; font-size: 11px; letter-spacing: 0.02em; color: var(--brass); }
 
     #rev-back {
       margin-top: 24px;
@@ -612,7 +586,7 @@
       border-radius: 999px;
       padding: 12px 28px;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     #rev-back:hover { background: var(--brass); color: var(--paper); }
 
@@ -671,7 +645,7 @@
     }
     .det-close:hover { color: var(--terracotta); }
 
-    .det-kicker { font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: var(--brass); margin-bottom: 8px; }
+    .det-kicker { font-size: 10px; letter-spacing: 0.02em; color: var(--brass); margin-bottom: 8px; }
     .det-date { font-size: clamp(26px, 5vw, 34px); font-style: italic; font-weight: 500; margin-bottom: 18px; }
     .det-ev { display: flex; align-items: baseline; gap: 12px; padding: 11px 0; border-top: 1px solid rgba(185, 138, 71, 0.25); flex-wrap: wrap; }
     .det-ev b { font-size: 13px; letter-spacing: 1.5px; color: var(--terracotta); font-variant-numeric: tabular-nums; }
@@ -763,7 +737,7 @@
     }
     .aw-close:hover { color: var(--terracotta); }
 
-    .aw-kicker { font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: var(--brass); margin-bottom: 8px; }
+    .aw-kicker { font-size: 10px; letter-spacing: 0.02em; color: var(--brass); margin-bottom: 8px; }
     .aw-title { font-size: clamp(24px, 4.4vw, 30px); font-style: italic; font-weight: 500; margin-bottom: 18px; }
 
     .aw-list {
@@ -785,7 +759,7 @@
     .aw-card p { font-family: var(--hand); font-size: 18px; line-height: 1.35; }
     .aw-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 10px; padding-top: 8px; border-top: 1px solid rgba(185, 138, 71, 0.22); }
     .aw-name { font-size: 14px; font-weight: 600; }
-    .aw-side { font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--terracotta); text-align: right; }
+    .aw-side { font-size: 9px; letter-spacing: 1.5px; color: var(--terracotta); text-align: right; }
     .aw-foot { margin-top: 12px; font-family: var(--hand); font-size: 17px; color: rgba(61, 52, 43, 0.7); text-align: center; }
 
     /* ============ WISH POP + DOG POP ============ */
@@ -819,7 +793,7 @@
     .wish-pop .wp-meta { display: flex; justify-content: space-between; align-items: baseline; margin-top: 11px; padding-top: 8px; border-top: 1px solid rgba(185, 138, 71, 0.25); }
     .wish-pop .wp-name { font-size: 15px; font-weight: 600; }
     .wp-stamp { display: inline-block; font-size: 8px; font-style: normal; letter-spacing: 1px; color: var(--terracotta); border: 1px dashed rgba(194, 96, 79, 0.6); border-radius: 50%; padding: 3px 5px; vertical-align: middle; margin-left: 5px; }
-    .wish-pop .wp-side { font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: var(--terracotta); }
+    .wish-pop .wp-side { font-size: 9px; letter-spacing: 0.02em; color: var(--terracotta); }
 
     .dog-pop {
       position: fixed;
@@ -900,7 +874,7 @@
     .rf-grid .rf-half { flex: 1 1 calc(50% - 11px); }
     .rf-row { margin-bottom: 22px; }
 
-    .rf-label { display: block; font-size: 10px; letter-spacing: 3.5px; text-transform: uppercase; color: var(--brass); margin-bottom: 9px; }
+    .rf-label { display: block; font-size: 10px; letter-spacing: 0.02em; color: var(--brass); margin-bottom: 9px; }
     .rf-label em { text-transform: none; letter-spacing: 0.5px; color: var(--ink-soft); }
 
     #rf-name, #rf-message, #rf-country {
@@ -930,7 +904,7 @@
       background: transparent;
       color: var(--ink-soft);
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms cubic-bezier(0.22, 1, 0.36, 1);
     }
     .rf-pills button:hover { border-color: var(--brass); color: var(--ink); }
     .rf-pills button.on { background: var(--terracotta); border-color: var(--terracotta); color: var(--paper); box-shadow: 0 8px 22px rgba(194, 96, 79, 0.28); }
@@ -971,16 +945,18 @@
       box-shadow: 0 10px 30px rgba(40, 24, 10, 0.4);
     }
 
-    /* ============ MOBILE PORTRAIT RESPONSIVE POLISH (320px - 680px) ============ */
+    /* ============ MOBILE, FOLDABLE & SHORT-LANDSCAPE RESPONSIVE POLISH ============ */
     @media (max-width: 680px) {
       #back-link { top: calc(10px + env(safe-area-inset-top, 0px)); left: 10px; font-size: 10px; padding: 5px 9px; }
       #vinyl { top: calc(8px + env(safe-area-inset-top, 0px)); right: 10px; width: 38px; height: 38px; }
 
-      .door-head { top: calc(52px + env(safe-area-inset-top, 0px)); }
+      .door-head { top: calc(50px + env(safe-area-inset-top, 0px)); width: min(560px, 88vw); }
       #door-greeting { font-size: 18px; }
-      #door-bell { width: 54px; height: 54px; }
-      #door-bell::after { inset: 16px; }
-      #door-bell-label { font-size: 17px; }
+      #door-names { font-size: clamp(34px, 9.6vw, 54px); margin: 6px 0 5px; }
+      #door-date { font-size: 11px; letter-spacing: 0.02em; }
+      #door-bell { width: 52px; height: 52px; }
+      #door-bell::after { inset: 15px; }
+      #door-bell-label { font-size: 16.5px; }
 
       /* Clean compact memory progress pill on mobile (zero collision with ← Vows or Vinyl!) */
       .flat-hud {
@@ -992,7 +968,7 @@
       #memo-count {
         margin-top: 0;
         font-size: 9.5px;
-        letter-spacing: 2px;
+        letter-spacing: 0.02em;
       }
       #flat-stats { display: none; }
 
@@ -1021,8 +997,51 @@
       .rev-count .cd { padding: 0 9px; }
     }
 
-    @media (max-width: 400px) {
+    /* Narrow portrait phones (iPhone Pro/Pro Max, Galaxy Z Flip, Galaxy Z Fold cover 344px) */
+    @media (max-width: 539px) {
+      #door-bell { width: 48px; height: 48px; }
+      #door-bell::after { inset: 14px; }
+      #door-bell-label {
+        white-space: normal;
+        max-width: 68px;
+        text-align: center;
+        line-height: 1.06;
+        font-size: 15.5px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .label { font-size: 9.5px; letter-spacing: 0.02em; }
+      #home-dock { padding: 5px 6px; gap: 3px 4px; }
       #home-dock button { font-size: 12px; padding: 4px 8px; }
+      #home-dock #nav-guestbook { padding: 4px 10px; }
+    }
+
+    /* Short landscape screens (Galaxy Z Fold unfolded 717×512, Surface Duo landscape, phones in landscape) */
+    @media (max-height: 619px) {
+      .door-head { top: calc(10px + env(safe-area-inset-top, 0px)); }
+      .door-head .label { font-size: 9.5px; letter-spacing: 0.02em; }
+      #door-greeting { font-size: 16px; margin-bottom: 1px; }
+      #door-names { font-size: clamp(26px, 6.2vh, 42px); margin: 3px 0 2px; }
+      #door-date { font-size: 10px; letter-spacing: 0.02em; }
+      #door-bell { width: 50px; height: 50px; }
+      #door-bell::after { inset: 15px; }
+      #door-bell-label { font-size: 16px; }
+
+      .flat-hud { padding: 4px 12px 5px; }
+      #memo-strip i { width: 8px; height: 8px; }
+      #flat-stats { display: none; }
+      #home-dock {
+        bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+        padding: 4px 8px;
+        gap: 4px;
+      }
+      #home-dock button { font-size: 12.5px; padding: 4px 9px; }
+      #flat-hint {
+        bottom: calc(54px + env(safe-area-inset-bottom, 0px));
+        font-size: 14.5px;
+        padding: 4px 12px;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1032,7 +1051,7 @@
       .rev-names { animation: none; }
     }
   </style>
-  <script type="module" crossorigin src="/portfolio/assets/vowsHome-C1OD3nXO.js"></script>
+  <script type="module" crossorigin src="/portfolio/assets/vowsHome-CJqfP7yT.js"></script>
   <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="/portfolio/assets/gsap-core-C8pce-KX.js">
   <link rel="stylesheet" crossorigin href="/portfolio/assets/500-italic-YC2fXwh6.css">

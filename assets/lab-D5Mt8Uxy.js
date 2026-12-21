@@ -1,4 +1,4 @@
-import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty css            */import{T as I,C as he}from"./Cursor-5vYlY7pF.js";import{i as de,q as j}from"./Quality-TTk3dsl2.js";import{W as q,h as L,C as oe,X as W,$ as B,a0 as K,a1 as ne,a2 as Z,a3 as P,a4 as Q,S as m,V as u,M as A,P as H,B as pe,a as J,A as ve,f as ue,d as D,Z as ee,z as te,p as S,H as w}from"./three-core-Dd_aXLBX.js";const ie=["EMBERS","TOUCH ME","STILL HERE","BURN SLOW"],me=`
+import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty css            */import{T as I,C as he}from"./Cursor-CVCd0eU-.js";import{i as de,q as j}from"./Quality-TTk3dsl2.js";import{W as q,h as L,C as oe,X as W,$ as B,a0 as K,a1 as ne,a2 as Z,a3 as P,a4 as Q,S as m,V as u,M as A,P as H,B as pe,a as J,A as ve,f as ue,d as D,Z as ee,z as te,p as S,H as w}from"./three-core-Dd_aXLBX.js";const ie=["EMBERS","TOUCH ME","STILL HERE","BURN SLOW"],me=`
   vec3 hash3(vec3 p) {
     p = vec3(dot(p, vec3(127.1, 311.7, 74.7)),
              dot(p, vec3(269.5, 183.3, 246.1)),
@@ -80,7 +80,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
           float a = (1.0 - d * 2.0) * (0.55 + vHeat * 0.45);
           gl_FragColor = vec4(col, a);
         }
-      `}),this.points=new ue(t,this.pointsMaterial),this.points.frustumCulled=!1,this.scene.add(this.points)}setWord(e){this.wordIndex=e;const t=ie[e],i=1200,s=400,a=document.createElement("canvas");a.width=i,a.height=s;const o=a.getContext("2d");o.fillStyle="#fff",o.textAlign="center",o.textBaseline="middle";let r=230;do o.font=`700 ${r}px 'Space Grotesk', sans-serif`,r-=10;while(o.measureText(t).width>i*.92&&r>40);o.fillText(t,i/2,s/2);const n=o.getImageData(0,0,i,s).data,c=[];for(let d=0;d<s;d+=2)for(let g=0;g<i;g+=2)n[(d*i+g)*4+3]>128&&c.push([g,d]);c.length||c.push([i/2,s/2]);const x=this.aspect*1.5/i,l=new Float32Array(this.count*4);for(let d=0;d<this.count;d++){const[g,k]=c[Math.random()*c.length|0];l[d*4]=(g-i/2)*x+(Math.random()-.5)*.012,l[d*4+1]=-(k-s/2)*x+(Math.random()-.5)*.012,l[d*4+2]=(Math.random()-.5)*.16,l[d*4+3]=1}const h=this.targetTex;this.targetTex=new Z(l,this.simW,this.simH,P,Q),this.targetTex.needsUpdate=!0,this.simMaterial.uniforms.targetTex.value=this.targetTex,this.pointsMaterial.uniforms.targetTex.value=this.targetTex,h==null||h.dispose()}click(){this.burst=3.2}update(e,t,i){const s=(i.x/innerWidth*2-1)*this.aspect,a=-(i.y/innerHeight*2-1),o=Math.hypot(i.x-i.px,i.y-i.py);this.heat+=((o>1?Math.min(o/18,1.4):0)-this.heat)*.12,this.burst=Math.max(0,this.burst-e*4);const r=this.simMaterial.uniforms;r.cursor.value.set(s,a,.25+this.heat+this.burst),r.dt.value=Math.min(e,.033),r.time.value=t,r.posTex.value=this.rtA.texture,this.renderer.setRenderTarget(this.rtB),this.renderer.render(this.simScene,this.simCamera),this.renderer.setRenderTarget(null),[this.rtA,this.rtB]=[this.rtB,this.rtA],this.pointsMaterial.uniforms.posTex.value=this.rtA.texture,this.renderer.render(this.scene,this.camera)}resize(e,t){this.aspect=e/t,this.camera.left=-this.aspect,this.camera.right=this.aspect,this.camera.updateProjectionMatrix(),this.renderer.setSize(e,t),this.setWord(this.wordIndex)}dispose(){var e;clearInterval(this.wordTimer),this.rtA.dispose(),this.rtB.dispose(),this.seedTex.dispose(),(e=this.targetTex)==null||e.dispose(),this.points.geometry.dispose(),this.pointsMaterial.dispose(),this.simMaterial.dispose(),this.renderer.dispose(),this.renderer.domElement.remove()}}const z="varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position, 1.0); }";function U(f,e,t){const i={type:ne,format:t,minFilter:te,magFilter:te,wrapS:ee,wrapT:ee,depthBuffer:!1,stencilBuffer:!1};return{read:new B(f,e,i),write:new B(f,e,i),swap(){[this.read,this.write]=[this.write,this.read]},dispose(){this.read.dispose(),this.write.dispose()}}}class ge{constructor(e,t){const i=t.isMobile?96:144,s=t.isMobile?320:512;this.aspect=innerWidth/innerHeight,this.simW=Math.round(i*this.aspect),this.simH=i,this.dyeW=Math.round(s*this.aspect),this.dyeH=s,this.jacobi=t.isMobile?14:22,this.hue=Math.random(),this.renderer=new q({antialias:!1,powerPreference:"high-performance"}),this.renderer.setSize(innerWidth,innerHeight),this.renderer.setPixelRatio(Math.min(devicePixelRatio,t.maxPixelRatio)),e.appendChild(this.renderer.domElement),this.camera=new W(-1,1,1,-1,0,1),this.quadScene=new L,this.quad=new A(new H(2,2)),this.quadScene.add(this.quad),this.velocity=U(this.simW,this.simH,P),this.dye=U(this.dyeW,this.dyeH,P),this.pressure=U(this.simW,this.simH,P),this.divergence=U(this.simW,this.simH,P),this.buildMaterials()}buildMaterials(){const e=new D(1/this.simW,1/this.simH),t=new D(1/this.dyeW,1/this.dyeH);this.advectMat=new m({uniforms:{velocity:{value:null},source:{value:null},texelSize:{value:e},dt:{value:.016},dissipation:{value:.98}},vertexShader:z,fragmentShader:`
+      `}),this.points=new ue(t,this.pointsMaterial),this.points.frustumCulled=!1,this.scene.add(this.points)}setWord(e){this.wordIndex=e;const t=ie[e],i=1200,s=400,a=document.createElement("canvas");a.width=i,a.height=s;const o=a.getContext("2d");o.fillStyle="#fff",o.textAlign="center",o.textBaseline="middle";let r=230;do o.font=`700 ${r}px 'Space Grotesk', sans-serif`,r-=10;while(o.measureText(t).width>i*.92&&r>40);o.fillText(t,i/2,s/2);const n=o.getImageData(0,0,i,s).data,c=[];for(let d=0;d<s;d+=2)for(let g=0;g<i;g+=2)n[(d*i+g)*4+3]>128&&c.push([g,d]);c.length||c.push([i/2,s/2]);const x=this.aspect*1.5/i,l=new Float32Array(this.count*4);for(let d=0;d<this.count;d++){const[g,k]=c[Math.random()*c.length|0];l[d*4]=(g-i/2)*x+(Math.random()-.5)*.012,l[d*4+1]=-(k-s/2)*x+(Math.random()-.5)*.012,l[d*4+2]=(Math.random()-.5)*.16,l[d*4+3]=1}const h=this.targetTex;this.targetTex=new Z(l,this.simW,this.simH,P,Q),this.targetTex.needsUpdate=!0,this.simMaterial.uniforms.targetTex.value=this.targetTex,this.pointsMaterial.uniforms.targetTex.value=this.targetTex,h==null||h.dispose()}click(){this.burst=3.2}update(e,t,i){const s=(i.x/innerWidth*2-1)*this.aspect,a=-(i.y/innerHeight*2-1),o=Math.hypot(i.x-i.px,i.y-i.py);this.heat+=((o>1?Math.min(o/18,1.4):0)-this.heat)*.12,this.burst=Math.max(0,this.burst-e*4);const r=this.simMaterial.uniforms;r.cursor.value.set(s,a,.25+this.heat+this.burst),r.dt.value=Math.min(e,.033),r.time.value=t,r.posTex.value=this.rtA.texture,this.renderer.setRenderTarget(this.rtB),this.renderer.render(this.simScene,this.simCamera),this.renderer.setRenderTarget(null),[this.rtA,this.rtB]=[this.rtB,this.rtA],this.pointsMaterial.uniforms.posTex.value=this.rtA.texture,this.renderer.render(this.scene,this.camera)}resize(e,t){this.aspect=e/t,this.camera.left=-this.aspect,this.camera.right=this.aspect,this.camera.updateProjectionMatrix(),this.renderer.setSize(e,t),this.setWord(this.wordIndex)}dispose(){var e;clearInterval(this.wordTimer),this.rtA.dispose(),this.rtB.dispose(),this.seedTex.dispose(),(e=this.targetTex)==null||e.dispose(),this.points.geometry.dispose(),this.pointsMaterial.dispose(),this.simMaterial.dispose(),this.renderer.dispose(),this.renderer.domElement.remove()}}const C="varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position, 1.0); }";function U(f,e,t){const i={type:ne,format:t,minFilter:te,magFilter:te,wrapS:ee,wrapT:ee,depthBuffer:!1,stencilBuffer:!1};return{read:new B(f,e,i),write:new B(f,e,i),swap(){[this.read,this.write]=[this.write,this.read]},dispose(){this.read.dispose(),this.write.dispose()}}}class ge{constructor(e,t){const i=t.isMobile?96:144,s=t.isMobile?320:512;this.aspect=innerWidth/innerHeight,this.simW=Math.round(i*this.aspect),this.simH=i,this.dyeW=Math.round(s*this.aspect),this.dyeH=s,this.jacobi=t.isMobile?14:22,this.hue=Math.random(),this.renderer=new q({antialias:!1,powerPreference:"high-performance"}),this.renderer.setSize(innerWidth,innerHeight),this.renderer.setPixelRatio(Math.min(devicePixelRatio,t.maxPixelRatio)),e.appendChild(this.renderer.domElement),this.camera=new W(-1,1,1,-1,0,1),this.quadScene=new L,this.quad=new A(new H(2,2)),this.quadScene.add(this.quad),this.velocity=U(this.simW,this.simH,P),this.dye=U(this.dyeW,this.dyeH,P),this.pressure=U(this.simW,this.simH,P),this.divergence=U(this.simW,this.simH,P),this.buildMaterials()}buildMaterials(){const e=new D(1/this.simW,1/this.simH),t=new D(1/this.dyeW,1/this.dyeH);this.advectMat=new m({uniforms:{velocity:{value:null},source:{value:null},texelSize:{value:e},dt:{value:.016},dissipation:{value:.98}},vertexShader:C,fragmentShader:`
         uniform sampler2D velocity;
         uniform sampler2D source;
         uniform vec2 texelSize;
@@ -93,7 +93,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
           gl_FragColor = dissipation * texture2D(source, coord);
           gl_FragColor.a = 1.0;
         }
-      `}),this.splatMat=new m({uniforms:{target:{value:null},point:{value:new D},color:{value:new u},radius:{value:.0016},aspect:{value:this.aspect}},vertexShader:z,fragmentShader:`
+      `}),this.splatMat=new m({uniforms:{target:{value:null},point:{value:new D},color:{value:new u},radius:{value:.0016},aspect:{value:this.aspect}},vertexShader:C,fragmentShader:`
         uniform sampler2D target;
         uniform vec2 point;
         uniform vec3 color;
@@ -106,7 +106,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
           vec3 splat = exp(-dot(d, d) / radius) * color;
           gl_FragColor = vec4(texture2D(target, vUv).xyz + splat, 1.0);
         }
-      `}),this.divergenceMat=new m({uniforms:{velocity:{value:null},texelSize:{value:e}},vertexShader:z,fragmentShader:`
+      `}),this.divergenceMat=new m({uniforms:{velocity:{value:null},texelSize:{value:e}},vertexShader:C,fragmentShader:`
         uniform sampler2D velocity;
         uniform vec2 texelSize;
         varying vec2 vUv;
@@ -117,7 +117,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
           float t = texture2D(velocity, vUv + vec2(0.0, texelSize.y)).y;
           gl_FragColor = vec4(0.5 * (r - l + t - b), 0.0, 0.0, 1.0);
         }
-      `}),this.pressureMat=new m({uniforms:{pressure:{value:null},divergence:{value:null},texelSize:{value:e}},vertexShader:z,fragmentShader:`
+      `}),this.pressureMat=new m({uniforms:{pressure:{value:null},divergence:{value:null},texelSize:{value:e}},vertexShader:C,fragmentShader:`
         uniform sampler2D pressure;
         uniform sampler2D divergence;
         uniform vec2 texelSize;
@@ -130,7 +130,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
           float div = texture2D(divergence, vUv).x;
           gl_FragColor = vec4((l + r + b + t - div) * 0.25, 0.0, 0.0, 1.0);
         }
-      `}),this.gradientMat=new m({uniforms:{pressure:{value:null},velocity:{value:null},texelSize:{value:e}},vertexShader:z,fragmentShader:`
+      `}),this.gradientMat=new m({uniforms:{pressure:{value:null},velocity:{value:null},texelSize:{value:e}},vertexShader:C,fragmentShader:`
         uniform sampler2D pressure;
         uniform sampler2D velocity;
         uniform vec2 texelSize;
@@ -144,12 +144,12 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
           vel -= vec2(r - l, t - b) * 0.5;
           gl_FragColor = vec4(vel, 0.0, 1.0);
         }
-      `}),this.clearMat=new m({uniforms:{target:{value:null},value:{value:.85}},vertexShader:z,fragmentShader:`
+      `}),this.clearMat=new m({uniforms:{target:{value:null},value:{value:.85}},vertexShader:C,fragmentShader:`
         uniform sampler2D target;
         uniform float value;
         varying vec2 vUv;
         void main() { gl_FragColor = value * texture2D(target, vUv); gl_FragColor.a = 1.0; }
-      `}),this.displayMat=new m({uniforms:{dye:{value:null},dyeTexel:{value:t}},vertexShader:z,fragmentShader:`
+      `}),this.displayMat=new m({uniforms:{dye:{value:null},dyeTexel:{value:t}},vertexShader:C,fragmentShader:`
         uniform sampler2D dye;
         uniform vec2 dyeTexel;
         varying vec2 vUv;
@@ -164,7 +164,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
           c *= mix(0.55, 1.0, vig);
           gl_FragColor = vec4(c, 1.0);
         }
-      `})}blit(e,t){this.quad.material=t,this.renderer.setRenderTarget(e),this.renderer.render(this.quadScene,this.camera)}splat(e,t,i,s,a,o=.0016){const r=this.splatMat.uniforms;r.aspect.value=this.aspect,r.point.value.set(e,1-t),r.radius.value=o,r.target.value=this.velocity.read.texture,r.color.value.set(i,-s,0),this.blit(this.velocity.write,this.splatMat),this.velocity.swap(),r.target.value=this.dye.read.texture,r.color.value.copy(a),this.blit(this.dye.write,this.splatMat),this.dye.swap()}click(e,t){const i=this.currentColor(3.2);for(let s=0;s<10;s++){const a=s/10*Math.PI*2;this.splat(e/innerWidth,t/innerHeight,Math.cos(a)*220,Math.sin(a)*220,i,.004)}}currentColor(e=1){this.hue=(this.hue+.0013)%1;const t=new oe().setHSL(this.hue,.85,.5);return new u(t.r*.32*e,t.g*.32*e,t.b*.32*e)}update(e,t,i){const s=this.advectMat.uniforms,a=new D(1/this.simW,1/this.simH),o=i.x-i.px,r=i.y-i.py;Math.hypot(o,r)>.5&&this.splat(i.x/innerWidth,i.y/innerHeight,o*9,r*9,this.currentColor(i.down?2.2:1)),s.velocity.value=this.velocity.read.texture,s.source.value=this.velocity.read.texture,s.texelSize.value=a,s.dt.value=Math.min(e,.033)*60,s.dissipation.value=.985,this.blit(this.velocity.write,this.advectMat),this.velocity.swap(),this.divergenceMat.uniforms.velocity.value=this.velocity.read.texture,this.blit(this.divergence.read,this.divergenceMat),this.clearMat.uniforms.target.value=this.pressure.read.texture,this.blit(this.pressure.write,this.clearMat),this.pressure.swap();for(let n=0;n<this.jacobi;n++)this.pressureMat.uniforms.pressure.value=this.pressure.read.texture,this.pressureMat.uniforms.divergence.value=this.divergence.read.texture,this.blit(this.pressure.write,this.pressureMat),this.pressure.swap();this.gradientMat.uniforms.pressure.value=this.pressure.read.texture,this.gradientMat.uniforms.velocity.value=this.velocity.read.texture,this.blit(this.velocity.write,this.gradientMat),this.velocity.swap(),s.velocity.value=this.velocity.read.texture,s.source.value=this.dye.read.texture,s.texelSize.value=new D(1/this.dyeW,1/this.dyeH),s.dissipation.value=.988,this.blit(this.dye.write,this.advectMat),this.dye.swap(),this.displayMat.uniforms.dye.value=this.dye.read.texture,this.blit(null,this.displayMat)}resize(e,t){this.aspect=e/t,this.renderer.setSize(e,t)}dispose(){this.velocity.dispose(),this.dye.dispose(),this.pressure.dispose(),this.divergence.dispose(),[this.advectMat,this.splatMat,this.divergenceMat,this.pressureMat,this.gradientMat,this.clearMat,this.displayMat].forEach(e=>e.dispose()),this.quad.geometry.dispose(),this.renderer.dispose(),this.renderer.domElement.remove()}}const se=["SIGNAL","PULSE","STATIC"];class xe{constructor(e,t){var i;this.canvas=document.createElement("canvas"),this.ctx=this.canvas.getContext("2d"),e.appendChild(this.canvas),this.dpr=Math.min(devicePixelRatio||1,t.isMobile?1.5:2),this.phrases=((i=I.lens.site)==null?void 0:i.words)||se,this.phraseIndex=0,this.morph=1,this.smooth={x:innerWidth/2,y:innerHeight/2},this.wheelAccum=0,this.offTheme=I.onChange(s=>{var a;this.phrases=((a=s.site)==null?void 0:a.words)||se,this.phraseIndex%=this.phrases.length,this.morph=0}),this.resize(innerWidth,innerHeight)}wheel(e){if(this.wheelAccum+=e,Math.abs(this.wheelAccum)>140){const t=Math.sign(this.wheelAccum);this.wheelAccum=0,this.phraseIndex=(this.phraseIndex+t+this.phrases.length)%this.phrases.length,this.morph=0}}click(){this.phraseIndex=(this.phraseIndex+1)%this.phrases.length,this.morph=0}layout(){const e=this.phrases[this.phraseIndex];this.fontSize=Math.max(20,Math.min(innerWidth,innerHeight)/13),this.ctx.font=`700 ${this.fontSize}px 'Space Grotesk', sans-serif`;const t=this.ctx.measureText(e).width;this.cellW=t+this.fontSize*.9,this.cellH=this.fontSize*1.55,this.cols=Math.ceil(innerWidth/this.cellW)+2,this.rows=Math.ceil(innerHeight/this.cellH)+2}update(e,t,i){const s=this.ctx,a=innerWidth,o=innerHeight;this.smooth.x+=(i.x-this.smooth.x)*.08,this.smooth.y+=(i.y-this.smooth.y)*.08,this.morph=Math.min(1,this.morph+e*1.6),s.setTransform(this.dpr,0,0,this.dpr,0,0),s.fillStyle="#070708",s.fillRect(0,0,a,o);const r=this.phrases[this.phraseIndex];s.font=`700 ${this.fontSize}px 'Space Grotesk', sans-serif`,s.textAlign="center",s.textBaseline="middle";const n=Math.min(a,o)*.42,c=this.smooth.x,p=this.smooth.y;for(let l=-1;l<this.rows;l++)for(let h=-1;h<this.cols;h++){const d=l%2===0?0:this.cellW*.5,g=h*this.cellW+this.cellW/2+d,k=l*this.cellH+this.cellH/2,R=g-c,v=k-p,T=Math.hypot(R,v),M=Math.max(0,1-T/n),b=M*M*(3-2*M),C=Math.sin(t*.8+g*.004+k*.006)*.5+.5,N=(l+1)/(this.rows+1),_=Math.max(0,Math.min(1,this.morph*2.2-N)),O=Math.atan2(v,R),le=b*.5*Math.sin(O*2+t*.6)+(C-.5)*.06,$=(.86+C*.07+b*.45)*(.6+_*.4),X=b*26;if(s.save(),s.translate(g+Math.cos(O)*X,k+Math.sin(O)*X),s.rotate(le),s.scale($,$),b>.55)s.fillStyle=I.accentRgba(.5+b*.5);else{const ce=.1+C*.1+b*.55;s.fillStyle=`rgba(232, 230, 225, ${(ce*_).toFixed(3)})`}s.fillText(r,0,0),s.restore()}const x=s.createRadialGradient(c,p,0,c,p,n*.5);x.addColorStop(0,I.accentRgba(.08)),x.addColorStop(1,I.accentRgba(0)),s.fillStyle=x,s.fillRect(0,0,a,o)}resize(e,t){this.canvas.width=e*this.dpr,this.canvas.height=t*this.dpr,this.layout()}dispose(){this.offTheme(),this.canvas.remove()}}const G=3,y={yaw:0,pitch:.16,dist:12.8},re={dist:15.8},V={yaw:-.66,pitch:.44,dist:6.4};class be{constructor(e,t){this.reduced=t.reducedMotion,this.isMobile=t.isMobile,this.renderer=new q({antialias:!1,powerPreference:"high-performance"}),this.renderer.setSize(innerWidth,innerHeight),this.renderer.setPixelRatio(Math.min(devicePixelRatio,t.isMobile?1:1.35)),e.appendChild(this.renderer.domElement),this.camera=new W(-1,1,1,-1,0,1),this.scene=new L,this.yaw=y.yaw,this.yawTarget=y.yaw,this.pitch=y.pitch,this.pitchTarget=y.pitch,this.dist=y.dist,this.distTarget=y.dist,this.hoverOffset=new D(0,0),this._drag=null,this._didDrag=!1,this._bindCanvasDrag(),this.mode={twin:1,cut:0,disk:0},this.uTwin=1,this.uCut=0,this.uDisk=0,this.flare=0,this.shake=0,this.echo=0,this.impacts=Array.from({length:G},()=>({dir:new u(0,0,-1),age:99,strength:0})),this._nextImpact=0,this.probe={active:!1,progress:0,dir:new u(-.35,.28,-.89).normalize()},this._autoCooldown=3.2;const i=t.isMobile?104:156;this.material=new m({uniforms:{time:{value:0},aspect:{value:innerWidth/innerHeight},yaw:{value:this.yaw},pitch:{value:this.pitch},dist:{value:this.dist},uTwin:{value:this.uTwin},uCut:{value:this.uCut},uDisk:{value:this.uDisk},flare:{value:0},shake:{value:0},echo:{value:0},imp0:{value:new S(0,0,-1,99)},imp1:{value:new S(0,0,-1,99)},imp2:{value:new S(0,0,-1,99)},impStr:{value:new u(0,0,0)},probePos:{value:new S(0,0,-5,0)}},vertexShader:"varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position, 1.0); }",fragmentShader:`
+      `})}blit(e,t){this.quad.material=t,this.renderer.setRenderTarget(e),this.renderer.render(this.quadScene,this.camera)}splat(e,t,i,s,a,o=.0016){const r=this.splatMat.uniforms;r.aspect.value=this.aspect,r.point.value.set(e,1-t),r.radius.value=o,r.target.value=this.velocity.read.texture,r.color.value.set(i,-s,0),this.blit(this.velocity.write,this.splatMat),this.velocity.swap(),r.target.value=this.dye.read.texture,r.color.value.copy(a),this.blit(this.dye.write,this.splatMat),this.dye.swap()}click(e,t){const i=this.currentColor(3.2);for(let s=0;s<10;s++){const a=s/10*Math.PI*2;this.splat(e/innerWidth,t/innerHeight,Math.cos(a)*220,Math.sin(a)*220,i,.004)}}currentColor(e=1){this.hue=(this.hue+.0013)%1;const t=new oe().setHSL(this.hue,.85,.5);return new u(t.r*.32*e,t.g*.32*e,t.b*.32*e)}update(e,t,i){const s=this.advectMat.uniforms,a=new D(1/this.simW,1/this.simH),o=i.x-i.px,r=i.y-i.py;Math.hypot(o,r)>.5&&this.splat(i.x/innerWidth,i.y/innerHeight,o*9,r*9,this.currentColor(i.down?2.2:1)),s.velocity.value=this.velocity.read.texture,s.source.value=this.velocity.read.texture,s.texelSize.value=a,s.dt.value=Math.min(e,.033)*60,s.dissipation.value=.985,this.blit(this.velocity.write,this.advectMat),this.velocity.swap(),this.divergenceMat.uniforms.velocity.value=this.velocity.read.texture,this.blit(this.divergence.read,this.divergenceMat),this.clearMat.uniforms.target.value=this.pressure.read.texture,this.blit(this.pressure.write,this.clearMat),this.pressure.swap();for(let n=0;n<this.jacobi;n++)this.pressureMat.uniforms.pressure.value=this.pressure.read.texture,this.pressureMat.uniforms.divergence.value=this.divergence.read.texture,this.blit(this.pressure.write,this.pressureMat),this.pressure.swap();this.gradientMat.uniforms.pressure.value=this.pressure.read.texture,this.gradientMat.uniforms.velocity.value=this.velocity.read.texture,this.blit(this.velocity.write,this.gradientMat),this.velocity.swap(),s.velocity.value=this.velocity.read.texture,s.source.value=this.dye.read.texture,s.texelSize.value=new D(1/this.dyeW,1/this.dyeH),s.dissipation.value=.988,this.blit(this.dye.write,this.advectMat),this.dye.swap(),this.displayMat.uniforms.dye.value=this.dye.read.texture,this.blit(null,this.displayMat)}resize(e,t){this.aspect=e/t,this.renderer.setSize(e,t)}dispose(){this.velocity.dispose(),this.dye.dispose(),this.pressure.dispose(),this.divergence.dispose(),[this.advectMat,this.splatMat,this.divergenceMat,this.pressureMat,this.gradientMat,this.clearMat,this.displayMat].forEach(e=>e.dispose()),this.quad.geometry.dispose(),this.renderer.dispose(),this.renderer.domElement.remove()}}const se=["SIGNAL","PULSE","STATIC"];class xe{constructor(e,t){var i;this.canvas=document.createElement("canvas"),this.ctx=this.canvas.getContext("2d"),e.appendChild(this.canvas),this.dpr=Math.min(devicePixelRatio||1,t.isMobile?1.5:2),this.phrases=((i=I.lens.site)==null?void 0:i.words)||se,this.phraseIndex=0,this.morph=1,this.smooth={x:innerWidth/2,y:innerHeight/2},this.wheelAccum=0,this.offTheme=I.onChange(s=>{var a;this.phrases=((a=s.site)==null?void 0:a.words)||se,this.phraseIndex%=this.phrases.length,this.morph=0}),this.resize(innerWidth,innerHeight)}wheel(e){if(this.wheelAccum+=e,Math.abs(this.wheelAccum)>140){const t=Math.sign(this.wheelAccum);this.wheelAccum=0,this.phraseIndex=(this.phraseIndex+t+this.phrases.length)%this.phrases.length,this.morph=0}}click(){this.phraseIndex=(this.phraseIndex+1)%this.phrases.length,this.morph=0}layout(){const e=this.phrases[this.phraseIndex];this.fontSize=Math.max(20,Math.min(innerWidth,innerHeight)/13),this.ctx.font=`700 ${this.fontSize}px 'Space Grotesk', sans-serif`;const t=this.ctx.measureText(e).width;this.cellW=t+this.fontSize*.9,this.cellH=this.fontSize*1.55,this.cols=Math.ceil(innerWidth/this.cellW)+2,this.rows=Math.ceil(innerHeight/this.cellH)+2}update(e,t,i){const s=this.ctx,a=innerWidth,o=innerHeight;this.smooth.x+=(i.x-this.smooth.x)*.08,this.smooth.y+=(i.y-this.smooth.y)*.08,this.morph=Math.min(1,this.morph+e*1.6),s.setTransform(this.dpr,0,0,this.dpr,0,0),s.fillStyle="#070708",s.fillRect(0,0,a,o);const r=this.phrases[this.phraseIndex];s.font=`700 ${this.fontSize}px 'Space Grotesk', sans-serif`,s.textAlign="center",s.textBaseline="middle";const n=Math.min(a,o)*.42,c=this.smooth.x,p=this.smooth.y;for(let l=-1;l<this.rows;l++)for(let h=-1;h<this.cols;h++){const d=l%2===0?0:this.cellW*.5,g=h*this.cellW+this.cellW/2+d,k=l*this.cellH+this.cellH/2,R=g-c,v=k-p,T=Math.hypot(R,v),M=Math.max(0,1-T/n),b=M*M*(3-2*M),z=Math.sin(t*.8+g*.004+k*.006)*.5+.5,N=(l+1)/(this.rows+1),_=Math.max(0,Math.min(1,this.morph*2.2-N)),O=Math.atan2(v,R),le=b*.5*Math.sin(O*2+t*.6)+(z-.5)*.06,$=(.86+z*.07+b*.45)*(.6+_*.4),X=b*26;if(s.save(),s.translate(g+Math.cos(O)*X,k+Math.sin(O)*X),s.rotate(le),s.scale($,$),b>.55)s.fillStyle=I.accentRgba(.5+b*.5);else{const ce=.1+z*.1+b*.55;s.fillStyle=`rgba(232, 230, 225, ${(ce*_).toFixed(3)})`}s.fillText(r,0,0),s.restore()}const x=s.createRadialGradient(c,p,0,c,p,n*.5);x.addColorStop(0,I.accentRgba(.08)),x.addColorStop(1,I.accentRgba(0)),s.fillStyle=x,s.fillRect(0,0,a,o)}resize(e,t){this.canvas.width=e*this.dpr,this.canvas.height=t*this.dpr,this.layout()}dispose(){this.offTheme(),this.canvas.remove()}}const G=3,y={yaw:0,pitch:.16,dist:12.8},re={dist:15.8},V={yaw:-.66,pitch:.44,dist:6.4};class be{constructor(e,t){this.reduced=t.reducedMotion,this.isMobile=t.isMobile,this.renderer=new q({antialias:!1,powerPreference:"high-performance"}),this.renderer.setSize(innerWidth,innerHeight),this.renderer.setPixelRatio(Math.min(devicePixelRatio,t.isMobile?1:1.35)),e.appendChild(this.renderer.domElement),this.camera=new W(-1,1,1,-1,0,1),this.scene=new L,this.yaw=y.yaw,this.yawTarget=y.yaw,this.pitch=y.pitch,this.pitchTarget=y.pitch,this.dist=y.dist,this.distTarget=y.dist,this.hoverOffset=new D(0,0),this._drag=null,this._didDrag=!1,this._bindCanvasDrag(),this.mode={twin:1,cut:0,disk:0},this.uTwin=1,this.uCut=0,this.uDisk=0,this.flare=0,this.shake=0,this.echo=0,this.impacts=Array.from({length:G},()=>({dir:new u(0,0,-1),age:99,strength:0})),this._nextImpact=0,this.probe={active:!1,progress:0,dir:new u(-.35,.28,-.89).normalize()},this._autoCooldown=3.2;const i=t.isMobile?104:156;this.material=new m({uniforms:{time:{value:0},aspect:{value:innerWidth/innerHeight},yaw:{value:this.yaw},pitch:{value:this.pitch},dist:{value:this.dist},uTwin:{value:this.uTwin},uCut:{value:this.uCut},uDisk:{value:this.uDisk},flare:{value:0},shake:{value:0},echo:{value:0},imp0:{value:new S(0,0,-1,99)},imp1:{value:new S(0,0,-1,99)},imp2:{value:new S(0,0,-1,99)},impStr:{value:new u(0,0,0)},probePos:{value:new S(0,0,-5,0)}},vertexShader:"varying vec2 vUv; void main() { vUv = uv; gl_Position = vec4(position, 1.0); }",fragmentShader:`
         precision highp float;
 
         uniform float time;
@@ -603,10 +603,10 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
         padding: 18px 18px 16px;
         display: flex;
         flex-direction: column;
-        gap: 13px;
-        background: rgba(8, 10, 14, 0.80);
-        border: 1px solid var(--line, rgba(232, 230, 225, 0.14));
-        border-radius: 10px;
+        gap: 12px;
+        background: rgba(16, 20, 26, 0.9);
+        border: 1px solid var(--line, rgba(238, 236, 230, 0.08));
+        border-radius: 12px;
         font-family: var(--mono, monospace);
       }
       .grv-head {
@@ -617,59 +617,55 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
       }
       .grv-head h4 {
         margin: 0;
-        font-size: 9px;
-        letter-spacing: 2.5px;
-        text-transform: uppercase;
-        color: var(--fg-faint, rgba(232, 230, 225, 0.5));
+        font-size: 12px;
+        line-height: 16px;
+        color: var(--fg, #eeece6);
         font-weight: 500;
       }
       .grv-badge {
-        font-size: 8.5px;
-        letter-spacing: 1.4px;
-        text-transform: uppercase;
+        font-size: 11px;
+        line-height: 16px;
         color: var(--accent, #32c5d4);
       }
       .grv-group {
         display: flex;
         flex-direction: column;
-        gap: 6px;
+        gap: 8px;
       }
       .grv-label {
-        font-size: 9px;
-        letter-spacing: 1.8px;
-        text-transform: uppercase;
-        color: var(--fg-faint, rgba(232, 230, 225, 0.5));
+        font-size: 11px;
+        line-height: 16px;
+        color: var(--fg-faint, #7b808c);
       }
       .grv-seg {
         display: grid;
         grid-template-columns: 1fr 1fr;
-        gap: 6px;
+        gap: 8px;
       }
       .grv-btn {
         font-family: var(--mono, monospace);
-        font-size: 9.5px;
-        letter-spacing: 1.3px;
-        text-transform: uppercase;
-        padding: 8px 6px;
+        font-size: 11px;
+        line-height: 16px;
+        padding: 8px;
         cursor: pointer;
-        background: rgba(255, 255, 255, 0.02);
-        color: var(--fg-dim, rgba(232, 230, 225, 0.68));
-        border: 1px solid var(--line, rgba(232, 230, 225, 0.14));
-        border-radius: 5px;
-        transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+        background: rgba(238, 236, 230, 0.03);
+        color: var(--fg-dim, #a5a8b0);
+        border: 1px solid var(--line, rgba(238, 236, 230, 0.08));
+        border-radius: 8px;
+        transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1), border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
       }
       .grv-btn:hover {
-        color: var(--fg, #f1efe9);
-        border-color: rgba(241, 239, 233, 0.3);
+        color: var(--fg, #eeece6);
+        border-color: var(--line-strong, rgba(238, 236, 230, 0.18));
       }
       .grv-btn.on {
         color: var(--accent, #32c5d4);
-        border-color: var(--accent, #32c5d4);
+        border-color: rgba(var(--accent-rgb, 50, 197, 212), 0.5);
         background: rgba(var(--accent-rgb, 50, 197, 212), 0.10);
       }
       .grv-btn.action {
         width: 100%;
-        color: var(--fg, #f1efe9);
+        color: var(--fg, #eeece6);
         border-color: rgba(var(--accent-rgb, 50, 197, 212), 0.45);
         background: rgba(var(--accent-rgb, 50, 197, 212), 0.08);
       }
@@ -678,7 +674,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
         background: rgba(var(--accent-rgb, 50, 197, 212), 0.16);
       }
       .grv-layers {
-        border-top: 1px solid var(--line, rgba(232, 230, 225, 0.12));
+        border-top: 1px solid var(--line, rgba(238, 236, 230, 0.08));
         padding-top: 12px;
         display: flex;
         flex-direction: column;
@@ -688,9 +684,9 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
         display: flex;
         align-items: baseline;
         gap: 8px;
-        font-size: 9.5px;
-        line-height: 1.4;
-        color: var(--fg-dim, rgba(232, 230, 225, 0.72));
+        font-size: 11px;
+        line-height: 1.45;
+        color: var(--fg-dim, #a5a8b0);
       }
       .grv-dot {
         width: 6px;
@@ -700,12 +696,10 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
         transform: translateY(-1px);
       }
       .grv-layer b {
-        color: var(--fg, #f1efe9);
+        color: var(--fg, #eeece6);
         font-weight: 500;
         display: block;
-        font-size: 9px;
-        letter-spacing: 1.2px;
-        text-transform: uppercase;
+        font-size: 11px;
       }
       @media (max-width: 760px) {
         .grv-deck {
@@ -1040,22 +1034,20 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
       }
       .ferro-head h4 {
         margin: 0;
-        font-size: 9px;
-        letter-spacing: 2.5px;
-        text-transform: uppercase;
-        color: var(--fg-faint, rgba(232, 230, 225, 0.5));
+        font-size: 12px;
+        line-height: 16px;
+        color: var(--fg, #eeece6);
         font-weight: 500;
       }
       .ferro-toggle {
         font-family: var(--mono, monospace);
-        font-size: 9px;
-        letter-spacing: 1.5px;
-        text-transform: uppercase;
+        font-size: 11px;
+        line-height: 16px;
         background: none;
         border: none;
         color: var(--fg-faint);
         cursor: pointer;
-        padding: 2px 4px;
+        padding: 4px;
       }
       .ferro-toggle:hover { color: var(--fg); }
       .ferro-pill {
@@ -1065,29 +1057,27 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
         transform: translateY(-50%);
         z-index: 59;
         font-family: var(--mono, monospace);
-        font-size: 9.5px;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-        padding: 9px 12px;
-        background: rgba(8, 10, 14, 0.82);
-        border: 1px solid var(--line, rgba(232, 230, 225, 0.16));
-        border-radius: 6px;
+        font-size: 12px;
+        line-height: 16px;
+        padding: 8px 12px;
+        background: rgba(16, 20, 26, 0.9);
+        border: 1px solid var(--line, rgba(238, 236, 230, 0.08));
+        border-radius: 8px;
         color: var(--fg-dim);
         cursor: pointer;
         opacity: 0;
         pointer-events: none;
-        transition: opacity 0.3s ease, color 0.2s ease, border-color 0.2s ease;
+        transition: opacity 200ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms cubic-bezier(0.22, 1, 0.36, 1), border-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
       }
       .ferro-pill.show { opacity: 1; pointer-events: auto; }
       .ferro-pill:hover { color: var(--accent); border-color: var(--accent); }
-      .ferro-row { display: flex; flex-direction: column; gap: 6px; }
+      .ferro-row { display: flex; flex-direction: column; gap: 8px; }
       .ferro-row label {
         display: flex;
         justify-content: space-between;
-        font-size: 9.5px;
-        letter-spacing: 1.8px;
-        text-transform: uppercase;
-        color: var(--fg-dim, rgba(232, 230, 225, 0.65));
+        font-size: 11px;
+        line-height: 16px;
+        color: var(--fg-dim, #a5a8b0);
       }
       .ferro-row label span { color: var(--accent); font-variant-numeric: tabular-nums; }
       .ferro-deck input[type=range] {
@@ -1095,7 +1085,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
         appearance: none;
         width: 100%;
         height: 2px;
-        background: rgba(232, 230, 225, 0.18);
+        background: rgba(238, 236, 230, 0.16);
         outline: none;
         border-radius: 2px;
         margin: 2px 0;
@@ -1107,7 +1097,7 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
         border-radius: 50%;
         background: var(--accent);
         cursor: pointer;
-        border: 2px solid #080a0e;
+        border: 2px solid #080a0d;
       }
       .ferro-deck input[type=range]::-moz-range-thumb {
         width: 12px;
@@ -1115,22 +1105,21 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
         border-radius: 50%;
         background: var(--accent);
         cursor: pointer;
-        border: 2px solid #080a0e;
+        border: 2px solid #080a0d;
       }
-      .ferro-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
-      .ferro-grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 5px; }
+      .ferro-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .ferro-grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
       .ferro-btn {
         font-family: var(--mono, monospace);
-        font-size: 9px;
-        letter-spacing: 1.2px;
-        text-transform: uppercase;
-        padding: 7px 4px;
+        font-size: 11px;
+        line-height: 16px;
+        padding: 8px 4px;
         cursor: pointer;
-        background: rgba(255, 255, 255, 0.02);
-        color: var(--fg-dim, rgba(232, 230, 225, 0.62));
-        border: 1px solid var(--line, rgba(232, 230, 225, 0.14));
-        border-radius: 4px;
-        transition: color 0.2s, border-color 0.2s, background-color 0.2s, opacity 0.2s;
+        background: rgba(238, 236, 230, 0.03);
+        color: var(--fg-dim, #a5a8b0);
+        border: 1px solid var(--line, rgba(238, 236, 230, 0.08));
+        border-radius: 6px;
+        transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1), border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms cubic-bezier(0.22, 1, 0.36, 1), opacity 150ms cubic-bezier(0.22, 1, 0.36, 1);
       }
       .ferro-btn:hover:not(:disabled) {
         color: var(--fg);
@@ -1192,4 +1181,4 @@ import"./modulepreload-polyfill-B5Qt9EMX.js";/* empty css            *//* empty 
           <button type="button" class="ferro-btn" data-finish="3">Cobalt</button>
         </div>
       </div>
-    `,document.body.appendChild(t),this._deck=t;const i=document.createElement("button");i.type="button",i.className="ferro-pill"+(this.isMobile?" show":""),i.textContent="Deck",document.body.appendChild(i),this._pill=i,t.querySelector("[data-hide]").addEventListener("click",()=>{t.classList.add("collapsed"),i.classList.add("show")}),i.addEventListener("click",()=>{t.classList.remove("collapsed"),i.classList.remove("show")});const s=(a,o)=>a==="field"?`${Math.round(o/1.2*100)}%`:`${Math.round(o*100)}%`;t.querySelectorAll("input[type=range]").forEach(a=>{const o=a.dataset.k;a.value=this.params[o],t.querySelector(`[data-v="${o}"]`).textContent=s(o,this.params[o]),a.addEventListener("input",()=>{this.params[o]=parseFloat(a.value),t.querySelector(`[data-v="${o}"]`).textContent=s(o,this.params[o])})}),this._modeBtns=t.querySelectorAll("[data-mode]"),this._modeBtns.forEach(a=>a.addEventListener("click",()=>this.setMode(parseInt(a.dataset.mode,10)))),this._finishBtns=t.querySelectorAll("[data-finish]"),this._finishBtns.forEach(a=>a.addEventListener("click",()=>this.setFinish(parseInt(a.dataset.finish,10)))),this._clearBtn=t.querySelector("[data-clear]"),t.querySelector("[data-pin]").addEventListener("click",()=>this.pinCurrentMagnet()),this._clearBtn.addEventListener("click",()=>this.clearPins()),t.querySelector("[data-pulse]").addEventListener("click",()=>this.triggerPulse())}_updateDroplets(e,t){const i=this.params.mode,s=Math.exp(-e*(2.6+this.params.visc*5.2)),a=(2.8+this.charge*5.2)*this.params.field;for(let o=0;o<Y;o++){const r=this.drops[o],n=t*.45+r.phase,c=Math.cos(n)*.42,p=Math.sin(n*1.15)*.42,x=Math.sin(n*.8)*.25;r.vel.x+=(c-r.pos.x)*4.4*e,r.vel.y+=(p-r.pos.y)*4.4*e,r.vel.z+=(x-r.pos.z)*4.4*e;const l=this.mag.x-r.pos.x,h=this.mag.y-r.pos.y,d=this.mag.z-r.pos.z,k=1/(l*l+h*h+d*d+.55);if(i===1){const v=a*1.15*k;r.vel.x-=l*v*e,r.vel.y-=h*v*e,r.vel.z-=d*v*e}else{const v=a*(o===0?1.05:.72)*k;r.vel.x+=l*v*e,r.vel.y+=h*v*e,r.vel.z+=d*v*e}for(let v=0;v<E;v++){const T=this.pins[v];if(T.w<.01)continue;const M=T.x-r.pos.x,b=T.y-r.pos.y,C=T.z-r.pos.z,N=1/(M*M+b*b+C*C+.6),_=3.2*this.params.field*N;r.vel.x+=M*_*e,r.vel.y+=b*_*e,r.vel.z+=C*_*e}r.vel.multiplyScalar(s),r.pos.addScaledVector(r.vel,e);const R=r.pos.length();R>1.75&&(r.pos.multiplyScalar(1.75/R),r.vel.multiplyScalar(.6))}}click(){this.pulse=Math.max(this.pulse,.55)}wheel(e){this.magZ=w.clamp(this.magZ+e*.0014,1.15,3.1)}update(e,t,i){const s=innerWidth/innerHeight;this.magTarget.set(w.clamp((i.x/innerWidth-.5)*s*2.5,-2.3,2.3),w.clamp(-(i.y/innerHeight-.5)*2.5,-1.9,1.9),this.magZ);const a=1-Math.exp(-e/(.045+this.params.visc*.24));this.mag.lerp(this.magTarget,a);const o=this._canvasDown;this.charge+=((o?1:0)-this.charge)*(1-Math.exp(-e*(o?7:4.5))),this.pulse=Math.max(0,this.pulse-e*1.45),this._updateDroplets(e,t);const r=this.material.uniforms;r.time.value=t,r.aspect.value=s,r.uCharge.value=this.charge,r.uPulse.value=this.pulse,r.uField.value=this.params.field,r.uDensity.value=this.params.density,r.uVisc.value=this.params.visc,r.uMode.value=this.params.mode,r.uFinish.value=this.params.finish,r.uDrop0.value.set(this.drops[0].pos.x,this.drops[0].pos.y,this.drops[0].pos.z,this.drops[0].radius),r.uDrop1.value.set(this.drops[1].pos.x,this.drops[1].pos.y,this.drops[1].pos.z,this.drops[1].radius),r.uDrop2.value.set(this.drops[2].pos.x,this.drops[2].pos.y,this.drops[2].pos.z,this.drops[2].radius),r.uDrop3.value.set(this.drops[3].pos.x,this.drops[3].pos.y,this.drops[3].pos.z,this.drops[3].radius),this.renderer.render(this.scene,this.camera)}resize(e,t){this.renderer.setSize(e,t)}dispose(){var e,t,i;this.renderer.domElement.removeEventListener("pointerdown",this._onDown),window.removeEventListener("pointerup",this._onUp),window.removeEventListener("pointercancel",this._onUp),this.renderer.domElement.removeEventListener("contextmenu",this._onContext),window.removeEventListener("keydown",this._onKey),this.material.dispose(),this.renderer.dispose(),this.renderer.domElement.remove(),(e=this._deck)==null||e.remove(),(t=this._pill)==null||t.remove(),(i=this._style)==null||i.remove()}}const F=[{id:"embers",label:"01 · Embers",Cls:fe,hint:"Move to scatter the embers: they remember the words"},{id:"ink",label:"02 · Ink",Cls:ge,hint:"Drag luminous ink through black water: click for a pulse"},{id:"lattice",label:"03 · Lattice",Cls:xe,hint:"The wall bends around your cursor: scroll to change the phrase"},{id:"gravastar",label:"04 · Gravastar",Cls:be,hint:"Drag to orbit 360° · Scroll to zoom in · Click to drop matter onto the stiff shell · Open Cutaway for the dark-energy core"},{id:"ferrofluid",label:"05 · Ferrofluid",Cls:ye,hint:"Hold to surge & pull tendrils · Press P to pin magnets · Right-click to switch Attract / Repel / AC Coil · Scroll for depth"}];class we{constructor(){this.host=document.getElementById("stage"),this.hintEl=document.getElementById("lab-hint"),this.current=null,this.index=-1,this.pointer={x:innerWidth/2,y:innerHeight/2,px:innerWidth/2,py:innerHeight/2,down:!1},this.lastTime=performance.now(),new he,this.buildTabs(),this.bindInput(),this.select(0),requestAnimationFrame(this.loop.bind(this))}buildTabs(){const e=document.getElementById("lab-tabs");this.tabs=F.map((t,i)=>{const s=document.createElement("button");return s.textContent=t.label,s.setAttribute("role","tab"),s.setAttribute("aria-selected","false"),s.tabIndex=-1,s.addEventListener("click",()=>this.select(i)),e.appendChild(s),s})}bindInput(){const e=(i,s)=>{this.pointer.x=i,this.pointer.y=s};window.addEventListener("mousemove",i=>e(i.clientX,i.clientY),{passive:!0}),window.addEventListener("mousedown",()=>{this.pointer.down=!0}),window.addEventListener("mouseup",()=>{this.pointer.down=!1}),window.addEventListener("touchstart",i=>{this.pointer.down=!0,e(i.touches[0].clientX,i.touches[0].clientY),this.pointer.px=this.pointer.x,this.pointer.py=this.pointer.y},{passive:!0}),window.addEventListener("touchmove",i=>e(i.touches[0].clientX,i.touches[0].clientY),{passive:!0}),window.addEventListener("touchend",()=>{this.pointer.down=!1});let t=null;this.host.addEventListener("touchstart",i=>{const s=i.touches[0];t=i.touches.length===1?{x:s.clientX,y:s.clientY,at:performance.now()}:null},{passive:!0}),this.host.addEventListener("touchend",i=>{if(!t)return;const s=i.changedTouches[0],a=s.clientX-t.x,o=s.clientY-t.y,r=performance.now()-t.at<450;t=null,r&&Math.abs(a)>70&&Math.abs(a)>Math.abs(o)*1.5&&this.step(a<0?1:-1)},{passive:!0}),window.addEventListener("keydown",i=>{var s,a;i.key!=="ArrowRight"&&i.key!=="ArrowLeft"||(a=(s=i.target).closest)!=null&&a.call(s,"input, select, textarea, [contenteditable]")||(this.step(i.key==="ArrowRight"?1:-1),this.tabs.includes(document.activeElement)&&this.tabs[this.index].focus({preventScroll:!0}))}),window.addEventListener("resize",()=>{var i;(i=this.current)==null||i.resize(innerWidth,innerHeight)}),window.addEventListener("wheel",i=>{var s,a;(a=(s=this.current)==null?void 0:s.wheel)==null||a.call(s,i.deltaY)},{passive:!0}),window.addEventListener("click",i=>{var s,a;i.target.closest("#lab-tabs, .frame-nav, .ferro-deck, .grv-deck, button, a, input, select, textarea, label")||(a=(s=this.current)==null?void 0:s.click)==null||a.call(s,i.clientX,i.clientY)})}step(e){this.select((this.index+e+F.length)%F.length)}revealTab(e){const t=e.parentElement;if(t.scrollWidth<=t.clientWidth)return;const i=t.getBoundingClientRect(),s=e.getBoundingClientRect();t.scrollTo({left:t.scrollLeft+s.left-i.left-(i.width-s.width)/2,behavior:j.reducedMotion?"auto":"smooth"})}select(e){if(e===this.index)return;this.index=e,this.tabs.forEach((i,s)=>{const a=s===e;i.classList.toggle("active",a),i.setAttribute("aria-selected",String(a)),i.tabIndex=a?0:-1}),this.revealTab(this.tabs[e]),this.current&&(this.current.dispose(),this.current=null),this.host.innerHTML="";const t=F[e];this.hintEl.textContent=t.hint,this.current=new t.Cls(this.host,j)}loop(e){requestAnimationFrame(this.loop.bind(this));const t=Math.min(.05,(e-this.lastTime)/1e3);this.lastTime=e,this.current&&this.current.update(t,e/1e3,this.pointer),this.pointer.px=this.pointer.x,this.pointer.py=this.pointer.y}}function ae(){var f;if(!de()){(f=document.getElementById("webgl-fallback"))==null||f.classList.add("visible");return}new we}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",ae):ae();
+    `,document.body.appendChild(t),this._deck=t;const i=document.createElement("button");i.type="button",i.className="ferro-pill"+(this.isMobile?" show":""),i.textContent="Deck",document.body.appendChild(i),this._pill=i,t.querySelector("[data-hide]").addEventListener("click",()=>{t.classList.add("collapsed"),i.classList.add("show")}),i.addEventListener("click",()=>{t.classList.remove("collapsed"),i.classList.remove("show")});const s=(a,o)=>a==="field"?`${Math.round(o/1.2*100)}%`:`${Math.round(o*100)}%`;t.querySelectorAll("input[type=range]").forEach(a=>{const o=a.dataset.k;a.value=this.params[o],t.querySelector(`[data-v="${o}"]`).textContent=s(o,this.params[o]),a.addEventListener("input",()=>{this.params[o]=parseFloat(a.value),t.querySelector(`[data-v="${o}"]`).textContent=s(o,this.params[o])})}),this._modeBtns=t.querySelectorAll("[data-mode]"),this._modeBtns.forEach(a=>a.addEventListener("click",()=>this.setMode(parseInt(a.dataset.mode,10)))),this._finishBtns=t.querySelectorAll("[data-finish]"),this._finishBtns.forEach(a=>a.addEventListener("click",()=>this.setFinish(parseInt(a.dataset.finish,10)))),this._clearBtn=t.querySelector("[data-clear]"),t.querySelector("[data-pin]").addEventListener("click",()=>this.pinCurrentMagnet()),this._clearBtn.addEventListener("click",()=>this.clearPins()),t.querySelector("[data-pulse]").addEventListener("click",()=>this.triggerPulse())}_updateDroplets(e,t){const i=this.params.mode,s=Math.exp(-e*(2.6+this.params.visc*5.2)),a=(2.8+this.charge*5.2)*this.params.field;for(let o=0;o<Y;o++){const r=this.drops[o],n=t*.45+r.phase,c=Math.cos(n)*.42,p=Math.sin(n*1.15)*.42,x=Math.sin(n*.8)*.25;r.vel.x+=(c-r.pos.x)*4.4*e,r.vel.y+=(p-r.pos.y)*4.4*e,r.vel.z+=(x-r.pos.z)*4.4*e;const l=this.mag.x-r.pos.x,h=this.mag.y-r.pos.y,d=this.mag.z-r.pos.z,k=1/(l*l+h*h+d*d+.55);if(i===1){const v=a*1.15*k;r.vel.x-=l*v*e,r.vel.y-=h*v*e,r.vel.z-=d*v*e}else{const v=a*(o===0?1.05:.72)*k;r.vel.x+=l*v*e,r.vel.y+=h*v*e,r.vel.z+=d*v*e}for(let v=0;v<E;v++){const T=this.pins[v];if(T.w<.01)continue;const M=T.x-r.pos.x,b=T.y-r.pos.y,z=T.z-r.pos.z,N=1/(M*M+b*b+z*z+.6),_=3.2*this.params.field*N;r.vel.x+=M*_*e,r.vel.y+=b*_*e,r.vel.z+=z*_*e}r.vel.multiplyScalar(s),r.pos.addScaledVector(r.vel,e);const R=r.pos.length();R>1.75&&(r.pos.multiplyScalar(1.75/R),r.vel.multiplyScalar(.6))}}click(){this.pulse=Math.max(this.pulse,.55)}wheel(e){this.magZ=w.clamp(this.magZ+e*.0014,1.15,3.1)}update(e,t,i){const s=innerWidth/innerHeight;this.magTarget.set(w.clamp((i.x/innerWidth-.5)*s*2.5,-2.3,2.3),w.clamp(-(i.y/innerHeight-.5)*2.5,-1.9,1.9),this.magZ);const a=1-Math.exp(-e/(.045+this.params.visc*.24));this.mag.lerp(this.magTarget,a);const o=this._canvasDown;this.charge+=((o?1:0)-this.charge)*(1-Math.exp(-e*(o?7:4.5))),this.pulse=Math.max(0,this.pulse-e*1.45),this._updateDroplets(e,t);const r=this.material.uniforms;r.time.value=t,r.aspect.value=s,r.uCharge.value=this.charge,r.uPulse.value=this.pulse,r.uField.value=this.params.field,r.uDensity.value=this.params.density,r.uVisc.value=this.params.visc,r.uMode.value=this.params.mode,r.uFinish.value=this.params.finish,r.uDrop0.value.set(this.drops[0].pos.x,this.drops[0].pos.y,this.drops[0].pos.z,this.drops[0].radius),r.uDrop1.value.set(this.drops[1].pos.x,this.drops[1].pos.y,this.drops[1].pos.z,this.drops[1].radius),r.uDrop2.value.set(this.drops[2].pos.x,this.drops[2].pos.y,this.drops[2].pos.z,this.drops[2].radius),r.uDrop3.value.set(this.drops[3].pos.x,this.drops[3].pos.y,this.drops[3].pos.z,this.drops[3].radius),this.renderer.render(this.scene,this.camera)}resize(e,t){this.renderer.setSize(e,t)}dispose(){var e,t,i;this.renderer.domElement.removeEventListener("pointerdown",this._onDown),window.removeEventListener("pointerup",this._onUp),window.removeEventListener("pointercancel",this._onUp),this.renderer.domElement.removeEventListener("contextmenu",this._onContext),window.removeEventListener("keydown",this._onKey),this.material.dispose(),this.renderer.dispose(),this.renderer.domElement.remove(),(e=this._deck)==null||e.remove(),(t=this._pill)==null||t.remove(),(i=this._style)==null||i.remove()}}const F=[{id:"embers",label:"01 · Embers",Cls:fe,hint:"Move to scatter the embers: they remember the words"},{id:"ink",label:"02 · Ink",Cls:ge,hint:"Drag luminous ink through black water: click for a pulse"},{id:"lattice",label:"03 · Lattice",Cls:xe,hint:"The wall bends around your cursor: scroll to change the phrase"},{id:"gravastar",label:"04 · Gravastar",Cls:be,hint:"Drag to orbit 360° · Scroll to zoom in · Click to drop matter onto the stiff shell · Open Cutaway for the dark-energy core"},{id:"ferrofluid",label:"05 · Ferrofluid",Cls:ye,hint:"Hold to surge & pull tendrils · Press P to pin magnets · Right-click to switch Attract / Repel / AC Coil · Scroll for depth"}];class we{constructor(){this.host=document.getElementById("stage"),this.hintEl=document.getElementById("lab-hint"),this.current=null,this.index=-1,this.pointer={x:innerWidth/2,y:innerHeight/2,px:innerWidth/2,py:innerHeight/2,down:!1},this.lastTime=performance.now(),new he,this.buildTabs(),this.bindInput(),this.select(0),requestAnimationFrame(this.loop.bind(this))}buildTabs(){const e=document.getElementById("lab-tabs");this.tabs=F.map((t,i)=>{const s=document.createElement("button");return s.textContent=t.label,s.setAttribute("role","tab"),s.setAttribute("aria-selected","false"),s.tabIndex=-1,s.addEventListener("click",()=>this.select(i)),e.appendChild(s),s})}bindInput(){const e=(i,s)=>{this.pointer.x=i,this.pointer.y=s};window.addEventListener("mousemove",i=>e(i.clientX,i.clientY),{passive:!0}),window.addEventListener("mousedown",()=>{this.pointer.down=!0}),window.addEventListener("mouseup",()=>{this.pointer.down=!1}),window.addEventListener("touchstart",i=>{this.pointer.down=!0,e(i.touches[0].clientX,i.touches[0].clientY),this.pointer.px=this.pointer.x,this.pointer.py=this.pointer.y},{passive:!0}),window.addEventListener("touchmove",i=>e(i.touches[0].clientX,i.touches[0].clientY),{passive:!0}),window.addEventListener("touchend",()=>{this.pointer.down=!1});let t=null;this.host.addEventListener("touchstart",i=>{const s=i.touches[0];t=i.touches.length===1?{x:s.clientX,y:s.clientY,at:performance.now()}:null},{passive:!0}),this.host.addEventListener("touchend",i=>{if(!t)return;const s=i.changedTouches[0],a=s.clientX-t.x,o=s.clientY-t.y,r=performance.now()-t.at<450;t=null,r&&Math.abs(a)>70&&Math.abs(a)>Math.abs(o)*1.5&&this.step(a<0?1:-1)},{passive:!0}),window.addEventListener("keydown",i=>{var s,a;i.key!=="ArrowRight"&&i.key!=="ArrowLeft"||(a=(s=i.target).closest)!=null&&a.call(s,"input, select, textarea, [contenteditable]")||(this.step(i.key==="ArrowRight"?1:-1),this.tabs.includes(document.activeElement)&&this.tabs[this.index].focus({preventScroll:!0}))}),window.addEventListener("resize",()=>{var i;(i=this.current)==null||i.resize(innerWidth,innerHeight)}),window.addEventListener("wheel",i=>{var s,a;(a=(s=this.current)==null?void 0:s.wheel)==null||a.call(s,i.deltaY)},{passive:!0}),window.addEventListener("click",i=>{var s,a;i.target.closest("#lab-tabs, .frame-nav, .ferro-deck, .grv-deck, button, a, input, select, textarea, label")||(a=(s=this.current)==null?void 0:s.click)==null||a.call(s,i.clientX,i.clientY)})}step(e){this.select((this.index+e+F.length)%F.length)}revealTab(e){const t=e.parentElement;if(t.scrollWidth<=t.clientWidth)return;const i=t.getBoundingClientRect(),s=e.getBoundingClientRect();t.scrollTo({left:t.scrollLeft+s.left-i.left-(i.width-s.width)/2,behavior:j.reducedMotion?"auto":"smooth"})}select(e){if(e===this.index)return;this.index=e,this.tabs.forEach((i,s)=>{const a=s===e;i.classList.toggle("active",a),i.setAttribute("aria-selected",String(a)),i.tabIndex=a?0:-1}),this.revealTab(this.tabs[e]),this.current&&(this.current.dispose(),this.current=null),this.host.innerHTML="";const t=F[e];this.hintEl.textContent=t.hint,this.current=new t.Cls(this.host,j)}loop(e){requestAnimationFrame(this.loop.bind(this));const t=Math.min(.05,(e-this.lastTime)/1e3);this.lastTime=e,this.current&&this.current.update(t,e/1e3,this.pointer),this.pointer.px=this.pointer.x,this.pointer.py=this.pointer.y}}function ae(){var f;if(!de()){(f=document.getElementById("webgl-fallback"))==null||f.classList.add("visible");return}new we}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",ae):ae();

@@ -1,0 +1,1001 @@
+[
+  {
+    "id": "pillow",
+    "label": "Cozy Bread Pillow",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/pillow_front.webp",
+        "w": 620,
+        "h": 439
+      },
+      "turn34": {
+        "src": "./elise/cookies/pillow_turn34.webp",
+        "w": 620,
+        "h": 407
+      },
+      "turn34R": {
+        "src": "./elise/cookies/pillow_turn34R.webp",
+        "w": 620,
+        "h": 434
+      },
+      "side": {
+        "src": "./elise/cookies/pillow_side.webp",
+        "w": 620,
+        "h": 444
+      },
+      "sideR": {
+        "src": "./elise/cookies/pillow_sideR.webp",
+        "w": 620,
+        "h": 443
+      },
+      "back34": {
+        "src": "./elise/cookies/pillow_back34.webp",
+        "w": 620,
+        "h": 473
+      },
+      "back34R": {
+        "src": "./elise/cookies/pillow_back34R.webp",
+        "w": 620,
+        "h": 474
+      },
+      "back": {
+        "src": "./elise/cookies/pillow_back.webp",
+        "w": 620,
+        "h": 448
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/pillow_mold.webp",
+        "w": 620,
+        "h": 441
+      },
+      "turn34": {
+        "src": "./elise/cookies/pillow_turn34_mold.webp",
+        "w": 620,
+        "h": 419
+      },
+      "turn34R": {
+        "src": "./elise/cookies/pillow_turn34R_mold.webp",
+        "w": 620,
+        "h": 474
+      },
+      "side": {
+        "src": "./elise/cookies/pillow_side_mold.webp",
+        "w": 620,
+        "h": 462
+      },
+      "sideR": {
+        "src": "./elise/cookies/pillow_sideR_mold.webp",
+        "w": 620,
+        "h": 454
+      },
+      "back34": {
+        "src": "./elise/cookies/pillow_back34_mold.webp",
+        "w": 620,
+        "h": 467
+      },
+      "back34R": {
+        "src": "./elise/cookies/pillow_back34R_mold.webp",
+        "w": 620,
+        "h": 482
+      },
+      "back": {
+        "src": "./elise/cookies/pillow_back_mold.webp",
+        "w": 620,
+        "h": 458
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/pillow_color.webp",
+        "w": 620,
+        "h": 446
+      },
+      "turn34": {
+        "src": "./elise/cookies/pillow_turn34_color.webp",
+        "w": 620,
+        "h": 417
+      },
+      "turn34R": {
+        "src": "./elise/cookies/pillow_turn34R_color.webp",
+        "w": 620,
+        "h": 441
+      },
+      "side": {
+        "src": "./elise/cookies/pillow_side_color.webp",
+        "w": 620,
+        "h": 448
+      },
+      "sideR": {
+        "src": "./elise/cookies/pillow_sideR_color.webp",
+        "w": 620,
+        "h": 448
+      },
+      "back34": {
+        "src": "./elise/cookies/pillow_back34_color.webp",
+        "w": 620,
+        "h": 471
+      },
+      "back34R": {
+        "src": "./elise/cookies/pillow_back34R_color.webp",
+        "w": 620,
+        "h": 476
+      },
+      "back": {
+        "src": "./elise/cookies/pillow_back_color.webp",
+        "w": 620,
+        "h": 451
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/pillow_color.webp",
+      "w": 620,
+      "h": 446
+    },
+    "mold": {
+      "src": "./elise/cookies/pillow_mold.webp",
+      "w": 620,
+      "h": 441
+    },
+    "thumb": "./elise/cookies/pillow_thumb.webp"
+  },
+  {
+    "id": "burrito",
+    "label": "Bread Burrito",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/burrito_front.webp",
+        "w": 620,
+        "h": 392
+      },
+      "turn34": {
+        "src": "./elise/cookies/burrito_turn34.webp",
+        "w": 620,
+        "h": 411
+      },
+      "turn34R": {
+        "src": "./elise/cookies/burrito_turn34R.webp",
+        "w": 620,
+        "h": 440
+      },
+      "side": {
+        "src": "./elise/cookies/burrito_side.webp",
+        "w": 620,
+        "h": 424
+      },
+      "sideR": {
+        "src": "./elise/cookies/burrito_sideR.webp",
+        "w": 620,
+        "h": 423
+      },
+      "back34": {
+        "src": "./elise/cookies/burrito_back34.webp",
+        "w": 620,
+        "h": 436
+      },
+      "back34R": {
+        "src": "./elise/cookies/burrito_back34R.webp",
+        "w": 620,
+        "h": 446
+      },
+      "back": {
+        "src": "./elise/cookies/burrito_back.webp",
+        "w": 620,
+        "h": 439
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/burrito_mold.webp",
+        "w": 620,
+        "h": 405
+      },
+      "turn34": {
+        "src": "./elise/cookies/burrito_turn34_mold.webp",
+        "w": 620,
+        "h": 433
+      },
+      "turn34R": {
+        "src": "./elise/cookies/burrito_turn34R_mold.webp",
+        "w": 620,
+        "h": 444
+      },
+      "side": {
+        "src": "./elise/cookies/burrito_side_mold.webp",
+        "w": 620,
+        "h": 432
+      },
+      "sideR": {
+        "src": "./elise/cookies/burrito_sideR_mold.webp",
+        "w": 620,
+        "h": 431
+      },
+      "back34": {
+        "src": "./elise/cookies/burrito_back34_mold.webp",
+        "w": 620,
+        "h": 448
+      },
+      "back34R": {
+        "src": "./elise/cookies/burrito_back34R_mold.webp",
+        "w": 620,
+        "h": 451
+      },
+      "back": {
+        "src": "./elise/cookies/burrito_back_mold.webp",
+        "w": 620,
+        "h": 449
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/burrito_color.webp",
+        "w": 620,
+        "h": 446
+      },
+      "turn34": {
+        "src": "./elise/cookies/burrito_turn34_color.webp",
+        "w": 620,
+        "h": 421
+      },
+      "turn34R": {
+        "src": "./elise/cookies/burrito_turn34R_color.webp",
+        "w": 620,
+        "h": 442
+      },
+      "side": {
+        "src": "./elise/cookies/burrito_side_color.webp",
+        "w": 620,
+        "h": 435
+      },
+      "sideR": {
+        "src": "./elise/cookies/burrito_sideR_color.webp",
+        "w": 620,
+        "h": 431
+      },
+      "back34": {
+        "src": "./elise/cookies/burrito_back34_color.webp",
+        "w": 620,
+        "h": 443
+      },
+      "back34R": {
+        "src": "./elise/cookies/burrito_back34R_color.webp",
+        "w": 620,
+        "h": 455
+      },
+      "back": {
+        "src": "./elise/cookies/burrito_back_color.webp",
+        "w": 620,
+        "h": 447
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/burrito_color.webp",
+      "w": 620,
+      "h": 446
+    },
+    "mold": {
+      "src": "./elise/cookies/burrito_mold.webp",
+      "w": 620,
+      "h": 405
+    },
+    "thumb": "./elise/cookies/burrito_thumb.webp"
+  },
+  {
+    "id": "full",
+    "label": "Super Full!",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/full_front.webp",
+        "w": 620,
+        "h": 315
+      },
+      "turn34": {
+        "src": "./elise/cookies/full_turn34.webp",
+        "w": 620,
+        "h": 326
+      },
+      "side": {
+        "src": "./elise/cookies/full_side.webp",
+        "w": 620,
+        "h": 272
+      },
+      "back34": {
+        "src": "./elise/cookies/full_back34.webp",
+        "w": 620,
+        "h": 359
+      },
+      "back": {
+        "src": "./elise/cookies/full_back.webp",
+        "w": 620,
+        "h": 404
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/full_mold.webp",
+        "w": 620,
+        "h": 338
+      },
+      "turn34": {
+        "src": "./elise/cookies/full_turn34_mold.webp",
+        "w": 620,
+        "h": 353
+      },
+      "side": {
+        "src": "./elise/cookies/full_side_mold.webp",
+        "w": 620,
+        "h": 302
+      },
+      "back34": {
+        "src": "./elise/cookies/full_back34_mold.webp",
+        "w": 620,
+        "h": 374
+      },
+      "back": {
+        "src": "./elise/cookies/full_back_mold.webp",
+        "w": 620,
+        "h": 414
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/full_color.webp",
+        "w": 620,
+        "h": 330
+      },
+      "turn34": {
+        "src": "./elise/cookies/full_turn34_color.webp",
+        "w": 620,
+        "h": 338
+      },
+      "side": {
+        "src": "./elise/cookies/full_side_color.webp",
+        "w": 620,
+        "h": 285
+      },
+      "back34": {
+        "src": "./elise/cookies/full_back34_color.webp",
+        "w": 620,
+        "h": 363
+      },
+      "back": {
+        "src": "./elise/cookies/full_back_color.webp",
+        "w": 620,
+        "h": 413
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/full_color.webp",
+      "w": 620,
+      "h": 330
+    },
+    "mold": {
+      "src": "./elise/cookies/full_mold.webp",
+      "w": 620,
+      "h": 338
+    },
+    "thumb": "./elise/cookies/full_thumb.webp"
+  },
+  {
+    "id": "heart",
+    "label": "Heart Letter",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/heart_front.webp",
+        "w": 620,
+        "h": 471
+      },
+      "turn34": {
+        "src": "./elise/cookies/heart_turn34.webp",
+        "w": 620,
+        "h": 535
+      },
+      "side": {
+        "src": "./elise/cookies/heart_side.webp",
+        "w": 620,
+        "h": 538
+      },
+      "back34": {
+        "src": "./elise/cookies/heart_back34.webp",
+        "w": 615,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/heart_back.webp",
+        "w": 620,
+        "h": 492
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/heart_mold.webp",
+        "w": 620,
+        "h": 483
+      },
+      "turn34": {
+        "src": "./elise/cookies/heart_turn34_mold.webp",
+        "w": 617,
+        "h": 540
+      },
+      "side": {
+        "src": "./elise/cookies/heart_side_mold.webp",
+        "w": 616,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/heart_back34_mold.webp",
+        "w": 610,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/heart_back_mold.webp",
+        "w": 620,
+        "h": 500
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/heart_color.webp",
+        "w": 620,
+        "h": 482
+      },
+      "turn34": {
+        "src": "./elise/cookies/heart_turn34_color.webp",
+        "w": 620,
+        "h": 539
+      },
+      "side": {
+        "src": "./elise/cookies/heart_side_color.webp",
+        "w": 616,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/heart_back34_color.webp",
+        "w": 606,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/heart_back_color.webp",
+        "w": 620,
+        "h": 498
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/heart_color.webp",
+      "w": 620,
+      "h": 482
+    },
+    "mold": {
+      "src": "./elise/cookies/heart_mold.webp",
+      "w": 620,
+      "h": 483
+    },
+    "thumb": "./elise/cookies/heart_thumb.webp"
+  },
+  {
+    "id": "loaf",
+    "label": "Giant Loaf!",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/loaf_front.webp",
+        "w": 619,
+        "h": 540
+      },
+      "turn34": {
+        "src": "./elise/cookies/loaf_turn34.webp",
+        "w": 542,
+        "h": 540
+      },
+      "turn34R": {
+        "src": "./elise/cookies/loaf_turn34R.webp",
+        "w": 552,
+        "h": 540
+      },
+      "side": {
+        "src": "./elise/cookies/loaf_side.webp",
+        "w": 576,
+        "h": 540
+      },
+      "sideR": {
+        "src": "./elise/cookies/loaf_sideR.webp",
+        "w": 533,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/loaf_back34.webp",
+        "w": 543,
+        "h": 540
+      },
+      "back34R": {
+        "src": "./elise/cookies/loaf_back34R.webp",
+        "w": 523,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/loaf_back.webp",
+        "w": 619,
+        "h": 540
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/loaf_mold.webp",
+        "w": 540,
+        "h": 540
+      },
+      "turn34": {
+        "src": "./elise/cookies/loaf_turn34_mold.webp",
+        "w": 527,
+        "h": 540
+      },
+      "turn34R": {
+        "src": "./elise/cookies/loaf_turn34R_mold.webp",
+        "w": 539,
+        "h": 540
+      },
+      "side": {
+        "src": "./elise/cookies/loaf_side_mold.webp",
+        "w": 578,
+        "h": 540
+      },
+      "sideR": {
+        "src": "./elise/cookies/loaf_sideR_mold.webp",
+        "w": 535,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/loaf_back34_mold.webp",
+        "w": 516,
+        "h": 540
+      },
+      "back34R": {
+        "src": "./elise/cookies/loaf_back34R_mold.webp",
+        "w": 524,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/loaf_back_mold.webp",
+        "w": 582,
+        "h": 540
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/loaf_color.webp",
+        "w": 579,
+        "h": 540
+      },
+      "turn34": {
+        "src": "./elise/cookies/loaf_turn34_color.webp",
+        "w": 542,
+        "h": 540
+      },
+      "turn34R": {
+        "src": "./elise/cookies/loaf_turn34R_color.webp",
+        "w": 555,
+        "h": 540
+      },
+      "side": {
+        "src": "./elise/cookies/loaf_side_color.webp",
+        "w": 575,
+        "h": 540
+      },
+      "sideR": {
+        "src": "./elise/cookies/loaf_sideR_color.webp",
+        "w": 531,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/loaf_back34_color.webp",
+        "w": 511,
+        "h": 540
+      },
+      "back34R": {
+        "src": "./elise/cookies/loaf_back34R_color.webp",
+        "w": 523,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/loaf_back_color.webp",
+        "w": 580,
+        "h": 540
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/loaf_color.webp",
+      "w": 579,
+      "h": 540
+    },
+    "mold": {
+      "src": "./elise/cookies/loaf_mold.webp",
+      "w": 540,
+      "h": 540
+    },
+    "thumb": "./elise/cookies/loaf_thumb.webp"
+  },
+  {
+    "id": "knead",
+    "label": "Kneading Dough",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/knead_front.webp",
+        "w": 620,
+        "h": 499
+      },
+      "turn34": {
+        "src": "./elise/cookies/knead_turn34.webp",
+        "w": 521,
+        "h": 540
+      },
+      "side": {
+        "src": "./elise/cookies/knead_side.webp",
+        "w": 581,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/knead_back34.webp",
+        "w": 569,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/knead_back.webp",
+        "w": 620,
+        "h": 518
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/knead_mold.webp",
+        "w": 599,
+        "h": 540
+      },
+      "turn34": {
+        "src": "./elise/cookies/knead_turn34_mold.webp",
+        "w": 523,
+        "h": 540
+      },
+      "side": {
+        "src": "./elise/cookies/knead_side_mold.webp",
+        "w": 581,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/knead_back34_mold.webp",
+        "w": 572,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/knead_back_mold.webp",
+        "w": 620,
+        "h": 526
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/knead_color.webp",
+        "w": 620,
+        "h": 511
+      },
+      "turn34": {
+        "src": "./elise/cookies/knead_turn34_color.webp",
+        "w": 520,
+        "h": 540
+      },
+      "side": {
+        "src": "./elise/cookies/knead_side_color.webp",
+        "w": 574,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/knead_back34_color.webp",
+        "w": 563,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/knead_back_color.webp",
+        "w": 620,
+        "h": 523
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/knead_color.webp",
+      "w": 620,
+      "h": 511
+    },
+    "mold": {
+      "src": "./elise/cookies/knead_mold.webp",
+      "w": 599,
+      "h": 540
+    },
+    "thumb": "./elise/cookies/knead_thumb.webp"
+  },
+  {
+    "id": "peek",
+    "label": "Peek-a-Bread",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/peek_front.webp",
+        "w": 620,
+        "h": 447
+      },
+      "turn34": {
+        "src": "./elise/cookies/peek_turn34.webp",
+        "w": 620,
+        "h": 517
+      },
+      "side": {
+        "src": "./elise/cookies/peek_side.webp",
+        "w": 581,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/peek_back34.webp",
+        "w": 570,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/peek_back.webp",
+        "w": 620,
+        "h": 481
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/peek_mold.webp",
+        "w": 620,
+        "h": 470
+      },
+      "turn34": {
+        "src": "./elise/cookies/peek_turn34_mold.webp",
+        "w": 620,
+        "h": 527
+      },
+      "side": {
+        "src": "./elise/cookies/peek_side_mold.webp",
+        "w": 578,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/peek_back34_mold.webp",
+        "w": 574,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/peek_back_mold.webp",
+        "w": 620,
+        "h": 495
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/peek_color.webp",
+        "w": 620,
+        "h": 462
+      },
+      "turn34": {
+        "src": "./elise/cookies/peek_turn34_color.webp",
+        "w": 620,
+        "h": 521
+      },
+      "side": {
+        "src": "./elise/cookies/peek_side_color.webp",
+        "w": 579,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/peek_back34_color.webp",
+        "w": 564,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/peek_back_color.webp",
+        "w": 620,
+        "h": 490
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/peek_color.webp",
+      "w": 620,
+      "h": 462
+    },
+    "mold": {
+      "src": "./elise/cookies/peek_mold.webp",
+      "w": 620,
+      "h": 470
+    },
+    "thumb": "./elise/cookies/peek_thumb.webp"
+  },
+  {
+    "id": "surprise",
+    "label": "Surprised!",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/surprise_front.webp",
+        "w": 620,
+        "h": 419
+      },
+      "turn34": {
+        "src": "./elise/cookies/surprise_turn34.webp",
+        "w": 620,
+        "h": 501
+      },
+      "side": {
+        "src": "./elise/cookies/surprise_side.webp",
+        "w": 620,
+        "h": 464
+      },
+      "back34": {
+        "src": "./elise/cookies/surprise_back34.webp",
+        "w": 592,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/surprise_back.webp",
+        "w": 620,
+        "h": 496
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/surprise_mold.webp",
+        "w": 620,
+        "h": 430
+      },
+      "turn34": {
+        "src": "./elise/cookies/surprise_turn34_mold.webp",
+        "w": 620,
+        "h": 509
+      },
+      "side": {
+        "src": "./elise/cookies/surprise_side_mold.webp",
+        "w": 620,
+        "h": 481
+      },
+      "back34": {
+        "src": "./elise/cookies/surprise_back34_mold.webp",
+        "w": 587,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/surprise_back_mold.webp",
+        "w": 620,
+        "h": 501
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/surprise_color.webp",
+        "w": 620,
+        "h": 432
+      },
+      "turn34": {
+        "src": "./elise/cookies/surprise_turn34_color.webp",
+        "w": 620,
+        "h": 506
+      },
+      "side": {
+        "src": "./elise/cookies/surprise_side_color.webp",
+        "w": 620,
+        "h": 475
+      },
+      "back34": {
+        "src": "./elise/cookies/surprise_back34_color.webp",
+        "w": 586,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/surprise_back_color.webp",
+        "w": 620,
+        "h": 503
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/surprise_color.webp",
+      "w": 620,
+      "h": 432
+    },
+    "mold": {
+      "src": "./elise/cookies/surprise_mold.webp",
+      "w": 620,
+      "h": 430
+    },
+    "thumb": "./elise/cookies/surprise_thumb.webp"
+  },
+  {
+    "id": "plead",
+    "label": "Pleading!",
+    "turnaround": {
+      "front": {
+        "src": "./elise/cookies/plead_front.webp",
+        "w": 620,
+        "h": 481
+      },
+      "turn34": {
+        "src": "./elise/cookies/plead_turn34.webp",
+        "w": 620,
+        "h": 476
+      },
+      "side": {
+        "src": "./elise/cookies/plead_side.webp",
+        "w": 554,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/plead_back34.webp",
+        "w": 570,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/plead_back.webp",
+        "w": 620,
+        "h": 494
+      }
+    },
+    "molds": {
+      "front": {
+        "src": "./elise/cookies/plead_mold.webp",
+        "w": 606,
+        "h": 540
+      },
+      "turn34": {
+        "src": "./elise/cookies/plead_turn34_mold.webp",
+        "w": 620,
+        "h": 483
+      },
+      "side": {
+        "src": "./elise/cookies/plead_side_mold.webp",
+        "w": 552,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/plead_back34_mold.webp",
+        "w": 578,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/plead_back_mold.webp",
+        "w": 620,
+        "h": 506
+      }
+    },
+    "cookies": {
+      "front": {
+        "src": "./elise/cookies/plead_color.webp",
+        "w": 598,
+        "h": 540
+      },
+      "turn34": {
+        "src": "./elise/cookies/plead_turn34_color.webp",
+        "w": 620,
+        "h": 477
+      },
+      "side": {
+        "src": "./elise/cookies/plead_side_color.webp",
+        "w": 559,
+        "h": 540
+      },
+      "back34": {
+        "src": "./elise/cookies/plead_back34_color.webp",
+        "w": 568,
+        "h": 540
+      },
+      "back": {
+        "src": "./elise/cookies/plead_back_color.webp",
+        "w": 620,
+        "h": 501
+      }
+    },
+    "color": {
+      "src": "./elise/cookies/plead_color.webp",
+      "w": 598,
+      "h": 540
+    },
+    "mold": {
+      "src": "./elise/cookies/plead_mold.webp",
+      "w": 606,
+      "h": 540
+    },
+    "thumb": "./elise/cookies/plead_thumb.webp"
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "id": "elise",
+  "no": "01",
+  "name": "Elise",
+  "brand": "Inti Roti",
+  "role": "Artisan Bakery Mascot",
+  "bio": "Born from the Inti Roti model sheet — 1:1 chibi silhouette, signature crescent front curl, apple-stem tuft, and a broad golden brioche hat.",
+  "theme": {
+    "bg": "#FCF5E8",
+    "bgDeep": "#F4E5CA",
+    "surface": "#FFFBF3",
+    "surfaceSoft": "#F6E9D2",
+    "ink": "#44200C",
+    "inkDim": "#7A563C",
+    "inkMuted": "#A38266",
+    "accent": "#F08A16",
+    "accentStrong": "#D97409",
+    "accentRgb": "240, 138, 22",
+    "blush": "#FDA7A0",
+    "line": "rgba(68, 32, 12, 0.11)",
+    "lineStrong": "rgba(68, 32, 12, 0.22)"
+  },
+  "palette": [
+    { "name": "Outline & Ink", "hex": "#44200C" },
+    { "name": "Bread Hat", "hex": "#FC990D" },
+    { "name": "Apron Main", "hex": "#EF8F2A" },
+    { "name": "Cloth Cream", "hex": "#FEF3D4" },
+    { "name": "Hair White", "hex": "#FDF7F4" },
+    { "name": "Hair Shadow", "hex": "#F3DFC8" },
+    { "name": "Skin Peach", "hex": "#FDDEC0" },
+    { "name": "Rosy Blush", "hex": "#FDA7A0" }
+  ],
+  "defaults": {
+    "angle": 0,
+    "zoom": "full",
+    "hair": "free",
+    "hat": false,
+    "expression": "smile",
+    "eyeStyle": "canon",
+    "marks": true,
+    "outfit": "apron",
+    "apronTone": "canon",
+    "accessories": {
+      "ribbon": false,
+      "wheat": false,
+      "flour": false,
+      "glasses": false,
+      "clip": false,
+      "loaf": false
+    },
+    "cookiePose": null,
+    "cookieStyle": "turnaround",
+    "poseAngles": {
+      "pillow": 0,
+      "burrito": 0,
+      "full": 0,
+      "heart": 0,
+      "loaf": 0,
+      "knead": 0,
+      "peek": 0,
+      "surprise": 0,
+      "plead": 0
+    },
+    "exportIncludeMold": false,
+    "exportIncludeCookie": false,
+    "blueprint": false
+  },
+  "options": {
+    "hatThumbs": {
+      "on": "./elise/thumbs/hat_on.webp",
+      "off": "./elise/thumbs/hat_off.webp"
+    },
+    "hairstyles": [
+      { "id": "original", "label": "Original Logo", "badge": "Canon", "thumb": "./elise/thumbs/hair_original.webp", "desc": "Asymmetrical low left side-tail tied with an amber ribbon." },
+      { "id": "free", "label": "Free Hair", "badge": "Canon", "thumb": "./elise/thumbs/hair_free.webp", "desc": "Loose gravity-flowing flour-white waves with tapered ends." },
+      { "id": "low-tied", "label": "Low-Tied", "badge": "Canon", "thumb": "./elise/thumbs/hair_low-tied.webp", "desc": "Twin cozy low puffs bound with matching warm amber bows." },
+      { "id": "half-up", "label": "Half-Up", "badge": "Style", "thumb": "./elise/thumbs/hair_half-up.webp", "desc": "Upper locks tied back in an amber bow, lower waves free." },
+      { "id": "bun", "label": "Brioche Bun", "badge": "Style", "thumb": "./elise/thumbs/hair_bun.webp", "desc": "Flour-white chignon wrapped with an amber bakery bow." },
+      { "id": "ponytail", "label": "High Ponytail", "badge": "Style", "thumb": "./elise/thumbs/hair_ponytail.webp", "desc": "Bouncy swept-back tail with lively 360° silhouette." }
+    ],
+    "expressions": [
+      { "id": "smile", "label": "Warm Smile", "badge": "Canon" },
+      { "id": "joy", "label": "Joyful", "badge": "Canon" },
+      { "id": "gentle", "label": "Gentle", "badge": "Canon" },
+      { "id": "wink", "label": "Wink", "badge": "Canon" },
+      { "id": "excited", "label": "Excited ><", "badge": "Cookie" },
+      { "id": "serene", "label": "Serene", "badge": "Cookie" },
+      { "id": "cozy", "label": "Cozy Pillow", "badge": "Cookie" },
+      { "id": "startled", "label": "Startled!!", "badge": "Canon" },
+      { "id": "surprised", "label": "Surprised!", "badge": "Cookie" },
+      { "id": "sweat", "label": "Nervous", "badge": "Canon" },
+      { "id": "sad", "label": "Pout", "badge": "Canon" },
+      { "id": "grumpy", "label": "Grumpy", "badge": "Canon" },
+      { "id": "sleepy", "label": "Cozy Sleep", "badge": "Canon" },
+      { "id": "love", "label": "In Love", "badge": "Canon" },
+      { "id": "pleading", "label": "Pleading", "badge": "Cookie" }
+    ],
+    "eyeStyles": [
+      { "id": "canon", "label": "Canon Dot" },
+      { "id": "gloss", "label": "Soft Gloss" },
+      { "id": "starlight", "label": "Starlight" }
+    ],
+    "outfits": [
+      { "id": "apron", "label": "Baker Apron", "badge": "Canon", "thumb": "./elise/thumbs/outfit_apron.webp", "desc": "Cream sleeves, amber Inti Roti apron & white socks." },
+      { "id": "dress", "label": "Cream Dress", "badge": "Off-duty", "thumb": "./elise/thumbs/outfit_dress.webp", "desc": "Cottage bakery frock with Peter-Pan collar & honey buttons." },
+      { "id": "chef", "label": "Pastry Coat", "badge": "Style", "thumb": "./elise/thumbs/outfit_chef.webp", "desc": "Double-breasted cream baker coat & amber neckerchief." },
+      { "id": "burrito", "label": "Bread Burrito", "badge": "Cookie", "thumb": "./elise/thumbs/outfit_burrito.webp", "desc": "Snuggled head-to-toe in a warm toasted baguette wrap." }
+    ],
+    "apronTones": [
+      { "id": "canon", "label": "Canon Crust", "hex": "#EF8F2A", "shade": "#D77615" },
+      { "id": "cocoa", "label": "Roasted Cocoa", "hex": "#8B5836", "shade": "#6B4024" },
+      { "id": "matcha", "label": "Matcha Cream", "hex": "#7D9B6E", "shade": "#5F7C52" },
+      { "id": "berry", "label": "Berry Jam", "hex": "#D97572", "shade": "#BA5856" }
+    ],
+    "accessories": [
+      { "id": "ribbon", "label": "Neck Ribbon", "badge": "Canon", "thumb": "./elise/thumbs/extra_ribbon.webp" },
+      { "id": "wheat", "label": "Wheat Sprig", "badge": "Bakery", "thumb": "./elise/thumbs/extra_wheat.webp" },
+      { "id": "flour", "label": "Flour Dust", "badge": "Bakery" },
+      { "id": "glasses", "label": "Glasses", "badge": "Style" },
+      { "id": "clip", "label": "Butter Clip", "badge": "Style", "thumb": "./elise/thumbs/extra_clip.webp" },
+      { "id": "loaf", "label": "Giant Loaf", "badge": "Cookie", "thumb": "./elise/thumbs/extra_loaf.webp" }
+    ]
+  }
+}

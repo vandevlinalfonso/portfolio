@@ -1,0 +1,832 @@
+{
+  "canvas": {
+    "w": 768,
+    "h": 1024
+  },
+  "anchor": {
+    "bootCx": 383.6,
+    "floorY": 946.4,
+    "chinY": 520.8,
+    "headCy": 394.5
+  },
+  "landmarks": {
+    "front": {
+      "eyeL": [
+        324.6,
+        406.4
+      ],
+      "mouth": [
+        392.6,
+        454.6
+      ],
+      "eyeR": [
+        458.0,
+        406.4
+      ],
+      "eyeRx": 19.3,
+      "eyeRy": 22.4
+    },
+    "turn34": {
+      "eyeL": [
+        352.1,
+        403.5
+      ],
+      "mouth": [
+        419.5,
+        453.1
+      ],
+      "eyeR": [
+        476.3,
+        404.9
+      ],
+      "eyeRx": 18.2,
+      "eyeRy": 21.9
+    },
+    "side": {
+      "eye": [
+        279.3,
+        395.7
+      ],
+      "eyeRx": 14.9,
+      "eyeRy": 23.2,
+      "mouth": [
+        253.8,
+        442.2
+      ],
+      "cheek": [
+        306.4,
+        432.6
+      ]
+    }
+  },
+  "layers": {
+    "front_head_nohat": {
+      "src": "./elise/layers/front_head_nohat.webp",
+      "x": 122,
+      "y": 104,
+      "w": 502,
+      "h": 424,
+      "kb": 32.2
+    },
+    "front_head_hat": {
+      "src": "./elise/layers/front_head_hat.webp",
+      "x": 122,
+      "y": 103,
+      "w": 502,
+      "h": 424,
+      "kb": 32.9
+    },
+    "front_bread_hat_loaf": {
+      "src": "./elise/layers/front_bread_hat_loaf.webp",
+      "x": 124,
+      "y": 103,
+      "w": 465,
+      "h": 238,
+      "kb": 17.9
+    },
+    "front_body_apron": {
+      "src": "./elise/layers/front_body_apron.webp",
+      "x": 167,
+      "y": 453,
+      "w": 435,
+      "h": 501,
+      "kb": 36.7
+    },
+    "front_body_apron_loaf": {
+      "src": "./elise/layers/front_body_apron_loaf.webp",
+      "x": 227,
+      "y": 437,
+      "w": 319,
+      "h": 519,
+      "kb": 37.1
+    },
+    "front_body_dress": {
+      "src": "./elise/layers/front_body_dress.webp",
+      "x": 53,
+      "y": 437,
+      "w": 550,
+      "h": 577,
+      "kb": 37.5
+    },
+    "front_body_dress_loaf": {
+      "src": "./elise/layers/front_body_dress_loaf.webp",
+      "x": 227,
+      "y": 437,
+      "w": 320,
+      "h": 519,
+      "kb": 38.2
+    },
+    "front_body_chef": {
+      "src": "./elise/layers/front_body_chef.webp",
+      "x": 166,
+      "y": 452,
+      "w": 437,
+      "h": 502,
+      "kb": 40.1
+    },
+    "front_body_chef_loaf": {
+      "src": "./elise/layers/front_body_chef_loaf.webp",
+      "x": 164,
+      "y": 452,
+      "w": 381,
+      "h": 504,
+      "kb": 38.4
+    },
+    "front_body_burrito": {
+      "src": "./elise/layers/front_body_burrito.webp",
+      "x": 192,
+      "y": 461,
+      "w": 378,
+      "h": 494,
+      "kb": 41.8
+    },
+    "hair_free_sheet": {
+      "src": "./elise/layers/hair_free_sheet.webp",
+      "x": 119,
+      "y": 154,
+      "w": 515,
+      "h": 555,
+      "kb": 36.8
+    },
+    "hair_orig_sheet": {
+      "src": "./elise/layers/hair_orig_sheet.webp",
+      "x": 122,
+      "y": 154,
+      "w": 502,
+      "h": 521,
+      "kb": 30.9
+    },
+    "hair_ponytail": {
+      "src": "./elise/layers/hair_ponytail.webp",
+      "x": 449,
+      "y": 126,
+      "w": 269,
+      "h": 480,
+      "kb": 19.3
+    },
+    "hair_bun": {
+      "src": "./elise/layers/hair_bun.webp",
+      "x": 383,
+      "y": 71,
+      "w": 226,
+      "h": 234,
+      "kb": 11.2
+    },
+    "hair_lowtied_L": {
+      "src": "./elise/layers/hair_lowtied_L.webp",
+      "x": 138,
+      "y": 405,
+      "w": 151,
+      "h": 231,
+      "kb": 9.7
+    },
+    "hair_lowtied_R": {
+      "src": "./elise/layers/hair_lowtied_R.webp",
+      "x": 475,
+      "y": 401,
+      "w": 153,
+      "h": 235,
+      "kb": 9.5
+    },
+    "extra_wheat": {
+      "src": "./elise/layers/extra_wheat.webp",
+      "x": 208,
+      "y": 209,
+      "w": 92,
+      "h": 128,
+      "kb": 4.8
+    },
+    "extra_clip": {
+      "src": "./elise/layers/extra_clip.webp",
+      "x": 458,
+      "y": 295,
+      "w": 105,
+      "h": 92,
+      "kb": 4.1
+    },
+    "extra_ribbon": {
+      "src": "./elise/layers/extra_ribbon.webp",
+      "x": 313,
+      "y": 500,
+      "w": 143,
+      "h": 116,
+      "kb": 6.7
+    },
+    "body34_apron": {
+      "src": "./elise/layers/body34_apron.webp",
+      "x": 167,
+      "y": 437,
+      "w": 420,
+      "h": 517,
+      "kb": 37.9
+    },
+    "body34_apron_loaf": {
+      "src": "./elise/layers/body34_apron_loaf.webp",
+      "x": 67,
+      "y": 437,
+      "w": 656,
+      "h": 517,
+      "kb": 39.2
+    },
+    "body34_dress": {
+      "src": "./elise/layers/body34_dress.webp",
+      "x": 161,
+      "y": 437,
+      "w": 452,
+      "h": 517,
+      "kb": 37.9
+    },
+    "body34_dress_loaf": {
+      "src": "./elise/layers/body34_dress_loaf.webp",
+      "x": 54,
+      "y": 437,
+      "w": 673,
+      "h": 532,
+      "kb": 39.6
+    },
+    "body34_chef": {
+      "src": "./elise/layers/body34_chef.webp",
+      "x": 163,
+      "y": 437,
+      "w": 437,
+      "h": 576,
+      "kb": 40.7
+    },
+    "body34_chef_loaf": {
+      "src": "./elise/layers/body34_chef_loaf.webp",
+      "x": 48,
+      "y": 437,
+      "w": 676,
+      "h": 557,
+      "kb": 40.4
+    },
+    "body34_burrito": {
+      "src": "./elise/layers/body34_burrito.webp",
+      "x": 194,
+      "y": 468,
+      "w": 368,
+      "h": 493,
+      "kb": 34.4
+    },
+    "head34_front": {
+      "src": "./elise/layers/head34_front.webp",
+      "x": 164,
+      "y": 105,
+      "w": 436,
+      "h": 504,
+      "kb": 31.4
+    },
+    "head34_lowtied": {
+      "src": "./elise/layers/head34_lowtied.webp",
+      "x": 135,
+      "y": 105,
+      "w": 490,
+      "h": 529,
+      "kb": 45.6
+    },
+    "head34_bun": {
+      "src": "./elise/layers/head34_bun.webp",
+      "x": 94,
+      "y": 105,
+      "w": 506,
+      "h": 504,
+      "kb": 42.9
+    },
+    "backhair34_free": {
+      "src": "./elise/layers/backhair34_free.webp",
+      "x": 105,
+      "y": 156,
+      "w": 496,
+      "h": 520,
+      "kb": 28.8
+    },
+    "backhair34_orig": {
+      "src": "./elise/layers/backhair34_orig.webp",
+      "x": 133,
+      "y": 179,
+      "w": 289,
+      "h": 493,
+      "kb": 22.7
+    },
+    "backhair34_pony": {
+      "src": "./elise/layers/backhair34_pony.webp",
+      "x": 47,
+      "y": 124,
+      "w": 309,
+      "h": 481,
+      "kb": 26.3
+    },
+    "hat_cap_34": {
+      "src": "./elise/layers/hat_cap_34.webp",
+      "x": 121,
+      "y": 102,
+      "w": 465,
+      "h": 237,
+      "kb": 17.0
+    },
+    "bodyside_apron": {
+      "src": "./elise/layers/bodyside_apron.webp",
+      "x": 220,
+      "y": 491,
+      "w": 315,
+      "h": 463,
+      "kb": 29.2
+    },
+    "bodyside_apron_loaf": {
+      "src": "./elise/layers/bodyside_apron_loaf.webp",
+      "x": 135,
+      "y": 491,
+      "w": 547,
+      "h": 463,
+      "kb": 37.6
+    },
+    "bodyside_dress": {
+      "src": "./elise/layers/bodyside_dress.webp",
+      "x": 218,
+      "y": 491,
+      "w": 317,
+      "h": 463,
+      "kb": 26.6
+    },
+    "bodyside_dress_loaf": {
+      "src": "./elise/layers/bodyside_dress_loaf.webp",
+      "x": 135,
+      "y": 491,
+      "w": 400,
+      "h": 463,
+      "kb": 34.6
+    },
+    "bodyside_chef": {
+      "src": "./elise/layers/bodyside_chef.webp",
+      "x": 219,
+      "y": 491,
+      "w": 315,
+      "h": 463,
+      "kb": 29.2
+    },
+    "bodyside_chef_loaf": {
+      "src": "./elise/layers/bodyside_chef_loaf.webp",
+      "x": 136,
+      "y": 491,
+      "w": 398,
+      "h": 463,
+      "kb": 35.3
+    },
+    "bodyside_burrito": {
+      "src": "./elise/layers/bodyside_burrito.webp",
+      "x": 200,
+      "y": 449,
+      "w": 372,
+      "h": 505,
+      "kb": 38.1
+    },
+    "headside_free": {
+      "src": "./elise/layers/headside_free.webp",
+      "x": 171,
+      "y": 101,
+      "w": 471,
+      "h": 556,
+      "kb": 36.6
+    },
+    "headside_orig": {
+      "src": "./elise/layers/headside_orig.webp",
+      "x": 171,
+      "y": 101,
+      "w": 428,
+      "h": 575,
+      "kb": 36.8
+    },
+    "headside_lowtied": {
+      "src": "./elise/layers/headside_lowtied.webp",
+      "x": 172,
+      "y": 101,
+      "w": 468,
+      "h": 532,
+      "kb": 34.5
+    },
+    "headside_halfup": {
+      "src": "./elise/layers/headside_halfup.webp",
+      "x": 171,
+      "y": 101,
+      "w": 511,
+      "h": 556,
+      "kb": 47.6
+    },
+    "headside_pony": {
+      "src": "./elise/layers/headside_pony.webp",
+      "x": 171,
+      "y": 98,
+      "w": 560,
+      "h": 506,
+      "kb": 45.9
+    },
+    "headside_bun": {
+      "src": "./elise/layers/headside_bun.webp",
+      "x": 171,
+      "y": 101,
+      "w": 514,
+      "h": 506,
+      "kb": 43.4
+    },
+    "ponytail_side_overlay": {
+      "src": "./elise/layers/ponytail_side_overlay.webp",
+      "x": 459,
+      "y": 123,
+      "w": 272,
+      "h": 481,
+      "kb": 23.5
+    },
+    "hat_cap_side": {
+      "src": "./elise/layers/hat_cap_side.webp",
+      "x": 175,
+      "y": 91,
+      "w": 435,
+      "h": 260,
+      "kb": 18.8
+    },
+    "bodyback_apron": {
+      "src": "./elise/layers/bodyback_apron.webp",
+      "x": 165,
+      "y": 437,
+      "w": 568,
+      "h": 517,
+      "kb": 39.9
+    },
+    "bodyback_apron_loaf": {
+      "src": "./elise/layers/bodyback_apron_loaf.webp",
+      "x": 116,
+      "y": 437,
+      "w": 617,
+      "h": 537,
+      "kb": 43.9
+    },
+    "bodyback_dress": {
+      "src": "./elise/layers/bodyback_dress.webp",
+      "x": 109,
+      "y": 444,
+      "w": 638,
+      "h": 512,
+      "kb": 38.5
+    },
+    "bodyback_dress_loaf": {
+      "src": "./elise/layers/bodyback_dress_loaf.webp",
+      "x": 46,
+      "y": 444,
+      "w": 680,
+      "h": 569,
+      "kb": 42.0
+    },
+    "bodyback_chef": {
+      "src": "./elise/layers/bodyback_chef.webp",
+      "x": 94,
+      "y": 437,
+      "w": 583,
+      "h": 518,
+      "kb": 39.0
+    },
+    "bodyback_chef_loaf": {
+      "src": "./elise/layers/bodyback_chef_loaf.webp",
+      "x": 67,
+      "y": 437,
+      "w": 676,
+      "h": 583,
+      "kb": 41.7
+    },
+    "bodyback_burrito": {
+      "src": "./elise/layers/bodyback_burrito.webp",
+      "x": 176,
+      "y": 497,
+      "w": 405,
+      "h": 461,
+      "kb": 33.4
+    },
+    "headback_free": {
+      "src": "./elise/layers/headback_free.webp",
+      "x": 119,
+      "y": 104,
+      "w": 514,
+      "h": 547,
+      "kb": 36.5
+    },
+    "headback_orig": {
+      "src": "./elise/layers/headback_orig.webp",
+      "x": 168,
+      "y": 103,
+      "w": 415,
+      "h": 600,
+      "kb": 34.0
+    },
+    "headback_lowtied": {
+      "src": "./elise/layers/headback_lowtied.webp",
+      "x": 122,
+      "y": 104,
+      "w": 506,
+      "h": 532,
+      "kb": 44.3
+    },
+    "headback_halfup": {
+      "src": "./elise/layers/headback_halfup.webp",
+      "x": 119,
+      "y": 104,
+      "w": 514,
+      "h": 545,
+      "kb": 47.5
+    },
+    "headback_pony": {
+      "src": "./elise/layers/headback_pony.webp",
+      "x": 177,
+      "y": 104,
+      "w": 404,
+      "h": 539,
+      "kb": 39.0
+    },
+    "headback_bun": {
+      "src": "./elise/layers/headback_bun.webp",
+      "x": 171,
+      "y": 104,
+      "w": 420,
+      "h": 441,
+      "kb": 42.0
+    },
+    "ponytail_back_overlay": {
+      "src": "./elise/layers/ponytail_back_overlay.webp",
+      "x": 251,
+      "y": 203,
+      "w": 257,
+      "h": 440,
+      "kb": 24.8
+    },
+    "hat_cap_back": {
+      "src": "./elise/layers/hat_cap_back.webp",
+      "x": 157,
+      "y": 103,
+      "w": 446,
+      "h": 246,
+      "kb": 16.6
+    },
+    "bodyback34L_apron": {
+      "src": "./elise/layers/bodyback34L_apron.webp",
+      "x": 200,
+      "y": 448,
+      "w": 441,
+      "h": 506,
+      "kb": 34.3
+    },
+    "bodyback34L_apron_loaf": {
+      "src": "./elise/layers/bodyback34L_apron_loaf.webp",
+      "x": 46,
+      "y": 437,
+      "w": 697,
+      "h": 532,
+      "kb": 43.6
+    },
+    "bodyback34L_dress": {
+      "src": "./elise/layers/bodyback34L_dress.webp",
+      "x": 115,
+      "y": 437,
+      "w": 595,
+      "h": 517,
+      "kb": 32.2
+    },
+    "bodyback34L_dress_loaf": {
+      "src": "./elise/layers/bodyback34L_dress_loaf.webp",
+      "x": 53,
+      "y": 437,
+      "w": 712,
+      "h": 517,
+      "kb": 38.3
+    },
+    "bodyback34L_chef": {
+      "src": "./elise/layers/bodyback34L_chef.webp",
+      "x": 72,
+      "y": 439,
+      "w": 602,
+      "h": 515,
+      "kb": 32.3
+    },
+    "bodyback34L_chef_loaf": {
+      "src": "./elise/layers/bodyback34L_chef_loaf.webp",
+      "x": 60,
+      "y": 437,
+      "w": 672,
+      "h": 547,
+      "kb": 37.3
+    },
+    "bodyback34L_burrito": {
+      "src": "./elise/layers/bodyback34L_burrito.webp",
+      "x": 199,
+      "y": 459,
+      "w": 367,
+      "h": 495,
+      "kb": 36.4
+    },
+    "body34L_chef": {
+      "src": "./elise/layers/body34L_chef.webp",
+      "x": 57,
+      "y": 437,
+      "w": 667,
+      "h": 575,
+      "kb": 38.7
+    },
+    "body34L_apron_loaf": {
+      "src": "./elise/layers/body34L_apron_loaf.webp",
+      "x": 56,
+      "y": 437,
+      "w": 630,
+      "h": 548,
+      "kb": 37.3
+    },
+    "body34L_dress_loaf": {
+      "src": "./elise/layers/body34L_dress_loaf.webp",
+      "x": 49,
+      "y": 437,
+      "w": 684,
+      "h": 576,
+      "kb": 37.9
+    },
+    "body34L_chef_loaf": {
+      "src": "./elise/layers/body34L_chef_loaf.webp",
+      "x": 53,
+      "y": 448,
+      "w": 715,
+      "h": 562,
+      "kb": 39.3
+    },
+    "bodysideR_apron_loaf": {
+      "src": "./elise/layers/bodysideR_apron_loaf.webp",
+      "x": 79,
+      "y": 491,
+      "w": 676,
+      "h": 463,
+      "kb": 36.5
+    },
+    "bodysideR_dress_loaf": {
+      "src": "./elise/layers/bodysideR_dress_loaf.webp",
+      "x": 60,
+      "y": 491,
+      "w": 692,
+      "h": 463,
+      "kb": 35.3
+    },
+    "bodysideR_chef_loaf": {
+      "src": "./elise/layers/bodysideR_chef_loaf.webp",
+      "x": 148,
+      "y": 491,
+      "w": 620,
+      "h": 463,
+      "kb": 33.7
+    },
+    "bodyback34R_apron_loaf": {
+      "src": "./elise/layers/bodyback34R_apron_loaf.webp",
+      "x": 34,
+      "y": 437,
+      "w": 729,
+      "h": 578,
+      "kb": 43.7
+    },
+    "bodyback34R_dress_loaf": {
+      "src": "./elise/layers/bodyback34R_dress_loaf.webp",
+      "x": 1,
+      "y": 437,
+      "w": 754,
+      "h": 571,
+      "kb": 42.3
+    },
+    "bodyback34R_chef_loaf": {
+      "src": "./elise/layers/bodyback34R_chef_loaf.webp",
+      "x": 47,
+      "y": 437,
+      "w": 687,
+      "h": 575,
+      "kb": 45.2
+    },
+    "headback34L_free": {
+      "src": "./elise/layers/headback34L_free.webp",
+      "x": 186,
+      "y": 88,
+      "w": 460,
+      "h": 525,
+      "kb": 35.2
+    },
+    "headback34L_orig": {
+      "src": "./elise/layers/headback34L_orig.webp",
+      "x": 183,
+      "y": 111,
+      "w": 406,
+      "h": 548,
+      "kb": 36.9
+    },
+    "headback34L_lowtied": {
+      "src": "./elise/layers/headback34L_lowtied.webp",
+      "x": 183,
+      "y": 88,
+      "w": 455,
+      "h": 516,
+      "kb": 37.7
+    },
+    "headback34L_halfup": {
+      "src": "./elise/layers/headback34L_halfup.webp",
+      "x": 180,
+      "y": 85,
+      "w": 476,
+      "h": 526,
+      "kb": 45.2
+    },
+    "headback34L_pony": {
+      "src": "./elise/layers/headback34L_pony.webp",
+      "x": 189,
+      "y": 114,
+      "w": 540,
+      "h": 469,
+      "kb": 44.9
+    },
+    "headback34L_bun": {
+      "src": "./elise/layers/headback34L_bun.webp",
+      "x": 198,
+      "y": 86,
+      "w": 463,
+      "h": 492,
+      "kb": 45.1
+    },
+    "hat_cap_back34L": {
+      "src": "./elise/layers/hat_cap_back34L.webp",
+      "x": 170,
+      "y": 96,
+      "w": 427,
+      "h": 252,
+      "kb": 16.4
+    },
+    "ponytail_back34L_overlay": {
+      "src": "./elise/layers/ponytail_back34L_overlay.webp",
+      "x": 463,
+      "y": 158,
+      "w": 283,
+      "h": 450,
+      "kb": 25.9
+    },
+    "head34L_front": {
+      "src": "./elise/layers/head34L_front.webp",
+      "x": 164,
+      "y": 105,
+      "w": 436,
+      "h": 504,
+      "kb": 32.5
+    },
+    "backhair34L_orig": {
+      "src": "./elise/layers/backhair34L_orig.webp",
+      "x": 122,
+      "y": 154,
+      "w": 502,
+      "h": 520,
+      "kb": 33.0
+    },
+    "hat_cap_sideR": {
+      "src": "./elise/layers/hat_cap_sideR.webp",
+      "x": 160,
+      "y": 102,
+      "w": 465,
+      "h": 238,
+      "kb": 19.0
+    },
+    "headsideR_orig": {
+      "src": "./elise/layers/headsideR_orig.webp",
+      "x": 171,
+      "y": 101,
+      "w": 428,
+      "h": 575,
+      "kb": 38.4
+    },
+    "headback34R_orig": {
+      "src": "./elise/layers/headback34R_orig.webp",
+      "x": 179,
+      "y": 112,
+      "w": 406,
+      "h": 546,
+      "kb": 37.0
+    },
+    "hat_cap_back34R": {
+      "src": "./elise/layers/hat_cap_back34R.webp",
+      "x": 170,
+      "y": 96,
+      "w": 427,
+      "h": 252,
+      "kb": 16.3
+    },
+    "hat_cap_34L": {
+      "src": "./elise/layers/hat_cap_34L.webp",
+      "x": 117,
+      "y": 99,
+      "w": 460,
+      "h": 268,
+      "kb": 21.5
+    },
+    "headback34L_pony_hatbase": {
+      "src": "./elise/layers/headback34L_pony_hatbase.webp",
+      "x": 192,
+      "y": 113,
+      "w": 385,
+      "h": 404,
+      "kb": 28.4
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "studio": {
+    "title": "Atelier",
+    "subtitle": "Interactive 2.5D Character Studio",
+    "note": "Model-accurate character rigs built for live inspection, rotation, and customization."
+  },
+  "defaultId": "elise",
+  "characters": [
+    {
+      "id": "elise",
+      "no": "01",
+      "name": "Elise",
+      "brand": "Inti Roti",
+      "role": "Artisan Bakery Mascot",
+      "tagline": "Warm crust, flour-white curls, and a pocket full of fresh loaves.",
+      "accent": "#F08A16",
+      "surface": "#FFFBF3",
+      "config": "./elise/config.json",
+      "status": "live"
+    }
+  ],
+  "upcoming": [
+    {
+      "no": "02",
+      "name": "Next Character",
+      "role": "Model sheet pending",
+      "status": "sealed"
+    }
+  ]
+}

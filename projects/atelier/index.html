@@ -965,6 +965,118 @@
     body.cookie-mode .zoom-only { display: none; }
     body.cookie-mode .cookie-dock { display: flex; }
 
+    /* ---------- Realistic WebGL2 Mode (02 · Spell-Tracer Examiner) ---------- */
+    #atelier-webgl-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: none;
+      cursor: grab;
+      touch-action: none;
+    }
+    #atelier-webgl-canvas.grabbing { cursor: grabbing; }
+    body.realistic-mode #atelier-canvas { display: none; }
+    body.realistic-mode #atelier-webgl-canvas { display: block; }
+    body.realistic-mode #at-angle-snaps,
+    body.realistic-mode .angle-readout,
+    body.realistic-mode .dock-sep,
+    body.realistic-mode #btn-random { display: none; }
+    body.realistic-mode .rail-foot { background: rgba(18, 16, 20, 0.45); }
+    body.realistic-mode .pill-link,
+    body.realistic-mode .tool-btn {
+      background: rgba(34, 31, 38, 0.88);
+      border-color: rgba(236, 228, 220, 0.18);
+      color: var(--at-ink);
+      backdrop-filter: blur(10px);
+    }
+    body.realistic-mode .pill-link:hover,
+    body.realistic-mode .tool-btn:hover {
+      background: rgba(48, 43, 54, 0.96);
+      border-color: rgba(var(--at-accent-rgb), 0.55);
+      color: #FFFDF8;
+    }
+    body.realistic-mode .tool-btn.active {
+      background: rgba(var(--at-accent-rgb), 0.24);
+      border-color: var(--at-accent-strong);
+      color: #FFFDF8;
+    }
+    body.realistic-mode .stage-dock {
+      background: rgba(30, 27, 34, 0.88);
+      border-color: rgba(236, 228, 220, 0.16);
+      backdrop-filter: blur(10px);
+    }
+    body.realistic-mode .dock-btn { color: var(--at-ink-dim); }
+    body.realistic-mode .dock-btn:hover { background: rgba(255, 255, 255, 0.08); color: var(--at-ink); }
+    body.realistic-mode .dock-btn.active {
+      background: rgba(var(--at-accent-rgb), 0.24);
+      color: var(--at-accent-strong);
+      box-shadow: inset 0 0 0 1px rgba(var(--at-accent-rgb), 0.5);
+    }
+    body.realistic-mode .at-toggle-card { background: rgba(255, 255, 255, 0.035); }
+    body.realistic-mode .at-toggle-card:hover { background: rgba(255, 255, 255, 0.075); }
+    body.realistic-mode .at-toggle-card.active { background: rgba(var(--at-accent-rgb), 0.16); }
+    body.realistic-mode .pal-dot { border-color: rgba(236, 228, 220, 0.28); }
+    body.realistic-mode .tool-btn.primary { background: var(--at-accent); color: #161318; border-color: var(--at-accent); font-weight: 600; }
+    body.realistic-mode .tool-btn.primary:hover { background: var(--at-accent-strong); color: #161318; }
+    body.realistic-mode #at-toast {
+      background: rgba(28, 25, 32, 0.94);
+      color: var(--at-ink);
+      border: 1px solid rgba(var(--at-accent-rgb), 0.48);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .at-slider-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--at-line);
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .at-slider-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .at-slider-head span { font-size: 12px; color: var(--at-ink); font-weight: 500; }
+    .at-slider-head code { font-family: var(--mono); font-size: 11px; color: var(--at-accent-strong); }
+    .at-slider {
+      width: 100%;
+      accent-color: var(--at-accent);
+      cursor: pointer;
+      height: 5px;
+    }
+    .at-act-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .at-act-btn {
+      appearance: none;
+      height: 35px;
+      border-radius: 9px;
+      border: 1px solid var(--at-line-strong);
+      background: var(--at-surface-soft);
+      color: var(--at-ink);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 140ms var(--ease), border-color 140ms var(--ease), transform 120ms var(--ease);
+    }
+    .at-act-btn:hover { background: rgba(var(--at-accent-rgb), 0.18); border-color: rgba(var(--at-accent-rgb), 0.58); }
+    .at-act-btn.active { background: rgba(var(--at-accent-rgb), 0.24); border-color: var(--at-accent-strong); color: var(--at-accent-strong); }
+    .at-act-btn:active { transform: scale(0.97); }
+    .at-spec-list {
+      margin: 0;
+      padding: 10px 12px;
+      list-style: none;
+      border-radius: 10px;
+      border: 1px solid var(--at-line);
+      background: rgba(255, 255, 255, 0.025);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 11.8px;
+      color: var(--at-ink-dim);
+      line-height: 1.35;
+    }
+    .at-spec-list strong { color: var(--at-ink); font-weight: 500; }
+
     #at-export-pop { max-height: 78vh; overflow-y: auto; width: 296px; }
     .at-export-div {
       margin: 6px 0 4px;
@@ -1053,8 +1165,9 @@
       .at-expr-grid { gap: 5px; }
     }
   </style>
-  <script type="module" crossorigin src="/portfolio/assets/atelier-FeZdAi9t.js"></script>
+  <script type="module" crossorigin src="/portfolio/assets/atelier-DtgjeBSy.js"></script>
   <link rel="modulepreload" crossorigin href="/portfolio/assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="/portfolio/assets/three-core-Dd_aXLBX.js">
   <link rel="stylesheet" crossorigin href="/portfolio/assets/500-italic-DWSlCK04.css">
   <link rel="stylesheet" crossorigin href="/portfolio/assets/400-DGNVkKCb.css">
   <link rel="stylesheet" crossorigin href="/portfolio/assets/500-C06Fha5N.css">
@@ -1064,6 +1177,7 @@
   <div class="studio">
     <section class="stage-wrap" aria-label="Interactive character turntable">
       <canvas id="atelier-canvas" aria-label="Elise 2.5D interactive character model"></canvas>
+      <canvas id="atelier-webgl-canvas" aria-label="Realistic 2.5D WebGL character model"></canvas>
 
       <header class="stage-top">
         <div class="top-left">

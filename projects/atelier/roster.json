@@ -2,7 +2,7 @@
   "studio": {
     "title": "Atelier",
     "subtitle": "Interactive 2.5D Character Studio",
-    "note": "Model-accurate character rigs built for live inspection, rotation, and customization."
+    "note": "Model-accurate character rigs built for live inspection, rotation, and physical simulation."
   },
   "defaultId": "elise",
   "characters": [
@@ -17,13 +17,25 @@
       "surface": "#FFFBF3",
       "config": "./elise/config.json",
       "status": "live"
+    },
+    {
+      "id": "examiner",
+      "no": "02",
+      "name": "Examiner",
+      "brand": "Spell-Tracer Division",
+      "role": "Realistic 2.5D Necromancer",
+      "tagline": "Weathered charcoal canvas, burgundy silk lag, and a Stage 3 decayed summoning hand.",
+      "accent": "#B88C54",
+      "surface": "#252228",
+      "config": "./examiner/config.json",
+      "status": "live"
     }
   ],
   "upcoming": [
     {
-      "no": "02",
-      "name": "Next Character",
-      "role": "Model sheet pending",
+      "no": "03",
+      "name": "Twin Sister",
+      "role": "Realistic 2.5D · Model sheet pending",
       "status": "sealed"
     }
   ]

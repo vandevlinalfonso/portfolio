@@ -33,8 +33,8 @@
   "defaults": {
     "angle": 0,
     "zoom": "full",
-    "hair": "free",
-    "hat": false,
+    "hair": "original",
+    "hat": true,
     "expression": "smile",
     "eyeStyle": "canon",
     "marks": true,

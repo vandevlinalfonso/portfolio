@@ -1,0 +1,48 @@
+{
+  "id": "examiner",
+  "no": "02",
+  "name": "Examiner",
+  "brand": "Spell-Tracer Division",
+  "role": "Magical Forensics · Necromancer",
+  "engine": "webgl-realistic",
+  "manifest": "./examiner/layers/manifest.json",
+  "bio": "7.4-head realistic 2.5D canon rig — 21 straight-alpha layers, GPU triangulated mesh skinning, waist-pinned heavy charcoal canvas coat with burgundy silk lag, rigid Stage 3 decayed summoning arm FK, and clipped eye tracking.",
+  "theme": {
+    "bg": "#1C1A1E",
+    "bgDeep": "#121014",
+    "surface": "#252228",
+    "surfaceSoft": "#2F2B33",
+    "ink": "#ECE4DC",
+    "inkDim": "#B7AAA0",
+    "inkMuted": "#857972",
+    "accent": "#B88C54",
+    "accentStrong": "#D4A86A",
+    "accentRgb": "184, 140, 84",
+    "blush": "#8E3B46",
+    "line": "rgba(236, 228, 220, 0.10)",
+    "lineStrong": "rgba(236, 228, 220, 0.20)"
+  },
+  "palette": [
+    { "name": "Espresso Hair", "hex": "#2B2424" },
+    { "name": "Alabaster Skin", "hex": "#DFCFC7" },
+    { "name": "Smoky Iris", "hex": "#6B5254" },
+    { "name": "Charcoal Coat", "hex": "#2A292C" },
+    { "name": "Burgundy Silk", "hex": "#5E333A" },
+    { "name": "Umber Leather", "hex": "#4A352C" },
+    { "name": "Aged Brass", "hex": "#A6895B" },
+    { "name": "Crimson Residue", "hex": "#6B2932" }
+  ],
+  "defaults": {
+    "zoom": "full",
+    "blueprint": false,
+    "breathAmount": 1.0,
+    "windStrength": 0.28,
+    "headX": 0,
+    "headY": 0,
+    "bodySway": 0,
+    "followCursor": true,
+    "stressTest": false,
+    "backdrop": "obsidian",
+    "lighting": "neutral"
+  }
+}

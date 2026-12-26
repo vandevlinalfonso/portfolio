@@ -28,24 +28,24 @@
     },
     "turn34": {
       "eyeL": [
-        352.1,
-        403.5
+        351.2,
+        404.7
       ],
       "mouth": [
-        419.5,
-        453.1
+        414.1,
+        454.6
       ],
       "eyeR": [
-        476.3,
-        404.9
+        477.0,
+        404.7
       ],
       "eyeRx": 18.2,
       "eyeRy": 21.9
     },
     "side": {
       "eye": [
-        279.3,
-        395.7
+        278.0,
+        412.0
       ],
       "eyeRx": 14.9,
       "eyeRy": 23.2,
@@ -63,26 +63,26 @@
     "front_head_nohat": {
       "src": "./elise/layers/front_head_nohat.webp",
       "x": 122,
-      "y": 104,
-      "w": 502,
-      "h": 424,
-      "kb": 32.2
+      "y": 105,
+      "w": 501,
+      "h": 422,
+      "kb": 28.2
     },
     "front_head_hat": {
       "src": "./elise/layers/front_head_hat.webp",
-      "x": 122,
-      "y": 103,
-      "w": 502,
-      "h": 424,
-      "kb": 32.9
+      "x": 112,
+      "y": 81,
+      "w": 511,
+      "h": 446,
+      "kb": 34.0
     },
     "front_bread_hat_loaf": {
       "src": "./elise/layers/front_bread_hat_loaf.webp",
-      "x": 124,
-      "y": 103,
-      "w": 465,
-      "h": 238,
-      "kb": 17.9
+      "x": 134,
+      "y": 70,
+      "w": 443,
+      "h": 312,
+      "kb": 18.8
     },
     "front_body_apron": {
       "src": "./elise/layers/front_body_apron.webp",
@@ -98,7 +98,8 @@
       "y": 437,
       "w": 319,
       "h": 519,
-      "kb": 37.1
+      "kb": 37.1,
+      "loafMask": "./elise/layers/loaf_masks/front_body_apron_loaf.png"
     },
     "front_body_dress": {
       "src": "./elise/layers/front_body_dress.webp",
@@ -114,7 +115,8 @@
       "y": 437,
       "w": 320,
       "h": 519,
-      "kb": 38.2
+      "kb": 38.2,
+      "loafMask": "./elise/layers/loaf_masks/front_body_dress_loaf.png"
     },
     "front_body_chef": {
       "src": "./elise/layers/front_body_chef.webp",
@@ -130,7 +132,8 @@
       "y": 452,
       "w": 381,
       "h": 504,
-      "kb": 38.4
+      "kb": 38.4,
+      "loafMask": "./elise/layers/loaf_masks/front_body_chef_loaf.png"
     },
     "front_body_burrito": {
       "src": "./elise/layers/front_body_burrito.webp",
@@ -143,18 +146,18 @@
     "hair_free_sheet": {
       "src": "./elise/layers/hair_free_sheet.webp",
       "x": 119,
-      "y": 154,
-      "w": 515,
-      "h": 555,
-      "kb": 36.8
+      "y": 349,
+      "w": 513,
+      "h": 345,
+      "kb": 21.3
     },
     "hair_orig_sheet": {
       "src": "./elise/layers/hair_orig_sheet.webp",
-      "x": 122,
-      "y": 154,
-      "w": 502,
-      "h": 521,
-      "kb": 30.9
+      "x": 126,
+      "y": 349,
+      "w": 494,
+      "h": 325,
+      "kb": 14.6
     },
     "hair_ponytail": {
       "src": "./elise/layers/hair_ponytail.webp",
@@ -162,31 +165,31 @@
       "y": 126,
       "w": 269,
       "h": 480,
-      "kb": 19.3
+      "kb": 17.4
     },
     "hair_bun": {
       "src": "./elise/layers/hair_bun.webp",
-      "x": 383,
-      "y": 71,
-      "w": 226,
-      "h": 234,
-      "kb": 11.2
+      "x": 315,
+      "y": 456,
+      "w": 138,
+      "h": 137,
+      "kb": 7.8
     },
     "hair_lowtied_L": {
       "src": "./elise/layers/hair_lowtied_L.webp",
-      "x": 138,
-      "y": 405,
-      "w": 151,
-      "h": 231,
-      "kb": 9.7
+      "x": 126,
+      "y": 384,
+      "w": 195,
+      "h": 252,
+      "kb": 7.8
     },
     "hair_lowtied_R": {
       "src": "./elise/layers/hair_lowtied_R.webp",
-      "x": 475,
-      "y": 401,
-      "w": 153,
-      "h": 235,
-      "kb": 9.5
+      "x": 449,
+      "y": 384,
+      "w": 178,
+      "h": 252,
+      "kb": 8.1
     },
     "extra_wheat": {
       "src": "./elise/layers/extra_wheat.webp",
@@ -226,15 +229,16 @@
       "y": 437,
       "w": 656,
       "h": 517,
-      "kb": 39.2
+      "kb": 39.2,
+      "loafMask": "./elise/layers/loaf_masks/body34_apron_loaf.png"
     },
     "body34_dress": {
       "src": "./elise/layers/body34_dress.webp",
-      "x": 161,
+      "x": 164,
       "y": 437,
-      "w": 452,
-      "h": 517,
-      "kb": 37.9
+      "w": 436,
+      "h": 516,
+      "kb": 36.6
     },
     "body34_dress_loaf": {
       "src": "./elise/layers/body34_dress_loaf.webp",
@@ -242,15 +246,16 @@
       "y": 437,
       "w": 673,
       "h": 532,
-      "kb": 39.6
+      "kb": 39.6,
+      "loafMask": "./elise/layers/loaf_masks/body34_dress_loaf.png"
     },
     "body34_chef": {
       "src": "./elise/layers/body34_chef.webp",
-      "x": 163,
+      "x": 164,
       "y": 437,
-      "w": 437,
-      "h": 576,
-      "kb": 40.7
+      "w": 436,
+      "h": 517,
+      "kb": 39.8
     },
     "body34_chef_loaf": {
       "src": "./elise/layers/body34_chef_loaf.webp",
@@ -258,7 +263,8 @@
       "y": 437,
       "w": 676,
       "h": 557,
-      "kb": 40.4
+      "kb": 40.4,
+      "loafMask": "./elise/layers/loaf_masks/body34_chef_loaf.png"
     },
     "body34_burrito": {
       "src": "./elise/layers/body34_burrito.webp",
@@ -270,59 +276,43 @@
     },
     "head34_front": {
       "src": "./elise/layers/head34_front.webp",
-      "x": 164,
-      "y": 105,
-      "w": 436,
-      "h": 504,
-      "kb": 31.4
-    },
-    "head34_lowtied": {
-      "src": "./elise/layers/head34_lowtied.webp",
-      "x": 135,
-      "y": 105,
-      "w": 490,
-      "h": 529,
-      "kb": 45.6
-    },
-    "head34_bun": {
-      "src": "./elise/layers/head34_bun.webp",
-      "x": 94,
-      "y": 105,
-      "w": 506,
-      "h": 504,
-      "kb": 42.9
+      "x": 128,
+      "y": 98,
+      "w": 477,
+      "h": 426,
+      "kb": 24.1
     },
     "backhair34_free": {
       "src": "./elise/layers/backhair34_free.webp",
-      "x": 105,
-      "y": 156,
-      "w": 496,
-      "h": 520,
-      "kb": 28.8
+      "x": 111,
+      "y": 353,
+      "w": 503,
+      "h": 338,
+      "kb": 25.4
     },
     "backhair34_orig": {
       "src": "./elise/layers/backhair34_orig.webp",
-      "x": 133,
-      "y": 179,
-      "w": 289,
-      "h": 493,
-      "kb": 22.7
+      "x": 111,
+      "y": 353,
+      "w": 496,
+      "h": 316,
+      "kb": 18.7
     },
     "backhair34_pony": {
       "src": "./elise/layers/backhair34_pony.webp",
-      "x": 47,
-      "y": 124,
-      "w": 309,
-      "h": 481,
-      "kb": 26.3
+      "x": 285,
+      "y": 97,
+      "w": 363,
+      "h": 505,
+      "kb": 26.7
     },
     "hat_cap_34": {
       "src": "./elise/layers/hat_cap_34.webp",
-      "x": 121,
-      "y": 102,
-      "w": 465,
-      "h": 237,
-      "kb": 17.0
+      "x": 127,
+      "y": 70,
+      "w": 405,
+      "h": 311,
+      "kb": 17.5
     },
     "bodyside_apron": {
       "src": "./elise/layers/bodyside_apron.webp",
@@ -334,11 +324,12 @@
     },
     "bodyside_apron_loaf": {
       "src": "./elise/layers/bodyside_apron_loaf.webp",
-      "x": 135,
-      "y": 491,
-      "w": 547,
-      "h": 463,
-      "kb": 37.6
+      "x": 134,
+      "y": 481,
+      "w": 401,
+      "h": 473,
+      "kb": 37.6,
+      "loafMask": "./elise/layers/loaf_masks/bodyside_apron_loaf.png"
     },
     "bodyside_dress": {
       "src": "./elise/layers/bodyside_dress.webp",
@@ -350,11 +341,12 @@
     },
     "bodyside_dress_loaf": {
       "src": "./elise/layers/bodyside_dress_loaf.webp",
-      "x": 135,
-      "y": 491,
-      "w": 400,
-      "h": 463,
-      "kb": 34.6
+      "x": 134,
+      "y": 481,
+      "w": 401,
+      "h": 473,
+      "kb": 31.9,
+      "loafMask": "./elise/layers/loaf_masks/bodyside_dress_loaf.png"
     },
     "bodyside_chef": {
       "src": "./elise/layers/bodyside_chef.webp",
@@ -366,11 +358,12 @@
     },
     "bodyside_chef_loaf": {
       "src": "./elise/layers/bodyside_chef_loaf.webp",
-      "x": 136,
-      "y": 491,
-      "w": 398,
-      "h": 463,
-      "kb": 35.3
+      "x": 135,
+      "y": 448,
+      "w": 399,
+      "h": 506,
+      "kb": 36.1,
+      "loafMask": "./elise/layers/loaf_masks/bodyside_chef_loaf.png"
     },
     "bodyside_burrito": {
       "src": "./elise/layers/bodyside_burrito.webp",
@@ -382,67 +375,59 @@
     },
     "headside_free": {
       "src": "./elise/layers/headside_free.webp",
-      "x": 171,
-      "y": 101,
-      "w": 471,
-      "h": 556,
-      "kb": 36.6
+      "x": 182,
+      "y": 114,
+      "w": 430,
+      "h": 573,
+      "kb": 30.6
     },
     "headside_orig": {
       "src": "./elise/layers/headside_orig.webp",
-      "x": 171,
-      "y": 101,
-      "w": 428,
-      "h": 575,
-      "kb": 36.8
+      "x": 181,
+      "y": 113,
+      "w": 417,
+      "h": 524,
+      "kb": 30.4
     },
     "headside_lowtied": {
       "src": "./elise/layers/headside_lowtied.webp",
-      "x": 172,
-      "y": 101,
-      "w": 468,
-      "h": 532,
-      "kb": 34.5
+      "x": 182,
+      "y": 114,
+      "w": 397,
+      "h": 493,
+      "kb": 28.7
     },
     "headside_halfup": {
       "src": "./elise/layers/headside_halfup.webp",
-      "x": 171,
-      "y": 101,
-      "w": 511,
-      "h": 556,
-      "kb": 47.6
+      "x": 182,
+      "y": 114,
+      "w": 426,
+      "h": 562,
+      "kb": 32.9
     },
     "headside_pony": {
       "src": "./elise/layers/headside_pony.webp",
-      "x": 171,
-      "y": 98,
-      "w": 560,
-      "h": 506,
-      "kb": 45.9
+      "x": 182,
+      "y": 114,
+      "w": 479,
+      "h": 496,
+      "kb": 33.7
     },
     "headside_bun": {
       "src": "./elise/layers/headside_bun.webp",
-      "x": 171,
-      "y": 101,
-      "w": 514,
-      "h": 506,
-      "kb": 43.4
-    },
-    "ponytail_side_overlay": {
-      "src": "./elise/layers/ponytail_side_overlay.webp",
-      "x": 459,
-      "y": 123,
-      "w": 272,
-      "h": 481,
-      "kb": 23.5
+      "x": 182,
+      "y": 114,
+      "w": 434,
+      "h": 448,
+      "kb": 29.3
     },
     "hat_cap_side": {
       "src": "./elise/layers/hat_cap_side.webp",
-      "x": 175,
-      "y": 91,
-      "w": 435,
-      "h": 260,
-      "kb": 18.8
+      "x": 247,
+      "y": 74,
+      "w": 353,
+      "h": 302,
+      "kb": 14.5
     },
     "bodyback_apron": {
       "src": "./elise/layers/bodyback_apron.webp",
@@ -458,7 +443,8 @@
       "y": 437,
       "w": 617,
       "h": 537,
-      "kb": 43.9
+      "kb": 43.9,
+      "loafMask": "./elise/layers/loaf_masks/bodyback_apron_loaf.png"
     },
     "bodyback_dress": {
       "src": "./elise/layers/bodyback_dress.webp",
@@ -474,7 +460,8 @@
       "y": 444,
       "w": 680,
       "h": 569,
-      "kb": 42.0
+      "kb": 42.0,
+      "loafMask": "./elise/layers/loaf_masks/bodyback_dress_loaf.png"
     },
     "bodyback_chef": {
       "src": "./elise/layers/bodyback_chef.webp",
@@ -490,7 +477,8 @@
       "y": 437,
       "w": 676,
       "h": 583,
-      "kb": 41.7
+      "kb": 41.7,
+      "loafMask": "./elise/layers/loaf_masks/bodyback_chef_loaf.png"
     },
     "bodyback_burrito": {
       "src": "./elise/layers/bodyback_burrito.webp",
@@ -502,67 +490,59 @@
     },
     "headback_free": {
       "src": "./elise/layers/headback_free.webp",
-      "x": 119,
-      "y": 104,
-      "w": 514,
-      "h": 547,
-      "kb": 36.5
+      "x": 146,
+      "y": 125,
+      "w": 455,
+      "h": 566,
+      "kb": 28.7
     },
     "headback_orig": {
       "src": "./elise/layers/headback_orig.webp",
-      "x": 168,
-      "y": 103,
-      "w": 415,
-      "h": 600,
-      "kb": 34.0
+      "x": 145,
+      "y": 132,
+      "w": 486,
+      "h": 519,
+      "kb": 27.4
     },
     "headback_lowtied": {
       "src": "./elise/layers/headback_lowtied.webp",
-      "x": 122,
-      "y": 104,
-      "w": 506,
-      "h": 532,
-      "kb": 44.3
+      "x": 146,
+      "y": 124,
+      "w": 455,
+      "h": 521,
+      "kb": 30.8
     },
     "headback_halfup": {
       "src": "./elise/layers/headback_halfup.webp",
-      "x": 119,
-      "y": 104,
-      "w": 514,
-      "h": 545,
-      "kb": 47.5
+      "x": 164,
+      "y": 119,
+      "w": 439,
+      "h": 568,
+      "kb": 33.8
     },
     "headback_pony": {
       "src": "./elise/layers/headback_pony.webp",
-      "x": 177,
-      "y": 104,
-      "w": 404,
-      "h": 539,
-      "kb": 39.0
+      "x": 146,
+      "y": 115,
+      "w": 455,
+      "h": 518,
+      "kb": 25.7
     },
     "headback_bun": {
       "src": "./elise/layers/headback_bun.webp",
-      "x": 171,
-      "y": 104,
-      "w": 420,
-      "h": 441,
-      "kb": 42.0
-    },
-    "ponytail_back_overlay": {
-      "src": "./elise/layers/ponytail_back_overlay.webp",
-      "x": 251,
-      "y": 203,
-      "w": 257,
-      "h": 440,
-      "kb": 24.8
+      "x": 146,
+      "y": 116,
+      "w": 455,
+      "h": 484,
+      "kb": 34.9
     },
     "hat_cap_back": {
       "src": "./elise/layers/hat_cap_back.webp",
-      "x": 157,
-      "y": 103,
-      "w": 446,
-      "h": 246,
-      "kb": 16.6
+      "x": 173,
+      "y": 73,
+      "w": 421,
+      "h": 294,
+      "kb": 16.3
     },
     "bodyback34L_apron": {
       "src": "./elise/layers/bodyback34L_apron.webp",
@@ -578,7 +558,8 @@
       "y": 437,
       "w": 697,
       "h": 532,
-      "kb": 43.6
+      "kb": 43.6,
+      "loafMask": "./elise/layers/loaf_masks/bodyback34L_apron_loaf.png"
     },
     "bodyback34L_dress": {
       "src": "./elise/layers/bodyback34L_dress.webp",
@@ -594,7 +575,8 @@
       "y": 437,
       "w": 712,
       "h": 517,
-      "kb": 38.3
+      "kb": 38.3,
+      "loafMask": "./elise/layers/loaf_masks/bodyback34L_dress_loaf.png"
     },
     "bodyback34L_chef": {
       "src": "./elise/layers/bodyback34L_chef.webp",
@@ -610,7 +592,8 @@
       "y": 437,
       "w": 672,
       "h": 547,
-      "kb": 37.3
+      "kb": 37.3,
+      "loafMask": "./elise/layers/loaf_masks/bodyback34L_chef_loaf.png"
     },
     "bodyback34L_burrito": {
       "src": "./elise/layers/bodyback34L_burrito.webp",
@@ -622,19 +605,20 @@
     },
     "body34L_chef": {
       "src": "./elise/layers/body34L_chef.webp",
-      "x": 57,
+      "x": 184,
       "y": 437,
-      "w": 667,
-      "h": 575,
-      "kb": 38.7
+      "w": 414,
+      "h": 517,
+      "kb": 37.1
     },
     "body34L_apron_loaf": {
       "src": "./elise/layers/body34L_apron_loaf.webp",
-      "x": 56,
+      "x": 224,
       "y": 437,
-      "w": 630,
-      "h": 548,
-      "kb": 37.3
+      "w": 320,
+      "h": 517,
+      "kb": 36.5,
+      "loafMask": "./elise/layers/loaf_masks/body34L_apron_loaf.png"
     },
     "body34L_dress_loaf": {
       "src": "./elise/layers/body34L_dress_loaf.webp",
@@ -642,7 +626,8 @@
       "y": 437,
       "w": 684,
       "h": 576,
-      "kb": 37.9
+      "kb": 37.9,
+      "loafMask": "./elise/layers/loaf_masks/body34L_dress_loaf.png"
     },
     "body34L_chef_loaf": {
       "src": "./elise/layers/body34L_chef_loaf.webp",
@@ -650,31 +635,35 @@
       "y": 448,
       "w": 715,
       "h": 562,
-      "kb": 39.3
+      "kb": 39.3,
+      "loafMask": "./elise/layers/loaf_masks/body34L_chef_loaf.png"
     },
     "bodysideR_apron_loaf": {
       "src": "./elise/layers/bodysideR_apron_loaf.webp",
-      "x": 79,
-      "y": 491,
-      "w": 676,
-      "h": 463,
-      "kb": 36.5
+      "x": 233,
+      "y": 481,
+      "w": 399,
+      "h": 473,
+      "kb": 35.9,
+      "loafMask": "./elise/layers/loaf_masks/bodysideR_apron_loaf.png"
     },
     "bodysideR_dress_loaf": {
       "src": "./elise/layers/bodysideR_dress_loaf.webp",
-      "x": 60,
-      "y": 491,
-      "w": 692,
-      "h": 463,
-      "kb": 35.3
+      "x": 234,
+      "y": 481,
+      "w": 393,
+      "h": 473,
+      "kb": 33.7,
+      "loafMask": "./elise/layers/loaf_masks/bodysideR_dress_loaf.png"
     },
     "bodysideR_chef_loaf": {
       "src": "./elise/layers/bodysideR_chef_loaf.webp",
-      "x": 148,
-      "y": 491,
-      "w": 620,
-      "h": 463,
-      "kb": 33.7
+      "x": 233,
+      "y": 452,
+      "w": 398,
+      "h": 502,
+      "kb": 35.0,
+      "loafMask": "./elise/layers/loaf_masks/bodysideR_chef_loaf.png"
     },
     "bodyback34R_apron_loaf": {
       "src": "./elise/layers/bodyback34R_apron_loaf.webp",
@@ -682,7 +671,8 @@
       "y": 437,
       "w": 729,
       "h": 578,
-      "kb": 43.7
+      "kb": 43.7,
+      "loafMask": "./elise/layers/loaf_masks/bodyback34R_apron_loaf.png"
     },
     "bodyback34R_dress_loaf": {
       "src": "./elise/layers/bodyback34R_dress_loaf.webp",
@@ -690,7 +680,8 @@
       "y": 437,
       "w": 754,
       "h": 571,
-      "kb": 42.3
+      "kb": 42.3,
+      "loafMask": "./elise/layers/loaf_masks/bodyback34R_dress_loaf.png"
     },
     "bodyback34R_chef_loaf": {
       "src": "./elise/layers/bodyback34R_chef_loaf.webp",
@@ -698,135 +689,361 @@
       "y": 437,
       "w": 687,
       "h": 575,
-      "kb": 45.2
+      "kb": 45.2,
+      "loafMask": "./elise/layers/loaf_masks/bodyback34R_chef_loaf.png"
     },
     "headback34L_free": {
       "src": "./elise/layers/headback34L_free.webp",
-      "x": 186,
-      "y": 88,
-      "w": 460,
-      "h": 525,
-      "kb": 35.2
+      "x": 189,
+      "y": 116,
+      "w": 411,
+      "h": 573,
+      "kb": 24.3
     },
     "headback34L_orig": {
       "src": "./elise/layers/headback34L_orig.webp",
-      "x": 183,
-      "y": 111,
-      "w": 406,
-      "h": 548,
-      "kb": 36.9
+      "x": 188,
+      "y": 114,
+      "w": 392,
+      "h": 551,
+      "kb": 27.8
     },
     "headback34L_lowtied": {
       "src": "./elise/layers/headback34L_lowtied.webp",
-      "x": 183,
-      "y": 88,
-      "w": 455,
-      "h": 516,
-      "kb": 37.7
+      "x": 189,
+      "y": 116,
+      "w": 381,
+      "h": 522,
+      "kb": 28.8
     },
     "headback34L_halfup": {
       "src": "./elise/layers/headback34L_halfup.webp",
-      "x": 180,
-      "y": 85,
-      "w": 476,
-      "h": 526,
-      "kb": 45.2
+      "x": 190,
+      "y": 116,
+      "w": 425,
+      "h": 567,
+      "kb": 31.6
     },
     "headback34L_pony": {
       "src": "./elise/layers/headback34L_pony.webp",
       "x": 189,
-      "y": 114,
-      "w": 540,
-      "h": 469,
-      "kb": 44.9
+      "y": 116,
+      "w": 465,
+      "h": 510,
+      "kb": 29.3
     },
     "headback34L_bun": {
       "src": "./elise/layers/headback34L_bun.webp",
-      "x": 198,
-      "y": 86,
-      "w": 463,
-      "h": 492,
-      "kb": 45.1
+      "x": 189,
+      "y": 116,
+      "w": 417,
+      "h": 439,
+      "kb": 28.5
     },
     "hat_cap_back34L": {
       "src": "./elise/layers/hat_cap_back34L.webp",
-      "x": 170,
-      "y": 96,
-      "w": 427,
-      "h": 252,
-      "kb": 16.4
-    },
-    "ponytail_back34L_overlay": {
-      "src": "./elise/layers/ponytail_back34L_overlay.webp",
-      "x": 463,
-      "y": 158,
-      "w": 283,
-      "h": 450,
-      "kb": 25.9
+      "x": 222,
+      "y": 74,
+      "w": 376,
+      "h": 288,
+      "kb": 14.4
     },
     "head34L_front": {
       "src": "./elise/layers/head34L_front.webp",
-      "x": 164,
-      "y": 105,
-      "w": 436,
-      "h": 504,
-      "kb": 32.5
+      "x": 161,
+      "y": 94,
+      "w": 470,
+      "h": 429,
+      "kb": 23.9
     },
     "backhair34L_orig": {
       "src": "./elise/layers/backhair34L_orig.webp",
-      "x": 122,
-      "y": 154,
-      "w": 502,
-      "h": 520,
-      "kb": 33.0
+      "x": 160,
+      "y": 349,
+      "w": 466,
+      "h": 305,
+      "kb": 16.8
     },
     "hat_cap_sideR": {
       "src": "./elise/layers/hat_cap_sideR.webp",
-      "x": 160,
-      "y": 102,
-      "w": 465,
-      "h": 238,
-      "kb": 19.0
+      "x": 167,
+      "y": 74,
+      "w": 353,
+      "h": 302,
+      "kb": 15.1
     },
     "headsideR_orig": {
       "src": "./elise/layers/headsideR_orig.webp",
-      "x": 171,
-      "y": 101,
-      "w": 428,
-      "h": 575,
-      "kb": 38.4
+      "x": 174,
+      "y": 120,
+      "w": 417,
+      "h": 513,
+      "kb": 28.6
     },
     "headback34R_orig": {
       "src": "./elise/layers/headback34R_orig.webp",
-      "x": 179,
-      "y": 112,
-      "w": 406,
-      "h": 546,
-      "kb": 37.0
+      "x": 187,
+      "y": 128,
+      "w": 394,
+      "h": 539,
+      "kb": 25.6
     },
     "hat_cap_back34R": {
       "src": "./elise/layers/hat_cap_back34R.webp",
-      "x": 170,
-      "y": 96,
-      "w": 427,
-      "h": 252,
-      "kb": 16.3
+      "x": 151,
+      "y": 73,
+      "w": 413,
+      "h": 301,
+      "kb": 17.1
     },
     "hat_cap_34L": {
       "src": "./elise/layers/hat_cap_34L.webp",
-      "x": 117,
-      "y": 99,
-      "w": 460,
-      "h": 268,
-      "kb": 21.5
+      "x": 181,
+      "y": 72,
+      "w": 453,
+      "h": 276,
+      "kb": 18.7
     },
-    "headback34L_pony_hatbase": {
-      "src": "./elise/layers/headback34L_pony_hatbase.webp",
-      "x": 192,
-      "y": 113,
-      "w": 385,
-      "h": 404,
-      "kb": 28.4
+    "headsideR_free": {
+      "src": "./elise/layers/headsideR_free.webp",
+      "x": 155,
+      "y": 120,
+      "w": 436,
+      "h": 570,
+      "kb": 30.0
+    },
+    "headsideR_lowtied": {
+      "src": "./elise/layers/headsideR_lowtied.webp",
+      "x": 201,
+      "y": 120,
+      "w": 390,
+      "h": 501,
+      "kb": 28.0
+    },
+    "headsideR_halfup": {
+      "src": "./elise/layers/headsideR_halfup.webp",
+      "x": 154,
+      "y": 120,
+      "w": 437,
+      "h": 551,
+      "kb": 35.2
+    },
+    "headsideR_bun": {
+      "src": "./elise/layers/headsideR_bun.webp",
+      "x": 153,
+      "y": 120,
+      "w": 438,
+      "h": 440,
+      "kb": 30.1
+    },
+    "headsideR_pony": {
+      "src": "./elise/layers/headsideR_pony.webp",
+      "x": 89,
+      "y": 120,
+      "w": 502,
+      "h": 528,
+      "kb": 38.0
+    },
+    "headback34R_free": {
+      "src": "./elise/layers/headback34R_free.webp",
+      "x": 169,
+      "y": 128,
+      "w": 412,
+      "h": 560,
+      "kb": 26.4
+    },
+    "headback34R_lowtied": {
+      "src": "./elise/layers/headback34R_lowtied.webp",
+      "x": 173,
+      "y": 128,
+      "w": 408,
+      "h": 492,
+      "kb": 29.0
+    },
+    "headback34R_halfup": {
+      "src": "./elise/layers/headback34R_halfup.webp",
+      "x": 154,
+      "y": 125,
+      "w": 428,
+      "h": 551,
+      "kb": 34.2
+    },
+    "headback34R_bun": {
+      "src": "./elise/layers/headback34R_bun.webp",
+      "x": 182,
+      "y": 128,
+      "w": 399,
+      "h": 430,
+      "kb": 28.0
+    },
+    "headback34R_pony": {
+      "src": "./elise/layers/headback34R_pony.webp",
+      "x": 138,
+      "y": 128,
+      "w": 443,
+      "h": 518,
+      "kb": 29.3
+    },
+    "head34_hat_front": {
+      "src": "./elise/layers/head34_hat_front.webp",
+      "x": 113,
+      "y": 72,
+      "w": 493,
+      "h": 452,
+      "kb": 33.0
+    },
+    "head34L_hat_front": {
+      "src": "./elise/layers/head34L_hat_front.webp",
+      "x": 162,
+      "y": 72,
+      "w": 470,
+      "h": 450,
+      "kb": 33.0
+    },
+    "headside_hat_pony": {
+      "src": "./elise/layers/headside_hat_pony.webp",
+      "x": 180,
+      "y": 72,
+      "w": 482,
+      "h": 540,
+      "kb": 38.0
+    },
+    "headsideR_hat_pony": {
+      "src": "./elise/layers/headsideR_hat_pony.webp",
+      "x": 89,
+      "y": 74,
+      "w": 503,
+      "h": 574,
+      "kb": 38.5
+    },
+    "headback34L_hat_pony": {
+      "src": "./elise/layers/headback34L_hat_pony.webp",
+      "x": 188,
+      "y": 73,
+      "w": 468,
+      "h": 554,
+      "kb": 35.1
+    },
+    "headback34R_hat_pony": {
+      "src": "./elise/layers/headback34R_hat_pony.webp",
+      "x": 137,
+      "y": 72,
+      "w": 446,
+      "h": 575,
+      "kb": 34.7
+    },
+    "headback_hat_pony": {
+      "src": "./elise/layers/headback_hat_pony.webp",
+      "x": 145,
+      "y": 71,
+      "w": 457,
+      "h": 562,
+      "kb": 34.8
+    },
+    "backhair34_lowtied": {
+      "src": "./elise/layers/backhair34_lowtied.webp",
+      "x": 127,
+      "y": 359,
+      "w": 479,
+      "h": 278,
+      "kb": 21.9
+    },
+    "backhair34L_lowtied": {
+      "src": "./elise/layers/backhair34L_lowtied.webp",
+      "x": 161,
+      "y": 359,
+      "w": 471,
+      "h": 278,
+      "kb": 21.6
+    },
+    "backhair34_bun": {
+      "src": "./elise/layers/backhair34_bun.webp",
+      "x": 109,
+      "y": 204,
+      "w": 327,
+      "h": 370,
+      "kb": 15.4
+    },
+    "backhair34L_bun": {
+      "src": "./elise/layers/backhair34L_bun.webp",
+      "x": 329,
+      "y": 204,
+      "w": 334,
+      "h": 363,
+      "kb": 14.8
+    },
+    "backhair34L_pony": {
+      "src": "./elise/layers/backhair34L_pony.webp",
+      "x": 316,
+      "y": 95,
+      "w": 392,
+      "h": 520,
+      "kb": 29.7
+    },
+    "backhair34_halfup": {
+      "src": "./elise/layers/backhair34_halfup.webp",
+      "x": 106,
+      "y": 294,
+      "w": 473,
+      "h": 400,
+      "kb": 22.4
+    },
+    "backhair34L_halfup": {
+      "src": "./elise/layers/backhair34L_halfup.webp",
+      "x": 188,
+      "y": 294,
+      "w": 473,
+      "h": 400,
+      "kb": 22.1
+    },
+    "backhair34L_free": {
+      "src": "./elise/layers/backhair34L_free.webp",
+      "x": 153,
+      "y": 355,
+      "w": 503,
+      "h": 336,
+      "kb": 23.8
+    },
+    "headside_hat_bun": {
+      "src": "./elise/layers/headside_hat_bun.webp",
+      "x": 182,
+      "y": 73,
+      "w": 434,
+      "h": 490,
+      "kb": 32.8
+    },
+    "headsideR_hat_bun": {
+      "src": "./elise/layers/headsideR_hat_bun.webp",
+      "x": 153,
+      "y": 74,
+      "w": 438,
+      "h": 486,
+      "kb": 32.6
+    },
+    "headback34L_hat_bun": {
+      "src": "./elise/layers/headback34L_hat_bun.webp",
+      "x": 188,
+      "y": 73,
+      "w": 417,
+      "h": 482,
+      "kb": 31.7
+    },
+    "headback34R_hat_bun": {
+      "src": "./elise/layers/headback34R_hat_bun.webp",
+      "x": 151,
+      "y": 73,
+      "w": 430,
+      "h": 485,
+      "kb": 33.0
+    },
+    "headback_hat_bun": {
+      "src": "./elise/layers/headback_hat_bun.webp",
+      "x": 144,
+      "y": 71,
+      "w": 459,
+      "h": 530,
+      "kb": 38.7
     }
-  }
+  },
+  "version": "v36"
 }

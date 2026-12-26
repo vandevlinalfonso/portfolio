@@ -6,42 +6,58 @@
       "front": {
         "src": "./elise/cookies/pillow_front.webp",
         "w": 620,
-        "h": 439
+        "h": 439,
+        "bodyPxH": 425,
+        "bodyBotPad": 7
       },
       "turn34": {
         "src": "./elise/cookies/pillow_turn34.webp",
         "w": 620,
-        "h": 407
+        "h": 407,
+        "bodyPxH": 391,
+        "bodyBotPad": 8
       },
       "turn34R": {
         "src": "./elise/cookies/pillow_turn34R.webp",
         "w": 620,
-        "h": 434
+        "h": 434,
+        "bodyPxH": 418,
+        "bodyBotPad": 8
       },
       "side": {
         "src": "./elise/cookies/pillow_side.webp",
         "w": 620,
-        "h": 444
+        "h": 449,
+        "bodyPxH": 433,
+        "bodyBotPad": 8
       },
       "sideR": {
         "src": "./elise/cookies/pillow_sideR.webp",
         "w": 620,
-        "h": 443
+        "h": 443,
+        "bodyPxH": 427,
+        "bodyBotPad": 8
       },
       "back34": {
         "src": "./elise/cookies/pillow_back34.webp",
         "w": 620,
-        "h": 473
+        "h": 473,
+        "bodyPxH": 457,
+        "bodyBotPad": 8
       },
       "back34R": {
         "src": "./elise/cookies/pillow_back34R.webp",
         "w": 620,
-        "h": 474
+        "h": 474,
+        "bodyPxH": 458,
+        "bodyBotPad": 8
       },
       "back": {
         "src": "./elise/cookies/pillow_back.webp",
         "w": 620,
-        "h": 448
+        "h": 448,
+        "bodyPxH": 432,
+        "bodyBotPad": 8
       }
     },
     "molds": {
@@ -63,7 +79,7 @@
       "side": {
         "src": "./elise/cookies/pillow_side_mold.webp",
         "w": 620,
-        "h": 462
+        "h": 460
       },
       "sideR": {
         "src": "./elise/cookies/pillow_sideR_mold.webp",
@@ -105,7 +121,7 @@
       "side": {
         "src": "./elise/cookies/pillow_side_color.webp",
         "w": 620,
-        "h": 448
+        "h": 454
       },
       "sideR": {
         "src": "./elise/cookies/pillow_sideR_color.webp",
@@ -138,7 +154,8 @@
       "w": 620,
       "h": 441
     },
-    "thumb": "./elise/cookies/pillow_thumb.webp"
+    "thumb": "./elise/cookies/pillow_thumb.webp",
+    "targetBodyH": 148
   },
   {
     "id": "burrito",
@@ -147,42 +164,58 @@
       "front": {
         "src": "./elise/cookies/burrito_front.webp",
         "w": 620,
-        "h": 392
+        "h": 392,
+        "bodyPxH": 371,
+        "bodyBotPad": 8
       },
       "turn34": {
         "src": "./elise/cookies/burrito_turn34.webp",
         "w": 620,
-        "h": 411
+        "h": 411,
+        "bodyPxH": 393,
+        "bodyBotPad": 9
       },
       "turn34R": {
         "src": "./elise/cookies/burrito_turn34R.webp",
         "w": 620,
-        "h": 440
+        "h": 440,
+        "bodyPxH": 424,
+        "bodyBotPad": 8
       },
       "side": {
         "src": "./elise/cookies/burrito_side.webp",
         "w": 620,
-        "h": 424
+        "h": 424,
+        "bodyPxH": 408,
+        "bodyBotPad": 8
       },
       "sideR": {
         "src": "./elise/cookies/burrito_sideR.webp",
         "w": 620,
-        "h": 423
+        "h": 423,
+        "bodyPxH": 407,
+        "bodyBotPad": 8
       },
       "back34": {
         "src": "./elise/cookies/burrito_back34.webp",
         "w": 620,
-        "h": 436
+        "h": 436,
+        "bodyPxH": 420,
+        "bodyBotPad": 8
       },
       "back34R": {
         "src": "./elise/cookies/burrito_back34R.webp",
         "w": 620,
-        "h": 446
+        "h": 446,
+        "bodyPxH": 428,
+        "bodyBotPad": 9
       },
       "back": {
         "src": "./elise/cookies/burrito_back.webp",
         "w": 620,
-        "h": 439
+        "h": 439,
+        "bodyPxH": 421,
+        "bodyBotPad": 9
       }
     },
     "molds": {
@@ -279,7 +312,8 @@
       "w": 620,
       "h": 405
     },
-    "thumb": "./elise/cookies/burrito_thumb.webp"
+    "thumb": "./elise/cookies/burrito_thumb.webp",
+    "targetBodyH": 142
   },
   {
     "id": "full",
@@ -288,27 +322,37 @@
       "front": {
         "src": "./elise/cookies/full_front.webp",
         "w": 620,
-        "h": 315
+        "h": 315,
+        "bodyPxH": 301,
+        "bodyBotPad": 7
       },
       "turn34": {
         "src": "./elise/cookies/full_turn34.webp",
         "w": 620,
-        "h": 326
+        "h": 326,
+        "bodyPxH": 312,
+        "bodyBotPad": 7
       },
       "side": {
         "src": "./elise/cookies/full_side.webp",
         "w": 620,
-        "h": 272
+        "h": 272,
+        "bodyPxH": 258,
+        "bodyBotPad": 7
       },
       "back34": {
         "src": "./elise/cookies/full_back34.webp",
         "w": 620,
-        "h": 359
+        "h": 359,
+        "bodyPxH": 345,
+        "bodyBotPad": 7
       },
       "back": {
         "src": "./elise/cookies/full_back.webp",
         "w": 620,
-        "h": 404
+        "h": 404,
+        "bodyPxH": 390,
+        "bodyBotPad": 7
       }
     },
     "molds": {
@@ -375,7 +419,8 @@
       "w": 620,
       "h": 338
     },
-    "thumb": "./elise/cookies/full_thumb.webp"
+    "thumb": "./elise/cookies/full_thumb.webp",
+    "targetBodyH": 104
   },
   {
     "id": "heart",
@@ -384,27 +429,37 @@
       "front": {
         "src": "./elise/cookies/heart_front.webp",
         "w": 620,
-        "h": 471
+        "h": 471,
+        "bodyPxH": 453,
+        "bodyBotPad": 9
       },
       "turn34": {
         "src": "./elise/cookies/heart_turn34.webp",
         "w": 620,
-        "h": 535
+        "h": 535,
+        "bodyPxH": 515,
+        "bodyBotPad": 10
       },
       "side": {
         "src": "./elise/cookies/heart_side.webp",
-        "w": 620,
-        "h": 538
+        "w": 596,
+        "h": 540,
+        "bodyPxH": 520,
+        "bodyBotPad": 10
       },
       "back34": {
         "src": "./elise/cookies/heart_back34.webp",
-        "w": 615,
-        "h": 540
+        "w": 620,
+        "h": 436,
+        "bodyPxH": 418,
+        "bodyBotPad": 9
       },
       "back": {
         "src": "./elise/cookies/heart_back.webp",
         "w": 620,
-        "h": 492
+        "h": 471,
+        "bodyPxH": 453,
+        "bodyBotPad": 9
       }
     },
     "molds": {
@@ -420,18 +475,18 @@
       },
       "side": {
         "src": "./elise/cookies/heart_side_mold.webp",
-        "w": 616,
+        "w": 589,
         "h": 540
       },
       "back34": {
         "src": "./elise/cookies/heart_back34_mold.webp",
-        "w": 610,
-        "h": 540
+        "w": 620,
+        "h": 456
       },
       "back": {
         "src": "./elise/cookies/heart_back_mold.webp",
         "w": 620,
-        "h": 500
+        "h": 481
       }
     },
     "cookies": {
@@ -447,18 +502,18 @@
       },
       "side": {
         "src": "./elise/cookies/heart_side_color.webp",
-        "w": 616,
+        "w": 586,
         "h": 540
       },
       "back34": {
         "src": "./elise/cookies/heart_back34_color.webp",
-        "w": 606,
-        "h": 540
+        "w": 620,
+        "h": 446
       },
       "back": {
         "src": "./elise/cookies/heart_back_color.webp",
         "w": 620,
-        "h": 498
+        "h": 482
       }
     },
     "color": {
@@ -471,7 +526,8 @@
       "w": 620,
       "h": 483
     },
-    "thumb": "./elise/cookies/heart_thumb.webp"
+    "thumb": "./elise/cookies/heart_thumb.webp",
+    "targetBodyH": 168
   },
   {
     "id": "loaf",
@@ -480,42 +536,58 @@
       "front": {
         "src": "./elise/cookies/loaf_front.webp",
         "w": 619,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 520,
+        "bodyBotPad": 10
       },
       "turn34": {
         "src": "./elise/cookies/loaf_turn34.webp",
         "w": 542,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "turn34R": {
         "src": "./elise/cookies/loaf_turn34R.webp",
         "w": 552,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 520,
+        "bodyBotPad": 10
       },
       "side": {
         "src": "./elise/cookies/loaf_side.webp",
         "w": 576,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "sideR": {
         "src": "./elise/cookies/loaf_sideR.webp",
         "w": 533,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 520,
+        "bodyBotPad": 10
       },
       "back34": {
         "src": "./elise/cookies/loaf_back34.webp",
         "w": 543,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "back34R": {
         "src": "./elise/cookies/loaf_back34R.webp",
         "w": 523,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 520,
+        "bodyBotPad": 10
       },
       "back": {
         "src": "./elise/cookies/loaf_back.webp",
         "w": 619,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 520,
+        "bodyBotPad": 10
       }
     },
     "molds": {
@@ -612,7 +684,8 @@
       "w": 540,
       "h": 540
     },
-    "thumb": "./elise/cookies/loaf_thumb.webp"
+    "thumb": "./elise/cookies/loaf_thumb.webp",
+    "targetBodyH": 186
   },
   {
     "id": "knead",
@@ -621,27 +694,37 @@
       "front": {
         "src": "./elise/cookies/knead_front.webp",
         "w": 620,
-        "h": 499
+        "h": 499,
+        "bodyPxH": 481,
+        "bodyBotPad": 9
       },
       "turn34": {
         "src": "./elise/cookies/knead_turn34.webp",
         "w": 521,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "side": {
         "src": "./elise/cookies/knead_side.webp",
         "w": 581,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "back34": {
         "src": "./elise/cookies/knead_back34.webp",
         "w": 569,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "back": {
         "src": "./elise/cookies/knead_back.webp",
         "w": 620,
-        "h": 518
+        "h": 518,
+        "bodyPxH": 500,
+        "bodyBotPad": 9
       }
     },
     "molds": {
@@ -708,7 +791,8 @@
       "w": 599,
       "h": 540
     },
-    "thumb": "./elise/cookies/knead_thumb.webp"
+    "thumb": "./elise/cookies/knead_thumb.webp",
+    "targetBodyH": 176
   },
   {
     "id": "peek",
@@ -717,27 +801,37 @@
       "front": {
         "src": "./elise/cookies/peek_front.webp",
         "w": 620,
-        "h": 447
+        "h": 447,
+        "bodyPxH": 431,
+        "bodyBotPad": 8
       },
       "turn34": {
         "src": "./elise/cookies/peek_turn34.webp",
         "w": 620,
-        "h": 517
+        "h": 517,
+        "bodyPxH": 499,
+        "bodyBotPad": 9
       },
       "side": {
         "src": "./elise/cookies/peek_side.webp",
         "w": 581,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "back34": {
         "src": "./elise/cookies/peek_back34.webp",
         "w": 570,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "back": {
         "src": "./elise/cookies/peek_back.webp",
         "w": 620,
-        "h": 481
+        "h": 481,
+        "bodyPxH": 465,
+        "bodyBotPad": 8
       }
     },
     "molds": {
@@ -804,7 +898,8 @@
       "w": 620,
       "h": 470
     },
-    "thumb": "./elise/cookies/peek_thumb.webp"
+    "thumb": "./elise/cookies/peek_thumb.webp",
+    "targetBodyH": 156
   },
   {
     "id": "surprise",
@@ -813,39 +908,49 @@
       "front": {
         "src": "./elise/cookies/surprise_front.webp",
         "w": 620,
-        "h": 419
+        "h": 433,
+        "bodyPxH": 417,
+        "bodyBotPad": 8
       },
       "turn34": {
         "src": "./elise/cookies/surprise_turn34.webp",
         "w": 620,
-        "h": 501
+        "h": 508,
+        "bodyPxH": 488,
+        "bodyBotPad": 9
       },
       "side": {
         "src": "./elise/cookies/surprise_side.webp",
         "w": 620,
-        "h": 464
+        "h": 464,
+        "bodyPxH": 446,
+        "bodyBotPad": 9
       },
       "back34": {
         "src": "./elise/cookies/surprise_back34.webp",
-        "w": 592,
-        "h": 540
+        "w": 529,
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "back": {
         "src": "./elise/cookies/surprise_back.webp",
         "w": 620,
-        "h": 496
+        "h": 522,
+        "bodyPxH": 502,
+        "bodyBotPad": 10
       }
     },
     "molds": {
       "front": {
         "src": "./elise/cookies/surprise_mold.webp",
         "w": 620,
-        "h": 430
+        "h": 440
       },
       "turn34": {
         "src": "./elise/cookies/surprise_turn34_mold.webp",
         "w": 620,
-        "h": 509
+        "h": 517
       },
       "side": {
         "src": "./elise/cookies/surprise_side_mold.webp",
@@ -854,25 +959,25 @@
       },
       "back34": {
         "src": "./elise/cookies/surprise_back34_mold.webp",
-        "w": 587,
+        "w": 529,
         "h": 540
       },
       "back": {
         "src": "./elise/cookies/surprise_back_mold.webp",
         "w": 620,
-        "h": 501
+        "h": 440
       }
     },
     "cookies": {
       "front": {
         "src": "./elise/cookies/surprise_color.webp",
         "w": 620,
-        "h": 432
+        "h": 435
       },
       "turn34": {
         "src": "./elise/cookies/surprise_turn34_color.webp",
         "w": 620,
-        "h": 506
+        "h": 510
       },
       "side": {
         "src": "./elise/cookies/surprise_side_color.webp",
@@ -881,26 +986,27 @@
       },
       "back34": {
         "src": "./elise/cookies/surprise_back34_color.webp",
-        "w": 586,
+        "w": 526,
         "h": 540
       },
       "back": {
         "src": "./elise/cookies/surprise_back_color.webp",
         "w": 620,
-        "h": 503
+        "h": 522
       }
     },
     "color": {
       "src": "./elise/cookies/surprise_color.webp",
       "w": 620,
-      "h": 432
+      "h": 435
     },
     "mold": {
       "src": "./elise/cookies/surprise_mold.webp",
       "w": 620,
-      "h": 430
+      "h": 440
     },
-    "thumb": "./elise/cookies/surprise_thumb.webp"
+    "thumb": "./elise/cookies/surprise_thumb.webp",
+    "targetBodyH": 152
   },
   {
     "id": "plead",
@@ -909,27 +1015,37 @@
       "front": {
         "src": "./elise/cookies/plead_front.webp",
         "w": 620,
-        "h": 481
+        "h": 481,
+        "bodyPxH": 463,
+        "bodyBotPad": 9
       },
       "turn34": {
         "src": "./elise/cookies/plead_turn34.webp",
         "w": 620,
-        "h": 476
+        "h": 476,
+        "bodyPxH": 460,
+        "bodyBotPad": 8
       },
       "side": {
         "src": "./elise/cookies/plead_side.webp",
         "w": 554,
-        "h": 540
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "back34": {
         "src": "./elise/cookies/plead_back34.webp",
-        "w": 570,
-        "h": 540
+        "w": 554,
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       },
       "back": {
         "src": "./elise/cookies/plead_back.webp",
-        "w": 620,
-        "h": 494
+        "w": 611,
+        "h": 540,
+        "bodyPxH": 522,
+        "bodyBotPad": 9
       }
     },
     "molds": {
@@ -950,13 +1066,13 @@
       },
       "back34": {
         "src": "./elise/cookies/plead_back34_mold.webp",
-        "w": 578,
+        "w": 549,
         "h": 540
       },
       "back": {
         "src": "./elise/cookies/plead_back_mold.webp",
-        "w": 620,
-        "h": 506
+        "w": 605,
+        "h": 540
       }
     },
     "cookies": {
@@ -977,13 +1093,13 @@
       },
       "back34": {
         "src": "./elise/cookies/plead_back34_color.webp",
-        "w": 568,
+        "w": 553,
         "h": 540
       },
       "back": {
         "src": "./elise/cookies/plead_back_color.webp",
-        "w": 620,
-        "h": 501
+        "w": 611,
+        "h": 540
       }
     },
     "color": {
@@ -996,6 +1112,7 @@
       "w": 606,
       "h": 540
     },
-    "thumb": "./elise/cookies/plead_thumb.webp"
+    "thumb": "./elise/cookies/plead_thumb.webp",
+    "targetBodyH": 166
   }
 ]

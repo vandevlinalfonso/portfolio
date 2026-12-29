@@ -177,19 +177,19 @@
     },
     "hair_lowtied_L": {
       "src": "./elise/layers/hair_lowtied_L.webp",
-      "x": 126,
-      "y": 384,
-      "w": 195,
-      "h": 252,
-      "kb": 7.8
+      "x": 138,
+      "y": 454,
+      "w": 183,
+      "h": 181,
+      "kb": 6.7
     },
     "hair_lowtied_R": {
       "src": "./elise/layers/hair_lowtied_R.webp",
       "x": 449,
-      "y": 384,
+      "y": 454,
       "w": 178,
-      "h": 252,
-      "kb": 8.1
+      "h": 181,
+      "kb": 7.0
     },
     "extra_wheat": {
       "src": "./elise/layers/extra_wheat.webp",
@@ -317,44 +317,44 @@
     "bodyside_apron": {
       "src": "./elise/layers/bodyside_apron.webp",
       "x": 220,
-      "y": 491,
-      "w": 315,
-      "h": 463,
-      "kb": 29.2
+      "y": 450,
+      "w": 314,
+      "h": 503,
+      "kb": 31.0
     },
     "bodyside_apron_loaf": {
       "src": "./elise/layers/bodyside_apron_loaf.webp",
       "x": 134,
-      "y": 481,
+      "y": 450,
       "w": 401,
-      "h": 473,
-      "kb": 37.6,
+      "h": 504,
+      "kb": 40.4,
       "loafMask": "./elise/layers/loaf_masks/bodyside_apron_loaf.png"
     },
     "bodyside_dress": {
       "src": "./elise/layers/bodyside_dress.webp",
       "x": 218,
-      "y": 491,
+      "y": 450,
       "w": 317,
-      "h": 463,
-      "kb": 26.6
+      "h": 504,
+      "kb": 27.8
     },
     "bodyside_dress_loaf": {
       "src": "./elise/layers/bodyside_dress_loaf.webp",
       "x": 134,
-      "y": 481,
+      "y": 450,
       "w": 401,
-      "h": 473,
-      "kb": 31.9,
+      "h": 504,
+      "kb": 34.2,
       "loafMask": "./elise/layers/loaf_masks/bodyside_dress_loaf.png"
     },
     "bodyside_chef": {
       "src": "./elise/layers/bodyside_chef.webp",
       "x": 219,
-      "y": 491,
+      "y": 450,
       "w": 315,
-      "h": 463,
-      "kb": 29.2
+      "h": 503,
+      "kb": 31.6
     },
     "bodyside_chef_loaf": {
       "src": "./elise/layers/bodyside_chef_loaf.webp",
@@ -641,19 +641,19 @@
     "bodysideR_apron_loaf": {
       "src": "./elise/layers/bodysideR_apron_loaf.webp",
       "x": 233,
-      "y": 481,
+      "y": 450,
       "w": 399,
-      "h": 473,
-      "kb": 35.9,
+      "h": 504,
+      "kb": 39.1,
       "loafMask": "./elise/layers/loaf_masks/bodysideR_apron_loaf.png"
     },
     "bodysideR_dress_loaf": {
       "src": "./elise/layers/bodysideR_dress_loaf.webp",
       "x": 234,
-      "y": 481,
+      "y": 450,
       "w": 393,
-      "h": 473,
-      "kb": 33.7,
+      "h": 504,
+      "kb": 35.3,
       "loafMask": "./elise/layers/loaf_masks/bodysideR_dress_loaf.png"
     },
     "bodysideR_chef_loaf": {
@@ -1045,5 +1045,5 @@
       "kb": 38.7
     }
   },
-  "version": "v36"
+  "version": "v47"
 }
